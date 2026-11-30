@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "embla-carousel",
+  "name": "Embla Carousel",
+  "repo": "davidjerleke/embla-carousel",
+  "url": "https://github.com/davidjerleke/embla-carousel",
+  "category": "components",
+  "subpath": "",
+  "description": "輕量無依賴、具備流暢物理滑動手感的輪播元件庫",
+  "licenseNote": "以下載版本 LICENSE 為準",
+  "requirements": "原生 JS 或 React/Vue/Svelte 等前端框架",
+  "tags": [
+    "carousel",
+    "slider",
+    "swipe",
+    "components"
+  ],
+  "localPath": "repos/davidjerleke--embla-carousel",
+  "collection": "curated-x-2026-11",
+  "integrationLevel": "source-index-only",
+  "reviewedAt": "2026-11-30",
+  "recommendation": "建議收錄",
+  "executionStatus": "尚未安裝與實測",
+  "sourceEvidence": "https://github.com/davidjerleke/embla-carousel",
+  "source": {
+    "status": "downloaded",
+    "commit": "0423b61463dd6f095d7aca810a49bbf194d6c291",
+    "downloadedAt": "2026-11-30T06:45:42.713Z"
+  },
+  "available": true,
+  "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\davidjerleke--embla-carousel",
+  "runtime": {
+    "id": "embla-carousel",
+    "repo": "davidjerleke/embla-carousel",
+    "localPath": "repos/davidjerleke--embla-carousel",
+    "available": true,
+    "commit": "0423b61463dd6f095d7aca810a49bbf194d6c291",
+    "license": "MIT",
+    "licenseFiles": [
+      "repos/davidjerleke--embla-carousel/LICENSE"
+    ],
+    "packageManager": "yarn@3.3.1",
+    "engines": null,
+    "scripts": {
+      "eslint:report": "yarn workspaces foreach -v --exclude \"{embla-carousel-monorepo,embla-carousel-playground-vanilla,embla-carousel-playground-react,embla-carousel-playground-solid,embla-carousel-playground-vue,embla-carousel-playground-svelte}\" run eslint:report",
+      "prettier:report": "prettier \"**/*.{js,jsx,tsx,ts,scss,json}\" --check",
+      "lint": "npm-run-all prettier:report eslint:report",
+      "format": "prettier \"**/*.{js,jsx,tsx,ts,scss,json}\" --write",
+      "test": "yarn workspaces foreach -v --exclude \"{embla-carousel-monorepo,embla-carousel-playground-vanilla,embla-carousel-playground-react,embla-carousel-playground-solid,embla-carousel-playground-vue,embla-carousel-playground-svelte}\" run test",
+      "watch:package-vanilla": "yarn workspace embla-carousel run start",
+      "watch:package-react": "yarn workspace embla-carousel-react run start",
+      "watch:package-solid": "yarn workspace embla-carousel-solid run start",
+      "watch:package-vue": "yarn workspace embla-carousel-vue run start",
+      "watch:package-svelte": "yarn workspace embla-carousel-svelte run start",
+      "watch:playground-vanilla": "yarn workspace embla-carousel-playground-vanilla run dev",
+      "watch:playground-react": "yarn workspace embla-carousel-playground-react run dev",
+      "watch:playground-solid": "yarn workspace embla-carousel-playground-solid run dev",
+      "watch:playground-vue": "yarn workspace embla-carousel-playground-vue run dev",
+      "watch:playground-svelte": "yarn workspace embla-carousel-playground-svelte run dev",
+      "start": "yarn workspace embla-carousel-website run dev",
+      "start:vanilla": "npm-run-all --parallel watch:package-vanilla watch:playground-vanilla",
+      "start:react": "npm-run-all --parallel watch:package-vanilla watch:package-react watch:playground-react",
+      "start:solid": "npm-run-all --parallel watch:package-vanilla watch:package-solid watch:playground-solid",
+      "start:vue": "npm-run-all --parallel watch:package-vanilla watch:package-vue watch:playground-vue",
+      "start:svelte": "npm-run-all --parallel watch:package-vanilla watch:package-svelte watch:playground-svelte",
+      "build": "npm-run-all build:packages format",
+      "build:packages": "yarn workspaces foreach -vt --exclude \"{embla-carousel-monorepo,embla-carousel-playground-vanilla,embla-carousel-playground-react,embla-carousel-playground-solid,embla-carousel-playground-vue,embla-carousel-playground-svelte,embla-carousel-website}\" run build",
+      "build:package-readmes": "npx ts-node --project scripts/tsconfig.json scripts/create-readmes/index.ts --templatePath=scripts/create-readmes/readme-template.md",
+      "build:docs": "yarn workspace embla-carousel-website run predeploy",
+      "version:patch": "yarn workspaces foreach version patch && yarn version:push",
+      "version:minor": "yarn workspaces foreach version minor && yarn version:push",
+      "version:major": "yarn workspaces foreach version major && yarn version:push",
+      "version:create": "git add -A && git commit -m \"$npm_package_version\" && git tag v$npm_package_version",
+      "version:push": "yarn install && yarn build && yarn build:package-readmes && yarn format && yarn version:create && git add -A && git push && git push --tags"
+    },
+    "execution": "使用上游指定的套件管理工具安裝依賴，再依下列指令建置",
+    "buildStatus": "not-run"
+  },
+  "tools": {
+    "inspect": {
+      "name": "get_project",
+      "arguments": {
+        "id": "embla-carousel"
+      }
+    },
+    "files": {
+      "name": "list_source_files",
+      "arguments": {
+        "id": "embla-carousel"
+      }
+    },
+    "search": {
+      "name": "search_library",
+      "arguments": {
+        "project": "embla-carousel",
+        "query": "YOUR_QUERY"
+      }
+    },
+    "read": {
+      "name": "read_source",
+      "arguments": {
+        "id": "embla-carousel",
+        "path": "RELATIVE_FILE"
+      }
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "id": "animejs",
+  "name": "Anime.js",
+  "repo": "juliangarnier/anime",
+  "url": "https://github.com/juliangarnier/anime",
+  "category": "motion",
+  "subpath": "",
+  "description": "輕量通用 JavaScript 動畫引擎，支援 DOM、SVG、時間軸與交錯節奏",
+  "licenseNote": "以下載版本 LICENSE 為準",
+  "requirements": "瀏覽器或前端專案",
+  "tags": [
+    "動畫 緩動",
+    "anime",
+    "svg",
+    "stagger"
+  ],
+  "localPath": "repos/juliangarnier--anime",
+  "collection": "curated-x-2026-11",
+  "integrationLevel": "source-index-only",
+  "reviewedAt": "2026-11-30",
+  "recommendation": "建議收錄",
+  "executionStatus": "尚未安裝與實測",
+  "sourceEvidence": "https://github.com/juliangarnier/anime",
+  "source": {
+    "status": "downloaded",
+    "commit": "01b81be1df6843ccfe0a71c0699a746bf740dd77",
+    "downloadedAt": "2026-11-30T06:46:01.989Z"
+  },
+  "available": true,
+  "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\juliangarnier--anime",
+  "runtime": {
+    "id": "animejs",
+    "repo": "juliangarnier/anime",
+    "localPath": "repos/juliangarnier--anime",
+    "available": true,
+    "commit": "01b81be1df6843ccfe0a71c0699a746bf740dd77",
+    "license": "MIT",
+    "licenseFiles": [
+      "repos/juliangarnier--anime/LICENSE.md"
+    ],
+    "packageManager": null,
+    "engines": null,
+    "scripts": {
+      "dev": "nodemon --quiet --watch src --ext js --exec \"rollup -c && tsc -p tsconfig.types.json && echo '\\n\\033[32m✓ modules and types compiled\\n\\033[36m⊙ watching for changes...\\n\\033[0m'\"",
+      "dev:test": "npm run dev & npm run test:browser",
+      "build": "rm -rf dist && build=true rollup -c && tsc -p tsconfig.types.json && echo '\\n\\033[32m✓ build completed\\n\\033[0m'",
+      "test:browser": "browser-sync start --startPath tests/index.html --server --files 'dist/modules/**/*.js' 'tests/suites/**/*.js' --no-notify --directory",
+      "test:node": "node --allow-natives-syntax \"node_modules/.bin/mocha\" -u tdd --timeout 20000 \"./tests/suites/node.test.js\"",
+      "open:examples": "browser-sync start --startPath examples --server --no-notify --directory --files '**/*.js'",
+      "typecheck": "tsc -p . && tsc -p tests && tsc -p examples",
+      "typecheck:examples": "tsc -p examples",
+      "typecheck:tests": "tsc -p tests"
+    },
+    "execution": "使用上游指定的套件管理工具安裝依賴，再依下列指令建置",
+    "buildStatus": "not-run"
+  },
+  "tools": {
+    "inspect": {
+      "name": "get_project",
+      "arguments": {
+        "id": "animejs"
+      }
+    },
+    "files": {
+      "name": "list_source_files",
+      "arguments": {
+        "id": "animejs"
+      }
+    },
+    "search": {
+      "name": "search_library",
+      "arguments": {
+        "project": "animejs",
+        "query": "YOUR_QUERY"
+      }
+    },
+    "read": {
+      "name": "read_source",
+      "arguments": {
+        "id": "animejs",
+        "path": "RELATIVE_FILE"
+      }
+    }
+  }
+}

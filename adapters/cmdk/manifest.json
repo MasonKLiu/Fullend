@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "id": "cmdk",
+  "name": "cmdk",
+  "repo": "pacocoursey/cmdk",
+  "url": "https://github.com/pacocoursey/cmdk",
+  "category": "components",
+  "subpath": "",
+  "description": "快速、可組合、無預設樣式的 React 指令面板（Command Menu）元件",
+  "licenseNote": "以下載版本 LICENSE 為準",
+  "requirements": "React 前端專案",
+  "tags": [
+    "react",
+    "command-menu",
+    "search",
+    "components"
+  ],
+  "localPath": "repos/pacocoursey--cmdk",
+  "collection": "curated-x-2026-11",
+  "integrationLevel": "source-index-only",
+  "reviewedAt": "2026-11-30",
+  "recommendation": "建議收錄",
+  "executionStatus": "尚未安裝與實測",
+  "sourceEvidence": "https://github.com/pacocoursey/cmdk",
+  "source": {
+    "status": "downloaded",
+    "commit": "dd2250ed608443e8f32bafc5fa2d1d07a3746aa3",
+    "downloadedAt": "2026-11-30T06:44:57.837Z"
+  },
+  "available": true,
+  "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\pacocoursey--cmdk",
+  "runtime": {
+    "id": "cmdk",
+    "repo": "pacocoursey/cmdk",
+    "localPath": "repos/pacocoursey--cmdk",
+    "available": true,
+    "commit": "dd2250ed608443e8f32bafc5fa2d1d07a3746aa3",
+    "license": "See licenseFiles",
+    "licenseFiles": [
+      "repos/pacocoursey--cmdk/LICENSE.md"
+    ],
+    "packageManager": "pnpm@8.8.0",
+    "engines": null,
+    "scripts": {
+      "build": "pnpm -F cmdk build",
+      "dev": "pnpm -F cmdk build --watch",
+      "website": "pnpm -F cmdk-website dev",
+      "testsite": "pnpm -F cmdk-tests dev",
+      "format": "prettier '**/*.{js,jsx,ts,tsx,json,md,mdx,css,scss,yaml,yml}' --write",
+      "preinstall": "npx only-allow pnpm",
+      "test:format": "prettier '**/*.{js,jsx,ts,tsx,json,md,mdx,css,scss,yaml,yml}' --check",
+      "test": "playwright test"
+    },
+    "execution": "使用上游指定的套件管理工具安裝依賴，再依下列指令建置",
+    "buildStatus": "not-run"
+  },
+  "tools": {
+    "inspect": {
+      "name": "get_project",
+      "arguments": {
+        "id": "cmdk"
+      }
+    },
+    "files": {
+      "name": "list_source_files",
+      "arguments": {
+        "id": "cmdk"
+      }
+    },
+    "search": {
+      "name": "search_library",
+      "arguments": {
+        "project": "cmdk",
+        "query": "YOUR_QUERY"
+      }
+    },
+    "read": {
+      "name": "read_source",
+      "arguments": {
+        "id": "cmdk",
+        "path": "RELATIVE_FILE"
+      }
+    }
+  }
+}

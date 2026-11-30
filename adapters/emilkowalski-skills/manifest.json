@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "emilkowalski-skills",
+  "name": "Emil Design Engineering Skills",
+  "repo": "emilkowalski/skills",
+  "url": "https://github.com/emilkowalski/skills",
+  "category": "skills",
+  "subpath": "",
+  "description": "Emil Kowalski 設計工程技能集（含 emil-design-eng、improve-animations、apple-design）",
+  "licenseNote": "以下載版本 LICENSE 為準",
+  "requirements": "讀取 SKILL.md；供 AI Agent 遵循高質感 UI 與流暢動效原則",
+  "tags": [
+    "skills",
+    "design-engineering",
+    "animation",
+    "ui"
+  ],
+  "localPath": "repos/emilkowalski--skills",
+  "collection": "curated-x-2026-11",
+  "integrationLevel": "source-index-only",
+  "reviewedAt": "2026-11-30",
+  "recommendation": "建議收錄",
+  "executionStatus": "尚未安裝與實測",
+  "sourceEvidence": "https://github.com/emilkowalski/skills",
+  "source": {
+    "status": "downloaded",
+    "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+    "downloadedAt": "2026-11-30T06:44:08.997Z"
+  },
+  "available": true,
+  "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\emilkowalski--skills",
+  "runtime": {
+    "id": "emilkowalski-skills",
+    "repo": "emilkowalski/skills",
+    "localPath": "repos/emilkowalski--skills",
+    "available": true,
+    "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+    "license": "See licenseFiles",
+    "licenseFiles": [
+      "repos/emilkowalski--skills/LICENSE"
+    ],
+    "packageManager": null,
+    "engines": null,
+    "scripts": {},
+    "execution": "讀取 SKILL.md；依賴依個別技能需求",
+    "buildStatus": "not-run"
+  },
+  "tools": {
+    "inspect": {
+      "name": "get_project",
+      "arguments": {
+        "id": "emilkowalski-skills"
+      }
+    },
+    "files": {
+      "name": "list_source_files",
+      "arguments": {
+        "id": "emilkowalski-skills"
+      }
+    },
+    "search": {
+      "name": "search_library",
+      "arguments": {
+        "project": "emilkowalski-skills",
+        "query": "YOUR_QUERY"
+      }
+    },
+    "read": {
+      "name": "read_source",
+      "arguments": {
+        "id": "emilkowalski-skills",
+        "path": "RELATIVE_FILE"
+      }
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "taste-skill",
+  "name": "Taste Skill",
+  "repo": "Leonxlnx/taste-skill",
+  "url": "https://github.com/Leonxlnx/taste-skill",
+  "category": "skills",
+  "subpath": "",
+  "description": "反 AI Slop 審美與前端視覺藝術指導技能集",
+  "licenseNote": "以下載版本 LICENSE 為準",
+  "requirements": "讀取 SKILL.md；搭配前端開發與瀏覽器檢視工作流",
+  "tags": [
+    "skills",
+    "taste",
+    "anti-slop",
+    "frontend"
+  ],
+  "localPath": "repos/Leonxlnx--taste-skill",
+  "collection": "curated-x-2026-11",
+  "integrationLevel": "source-index-only",
+  "reviewedAt": "2026-11-30",
+  "recommendation": "建議收錄",
+  "executionStatus": "尚未安裝與實測",
+  "sourceEvidence": "https://github.com/Leonxlnx/taste-skill",
+  "source": {
+    "status": "downloaded",
+    "commit": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+    "downloadedAt": "2026-11-30T06:44:27.055Z"
+  },
+  "available": true,
+  "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\Leonxlnx--taste-skill",
+  "runtime": {
+    "id": "taste-skill",
+    "repo": "Leonxlnx/taste-skill",
+    "localPath": "repos/Leonxlnx--taste-skill",
+    "available": true,
+    "commit": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+    "license": "See licenseFiles",
+    "licenseFiles": [
+      "repos/Leonxlnx--taste-skill/LICENSE"
+    ],
+    "packageManager": null,
+    "engines": null,
+    "scripts": {},
+    "execution": "讀取 SKILL.md；依賴依個別技能需求",
+    "buildStatus": "not-run"
+  },
+  "tools": {
+    "inspect": {
+      "name": "get_project",
+      "arguments": {
+        "id": "taste-skill"
+      }
+    },
+    "files": {
+      "name": "list_source_files",
+      "arguments": {
+        "id": "taste-skill"
+      }
+    },
+    "search": {
+      "name": "search_library",
+      "arguments": {
+        "project": "taste-skill",
+        "query": "YOUR_QUERY"
+      }
+    },
+    "read": {
+      "name": "read_source",
+      "arguments": {
+        "id": "taste-skill",
+        "path": "RELATIVE_FILE"
+      }
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "jakubkrehel-skills",
+  "name": "Better UI Skills",
+  "repo": "jakubkrehel/skills",
+  "url": "https://github.com/jakubkrehel/skills",
+  "category": "skills",
+  "subpath": "",
+  "description": "細緻介面打磨技能集（better-ui、字體排版、色彩與無障礙）",
+  "licenseNote": "以下載版本 LICENSE 為準",
+  "requirements": "讀取 SKILL.md；供 AI Agent 審查與優化 UI 細節",
+  "tags": [
+    "skills",
+    "better-ui",
+    "typography",
+    "accessibility"
+  ],
+  "localPath": "repos/jakubkrehel--skills",
+  "collection": "curated-x-2026-11",
+  "integrationLevel": "source-index-only",
+  "reviewedAt": "2026-11-30",
+  "recommendation": "建議收錄",
+  "executionStatus": "尚未安裝與實測",
+  "sourceEvidence": "https://github.com/jakubkrehel/skills",
+  "source": {
+    "status": "downloaded",
+    "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+    "downloadedAt": "2026-11-30T06:44:10.163Z"
+  },
+  "available": true,
+  "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\jakubkrehel--skills",
+  "runtime": {
+    "id": "jakubkrehel-skills",
+    "repo": "jakubkrehel/skills",
+    "localPath": "repos/jakubkrehel--skills",
+    "available": true,
+    "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+    "license": "See licenseFiles",
+    "licenseFiles": [
+      "repos/jakubkrehel--skills/LICENSE"
+    ],
+    "packageManager": null,
+    "engines": null,
+    "scripts": {},
+    "execution": "讀取 SKILL.md；依賴依個別技能需求",
+    "buildStatus": "not-run"
+  },
+  "tools": {
+    "inspect": {
+      "name": "get_project",
+      "arguments": {
+        "id": "jakubkrehel-skills"
+      }
+    },
+    "files": {
+      "name": "list_source_files",
+      "arguments": {
+        "id": "jakubkrehel-skills"
+      }
+    },
+    "search": {
+      "name": "search_library",
+      "arguments": {
+        "project": "jakubkrehel-skills",
+        "query": "YOUR_QUERY"
+      }
+    },
+    "read": {
+      "name": "read_source",
+      "arguments": {
+        "id": "jakubkrehel-skills",
+        "path": "RELATIVE_FILE"
+      }
+    }
+  }
+}

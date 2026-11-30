@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "motion",
+  "name": "Motion",
+  "repo": "motiondivision/motion",
+  "url": "https://github.com/motiondivision/motion",
+  "category": "motion",
+  "subpath": "",
+  "description": "現代網頁與 React 動態函式庫（原 Framer Motion），支援版面與手勢動畫",
+  "licenseNote": "以下載版本 LICENSE 為準",
+  "requirements": "瀏覽器或 React 前端專案",
+  "tags": [
+    "動畫 緩動",
+    "motion",
+    "react",
+    "gestures"
+  ],
+  "localPath": "repos/motiondivision--motion",
+  "collection": "curated-x-2026-11",
+  "integrationLevel": "source-index-only",
+  "reviewedAt": "2026-11-30",
+  "recommendation": "建議收錄",
+  "executionStatus": "尚未安裝與實測",
+  "sourceEvidence": "https://github.com/motiondivision/motion",
+  "source": {
+    "status": "downloaded",
+    "commit": "6390e6d2ddde40128258aaa0499587505f008f1e",
+    "downloadedAt": "2026-11-30T06:47:23.235Z"
+  },
+  "available": true,
+  "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\motiondivision--motion",
+  "runtime": {
+    "id": "motion",
+    "repo": "motiondivision/motion",
+    "localPath": "repos/motiondivision--motion",
+    "available": true,
+    "commit": "6390e6d2ddde40128258aaa0499587505f008f1e",
+    "license": "MIT",
+    "licenseFiles": [
+      "repos/motiondivision--motion/LICENSE.md"
+    ],
+    "packageManager": "yarn@3.6.4",
+    "engines": null,
+    "scripts": {
+      "build": "turbo run build",
+      "watch": "turbo run watch",
+      "dev": "turbo run dev",
+      "dev-server": "turbo run dev-server",
+      "test": "turbo run test --filter='./packages/*' && turbo run typecheck --filter='./packages/*'",
+      "test-playwright": "turbo run build && yarn playwright test",
+      "test-ci": "turbo run test-ci --no-cache",
+      "measure": "turbo run measure --force && node dev/inc/bundlesize.mjs",
+      "size": "node dev/inc/size-scenarios.mjs",
+      "version": "yarn install && git stage yarn.lock",
+      "prepare": "turbo run build measure",
+      "generate-changelog-csv": "node scripts/generate-changelog.js",
+      "new": "yarn generate-changelog-csv && yarn test-playwright && lerna publish from-package && yarn push-to-site",
+      "new-alpha": "turbo run build && lerna publish from-package --canary --preid alpha",
+      "push-to-site": "node scripts/push-to-site.js",
+      "notify-slack": "NODE_ENV=production node scripts/notify-slack.js",
+      "test-notify-slack": "NODE_ENV=development node scripts/notify-slack.js"
+    },
+    "execution": "使用上游指定的套件管理工具安裝依賴，再依下列指令建置",
+    "buildStatus": "not-run"
+  },
+  "tools": {
+    "inspect": {
+      "name": "get_project",
+      "arguments": {
+        "id": "motion"
+      }
+    },
+    "files": {
+      "name": "list_source_files",
+      "arguments": {
+        "id": "motion"
+      }
+    },
+    "search": {
+      "name": "search_library",
+      "arguments": {
+        "project": "motion",
+        "query": "YOUR_QUERY"
+      }
+    },
+    "read": {
+      "name": "read_source",
+      "arguments": {
+        "id": "motion",
+        "path": "RELATIVE_FILE"
+      }
+    }
+  }
+}

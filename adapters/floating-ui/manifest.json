@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "floating-ui",
+  "name": "Floating UI",
+  "repo": "floating-ui/floating-ui",
+  "url": "https://github.com/floating-ui/floating-ui",
+  "category": "components",
+  "subpath": "",
+  "description": "Tooltip、Popover、Dropdown 與浮動元素精準定位核心庫",
+  "licenseNote": "以下載版本 LICENSE 為準",
+  "requirements": "瀏覽器或 React/Vue 等前端框架",
+  "tags": [
+    "tooltip",
+    "popover",
+    "positioning",
+    "components"
+  ],
+  "localPath": "repos/floating-ui--floating-ui",
+  "collection": "curated-x-2026-11",
+  "integrationLevel": "source-index-only",
+  "reviewedAt": "2026-11-30",
+  "recommendation": "建議收錄",
+  "executionStatus": "尚未安裝與實測",
+  "sourceEvidence": "https://github.com/floating-ui/floating-ui",
+  "source": {
+    "status": "downloaded",
+    "commit": "c3042f1f37d96dfadff1d8894daa31e120d89ed4",
+    "downloadedAt": "2026-11-30T06:44:54.328Z"
+  },
+  "available": true,
+  "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\floating-ui--floating-ui",
+  "runtime": {
+    "id": "floating-ui",
+    "repo": "floating-ui/floating-ui",
+    "localPath": "repos/floating-ui--floating-ui",
+    "available": true,
+    "commit": "c3042f1f37d96dfadff1d8894daa31e120d89ed4",
+    "license": "MIT",
+    "licenseFiles": [
+      "repos/floating-ui--floating-ui/LICENSE"
+    ],
+    "packageManager": "pnpm@9.6.0",
+    "engines": {
+      "node": ">=20.19.0",
+      "pnpm": ">=8.13.1"
+    },
+    "scripts": {
+      "lint": "turbo lint",
+      "format": "turbo format",
+      "playwright": "turbo playwright",
+      "playwright:update": "turbo playwright -- -u",
+      "build": "turbo build",
+      "build:api": "turbo build:api",
+      "clean": "turbo clean",
+      "publint": "turbo publint",
+      "test": "turbo test",
+      "prepack": "turbo prepack",
+      "typecheck": "turbo typecheck",
+      "release": "turbo prepack && turbo publint && changeset publish"
+    },
+    "execution": "使用上游指定的套件管理工具安裝依賴，再依下列指令建置",
+    "buildStatus": "not-run"
+  },
+  "tools": {
+    "inspect": {
+      "name": "get_project",
+      "arguments": {
+        "id": "floating-ui"
+      }
+    },
+    "files": {
+      "name": "list_source_files",
+      "arguments": {
+        "id": "floating-ui"
+      }
+    },
+    "search": {
+      "name": "search_library",
+      "arguments": {
+        "project": "floating-ui",
+        "query": "YOUR_QUERY"
+      }
+    },
+    "read": {
+      "name": "read_source",
+      "arguments": {
+        "id": "floating-ui",
+        "path": "RELATIVE_FILE"
+      }
+    }
+  }
+}

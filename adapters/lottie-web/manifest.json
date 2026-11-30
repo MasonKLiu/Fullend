@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "lottie-web",
+  "name": "Lottie Web",
+  "repo": "airbnb/lottie-web",
+  "url": "https://github.com/airbnb/lottie-web",
+  "category": "motion",
+  "subpath": "",
+  "description": "在網頁端原生以 SVG/Canvas/HTML 渲染 After Effects Lottie 向量動畫",
+  "licenseNote": "以下載版本 LICENSE 為準",
+  "requirements": "瀏覽器或前端專案",
+  "tags": [
+    "動畫 緩動",
+    "lottie",
+    "svg",
+    "vector"
+  ],
+  "localPath": "repos/airbnb--lottie-web",
+  "collection": "curated-x-2026-11",
+  "integrationLevel": "source-index-only",
+  "reviewedAt": "2026-11-30",
+  "recommendation": "建議收錄",
+  "executionStatus": "尚未安裝與實測",
+  "sourceEvidence": "https://github.com/airbnb/lottie-web",
+  "source": {
+    "status": "downloaded",
+    "commit": "bede03d25d232826e0c9dca1733d542d8a7754fb",
+    "downloadedAt": "2026-11-30T06:46:13.477Z"
+  },
+  "available": true,
+  "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\airbnb--lottie-web",
+  "runtime": {
+    "id": "lottie-web",
+    "repo": "airbnb/lottie-web",
+    "localPath": "repos/airbnb--lottie-web",
+    "available": true,
+    "commit": "bede03d25d232826e0c9dca1733d542d8a7754fb",
+    "license": "MIT",
+    "licenseFiles": [
+      "repos/airbnb--lottie-web/LICENSE.md"
+    ],
+    "packageManager": null,
+    "engines": null,
+    "scripts": {
+      "build": "npx eslint ./player/js/**/* && rollup -c && node tasks/build_worker",
+      "build_test": "node tasks/build.js",
+      "lint": "npx eslint ./player/js/**/*",
+      "lint:fix": "npx eslint ./player/js/**/* --fix",
+      "test:create": "node test/index.js",
+      "test:compare": "node test/index.js -s compare"
+    },
+    "execution": "使用上游指定的套件管理工具安裝依賴，再依下列指令建置",
+    "buildStatus": "not-run"
+  },
+  "tools": {
+    "inspect": {
+      "name": "get_project",
+      "arguments": {
+        "id": "lottie-web"
+      }
+    },
+    "files": {
+      "name": "list_source_files",
+      "arguments": {
+        "id": "lottie-web"
+      }
+    },
+    "search": {
+      "name": "search_library",
+      "arguments": {
+        "project": "lottie-web",
+        "query": "YOUR_QUERY"
+      }
+    },
+    "read": {
+      "name": "read_source",
+      "arguments": {
+        "id": "lottie-web",
+        "path": "RELATIVE_FILE"
+      }
+    }
+  }
+}

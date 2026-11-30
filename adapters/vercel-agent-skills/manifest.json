@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "vercel-agent-skills",
+  "name": "Vercel Agent Skills",
+  "repo": "vercel-labs/agent-skills",
+  "url": "https://github.com/vercel-labs/agent-skills",
+  "category": "skills",
+  "subpath": "",
+  "description": "Vercel 官方 Agent 技能集合（含 web-design-guidelines 網頁設計規範）",
+  "licenseNote": "下載版本未在根目錄提供 LICENSE；先作本地文件參考，重用或散布前確認授權。",
+  "requirements": "讀取 SKILL.md；供 AI Agent 稽核版面、間距與無障礙規範",
+  "tags": [
+    "skills",
+    "vercel",
+    "web-design-guidelines"
+  ],
+  "localPath": "repos/vercel-labs--agent-skills",
+  "collection": "curated-x-2026-11",
+  "integrationLevel": "source-index-only",
+  "reviewedAt": "2026-11-30",
+  "recommendation": "有條件收錄",
+  "executionStatus": "尚未安裝與實測",
+  "reuseStatus": "授權未明確，先作本地參考",
+  "sourceEvidence": "https://github.com/vercel-labs/agent-skills",
+  "source": {
+    "status": "downloaded",
+    "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+    "downloadedAt": "2026-11-30T06:44:17.037Z"
+  },
+  "available": true,
+  "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\vercel-labs--agent-skills",
+  "runtime": {
+    "id": "vercel-agent-skills",
+    "repo": "vercel-labs/agent-skills",
+    "localPath": "repos/vercel-labs--agent-skills",
+    "available": true,
+    "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+    "license": "See licenseFiles",
+    "licenseFiles": [],
+    "packageManager": null,
+    "engines": null,
+    "scripts": {},
+    "execution": "讀取 SKILL.md；依賴依個別技能需求",
+    "buildStatus": "not-run"
+  },
+  "tools": {
+    "inspect": {
+      "name": "get_project",
+      "arguments": {
+        "id": "vercel-agent-skills"
+      }
+    },
+    "files": {
+      "name": "list_source_files",
+      "arguments": {
+        "id": "vercel-agent-skills"
+      }
+    },
+    "search": {
+      "name": "search_library",
+      "arguments": {
+        "project": "vercel-agent-skills",
+        "query": "YOUR_QUERY"
+      }
+    },
+    "read": {
+      "name": "read_source",
+      "arguments": {
+        "id": "vercel-agent-skills",
+        "path": "RELATIVE_FILE"
+      }
+    }
+  }
+}

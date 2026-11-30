@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "id": "sonner",
+  "name": "Sonner",
+  "repo": "emilkowalski/sonner",
+  "url": "https://github.com/emilkowalski/sonner",
+  "category": "components",
+  "subpath": "",
+  "description": "高質感、開箱即用的 React Toast 通知元件",
+  "licenseNote": "以下載版本 LICENSE 為準",
+  "requirements": "React 前端專案",
+  "tags": [
+    "react",
+    "toast",
+    "notification",
+    "components"
+  ],
+  "localPath": "repos/emilkowalski--sonner",
+  "collection": "curated-x-2026-11",
+  "integrationLevel": "source-index-only",
+  "reviewedAt": "2026-11-30",
+  "recommendation": "建議收錄",
+  "executionStatus": "尚未安裝與實測",
+  "sourceEvidence": "https://github.com/emilkowalski/sonner",
+  "source": {
+    "status": "downloaded",
+    "commit": "8e4662b39255120b62138312058f5d77c0139a5e",
+    "downloadedAt": "2026-11-30T06:44:58.415Z"
+  },
+  "available": true,
+  "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\emilkowalski--sonner",
+  "runtime": {
+    "id": "sonner",
+    "repo": "emilkowalski/sonner",
+    "localPath": "repos/emilkowalski--sonner",
+    "available": true,
+    "commit": "8e4662b39255120b62138312058f5d77c0139a5e",
+    "license": "MIT",
+    "licenseFiles": [
+      "repos/emilkowalski--sonner/LICENSE.md"
+    ],
+    "packageManager": "pnpm@9.15.9",
+    "engines": null,
+    "scripts": {
+      "dev": "bunchee --watch",
+      "build": "bunchee && cp src/styles.css dist/styles.css",
+      "type-check": "tsc --noEmit",
+      "dev:website": "turbo run dev --filter=website...",
+      "dev:test": "turbo run dev --filter=test...",
+      "format": "prettier --write .",
+      "test": "playwright test"
+    },
+    "execution": "使用上游指定的套件管理工具安裝依賴，再依下列指令建置",
+    "buildStatus": "not-run"
+  },
+  "tools": {
+    "inspect": {
+      "name": "get_project",
+      "arguments": {
+        "id": "sonner"
+      }
+    },
+    "files": {
+      "name": "list_source_files",
+      "arguments": {
+        "id": "sonner"
+      }
+    },
+    "search": {
+      "name": "search_library",
+      "arguments": {
+        "project": "sonner",
+        "query": "YOUR_QUERY"
+      }
+    },
+    "read": {
+      "name": "read_source",
+      "arguments": {
+        "id": "sonner",
+        "path": "RELATIVE_FILE"
+      }
+    }
+  }
+}

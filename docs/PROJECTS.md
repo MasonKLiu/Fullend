@@ -1346,3 +1346,689 @@
   "scripts": {}
 }
 ```
+
+## emilkowalski-skills
+
+- 上游來源： https://github.com/emilkowalski/skills
+- 本地路徑： repos/emilkowalski--skills
+- 來源版本： cdc447ac47ade70daa931b5134a56f9ba0b26e95
+- 授權： "See licenseFiles"
+- 授權檔： repos/emilkowalski--skills/LICENSE
+- 套件管理工具： See upstream README
+- 建置狀態： not-run
+- 使用方式： 讀取 SKILL.md；依賴依個別技能需求
+
+```json
+{
+  "engines": null,
+  "scripts": {}
+}
+```
+
+## taste-skill
+
+- 上游來源： https://github.com/Leonxlnx/taste-skill
+- 本地路徑： repos/Leonxlnx--taste-skill
+- 來源版本： 952435f63acece7d2fcb4b4d3c1786c1c43603e0
+- 授權： "See licenseFiles"
+- 授權檔： repos/Leonxlnx--taste-skill/LICENSE
+- 套件管理工具： See upstream README
+- 建置狀態： not-run
+- 使用方式： 讀取 SKILL.md；依賴依個別技能需求
+
+```json
+{
+  "engines": null,
+  "scripts": {}
+}
+```
+
+## jakubkrehel-skills
+
+- 上游來源： https://github.com/jakubkrehel/skills
+- 本地路徑： repos/jakubkrehel--skills
+- 來源版本： 672ae44ace6aaed65b86cbb1e2fd6fbea0e79578
+- 授權： "See licenseFiles"
+- 授權檔： repos/jakubkrehel--skills/LICENSE
+- 套件管理工具： See upstream README
+- 建置狀態： not-run
+- 使用方式： 讀取 SKILL.md；依賴依個別技能需求
+
+```json
+{
+  "engines": null,
+  "scripts": {}
+}
+```
+
+## impeccable
+
+- 上游來源： https://github.com/pbakaus/impeccable
+- 本地路徑： repos/pbakaus--impeccable
+- 來源版本： 89dd7ea1627fa5a68fc528212293fa9e46ee8972
+- 授權： "Apache-2.0"
+- 授權檔： repos/pbakaus--impeccable/LICENSE
+- 套件管理工具： See upstream README
+- 建置狀態： not-run
+- 使用方式： 讀取 SKILL.md；依賴依個別技能需求
+
+```json
+{
+  "engines": {
+    "node": ">=18.19.0"
+  },
+  "scripts": {
+    "build:skills": "bun run scripts/build.js --skip-root-sync",
+    "build:skills:release": "bun run scripts/build.js",
+    "build": "bun run build:skills && mkdir -p build/_data && rm -rf build/_data/dist && cp -R dist build/_data/dist",
+    "build:release": "bun run build:skills:release && mkdir -p build/_data && rm -rf build/_data/dist && cp -R dist build/_data/dist",
+    "build:extension": "node scripts/build-extension.js",
+    "package:vscode": "bun run build:skills && cd dist/vscode && bunx --package @vscode/vsce@3.9.2 vsce package --no-dependencies",
+    "fetch:engine": "node scripts/fetch-engine.mjs",
+    "clean": "rm -rf dist build",
+    "rebuild": "bun run clean && bun run build",
+    "rebuild:release": "bun run clean && bun run build:release",
+    "test": "node scripts/run-tests.mjs default",
+    "test:core": "node scripts/run-tests.mjs core",
+    "test:oracle": "node scripts/run-tests.mjs oracle",
+    "test:detector": "node scripts/run-tests.mjs detector",
+    "test:framework": "node scripts/run-tests.mjs framework",
+    "test:live": "node scripts/run-tests.mjs live",
+    "test:cleanup": "node scripts/run-tests.mjs --cleanup",
+    "test:cli-remote-e2e": "node scripts/run-tests.mjs cli-remote-e2e",
+    "test:plugin-e2e": "node scripts/run-tests.mjs plugin-e2e",
+    "test:live-e2e": "node scripts/run-tests.mjs live-e2e",
+    "test:live-e2e-accept-cleanup": "node scripts/run-tests.mjs live-e2e-accept-cleanup",
+    "test:new-work-e2e": "node scripts/run-tests.mjs new-work-e2e",
+    "test:live-e2e-agent": "node scripts/run-tests.mjs live-e2e-agent",
+    "test:skill-behavior": "node scripts/run-tests.mjs skill-behavior",
+    "test:skill-activation": "node scripts/run-tests.mjs skill-activation",
+    "test:skill-workflow": "node scripts/run-tests.mjs skill-workflow",
+    "test:live-svelte-adapter-deepseek": "node scripts/run-tests.mjs live-svelte-adapter-deepseek",
+    "test:rust-changed": "node scripts/test-rust-changed.mjs",
+    "smoke:hooks": "node scripts/smoke-provider-hooks.mjs",
+    "audit": "bun audit --audit-level=moderate",
+    "prepack": "cp README.md README.repo.md && cp README.npm.md README.md",
+    "postpack": "cp README.repo.md README.md && rm README.repo.md",
+    "release:skill": "node scripts/release.mjs skill",
+    "release:cli": "node scripts/release.mjs cli",
+    "release:ext": "node scripts/release.mjs extension",
+    "release:engine": "node scripts/release.mjs engine",
+    "release:platform-packages": "node scripts/publish-platform-packages.mjs",
+    "check:engine-release": "node scripts/check-engine-release.mjs",
+    "build:component-review": "bun scripts/build-component-review.mjs"
+  }
+}
+```
+
+## vercel-agent-skills
+
+- 上游來源： https://github.com/vercel-labs/agent-skills
+- 本地路徑： repos/vercel-labs--agent-skills
+- 來源版本： 5a37a6329fbad3666c3207392a6a7c0110e92efb
+- 授權： "See licenseFiles"
+- 授權檔： 
+- 套件管理工具： See upstream README
+- 建置狀態： not-run
+- 使用方式： 讀取 SKILL.md；依賴依個別技能需求
+
+```json
+{
+  "engines": null,
+  "scripts": {}
+}
+```
+
+## mengto-skills
+
+- 上游來源： https://github.com/MengTo/Skills
+- 本地路徑： repos/MengTo--Skills
+- 來源版本： 93b6c196a1c0511128a82be7d23ed25f0e7a1d6b
+- 授權： "See licenseFiles"
+- 授權檔： repos/MengTo--Skills/LICENSE
+- 套件管理工具： See upstream README
+- 建置狀態： not-run
+- 使用方式： 讀取 SKILL.md；依賴依個別技能需求
+
+```json
+{
+  "engines": null,
+  "scripts": {}
+}
+```
+
+## radix-ui
+
+- 上游來源： https://github.com/radix-ui/primitives
+- 本地路徑： repos/radix-ui--primitives
+- 來源版本： eb3a2b7091293e27df8f9ba906632d8daa3d81a3
+- 授權： "MIT"
+- 授權檔： repos/radix-ui--primitives/LICENSE
+- 套件管理工具： pnpm@11.5.0
+- 建置狀態： not-run
+- 使用方式： 使用上游指定的套件管理工具安裝依賴，再依下列指令建置
+
+```json
+{
+  "engines": null,
+  "scripts": {
+    "lint": "pnpm -r --no-bail run lint",
+    "types:check": "pnpm -r --no-bail --parallel run typecheck",
+    "test": "vitest",
+    "storybook": "pnpm --filter=@repo/storybook run dev -p 9009 --no-open",
+    "storybook:build": "BROWSER=none pnpm --filter=@repo/storybook run build",
+    "storybook:serve": "pnpm --filter=@repo/storybook run serve",
+    "e2e": "playwright test",
+    "e2e:ui": "playwright test --ui",
+    "e2e:install": "playwright install --with-deps chromium",
+    "dev": "pnpm run storybook",
+    "dev:ssr": "pnpm --filter=@repo/ssr-testing dev",
+    "build-storybook": "pnpm --filter=@repo/storybook run build",
+    "build": "pnpm -r --parallel --filter \"./packages/**/*\" run build",
+    "build:ci": "pnpm -r --workspace-concurrency=4 --filter \"./packages/**/*\" run build",
+    "clean": "pnpm -r run clean",
+    "reset": "rm -rf node_modules && pnpm -r run reset",
+    "bump:stable": "changeset version && pnpm format",
+    "bump:next": "changeset version --snapshot",
+    "bump:check": "changeset status --since=main",
+    "release:stable": "pnpm publish -r --access public",
+    "release:stable:ci": "changeset publish",
+    "release:next": "pnpm publish -r --access public --tag next",
+    "format": "oxfmt --write",
+    "format:check": "oxfmt --check"
+  }
+}
+```
+
+## floating-ui
+
+- 上游來源： https://github.com/floating-ui/floating-ui
+- 本地路徑： repos/floating-ui--floating-ui
+- 來源版本： c3042f1f37d96dfadff1d8894daa31e120d89ed4
+- 授權： "MIT"
+- 授權檔： repos/floating-ui--floating-ui/LICENSE
+- 套件管理工具： pnpm@9.6.0
+- 建置狀態： not-run
+- 使用方式： 使用上游指定的套件管理工具安裝依賴，再依下列指令建置
+
+```json
+{
+  "engines": {
+    "node": ">=20.19.0",
+    "pnpm": ">=8.13.1"
+  },
+  "scripts": {
+    "lint": "turbo lint",
+    "format": "turbo format",
+    "playwright": "turbo playwright",
+    "playwright:update": "turbo playwright -- -u",
+    "build": "turbo build",
+    "build:api": "turbo build:api",
+    "clean": "turbo clean",
+    "publint": "turbo publint",
+    "test": "turbo test",
+    "prepack": "turbo prepack",
+    "typecheck": "turbo typecheck",
+    "release": "turbo prepack && turbo publint && changeset publish"
+  }
+}
+```
+
+## cmdk
+
+- 上游來源： https://github.com/pacocoursey/cmdk
+- 本地路徑： repos/pacocoursey--cmdk
+- 來源版本： dd2250ed608443e8f32bafc5fa2d1d07a3746aa3
+- 授權： "See licenseFiles"
+- 授權檔： repos/pacocoursey--cmdk/LICENSE.md
+- 套件管理工具： pnpm@8.8.0
+- 建置狀態： not-run
+- 使用方式： 使用上游指定的套件管理工具安裝依賴，再依下列指令建置
+
+```json
+{
+  "engines": null,
+  "scripts": {
+    "build": "pnpm -F cmdk build",
+    "dev": "pnpm -F cmdk build --watch",
+    "website": "pnpm -F cmdk-website dev",
+    "testsite": "pnpm -F cmdk-tests dev",
+    "format": "prettier '**/*.{js,jsx,ts,tsx,json,md,mdx,css,scss,yaml,yml}' --write",
+    "preinstall": "npx only-allow pnpm",
+    "test:format": "prettier '**/*.{js,jsx,ts,tsx,json,md,mdx,css,scss,yaml,yml}' --check",
+    "test": "playwright test"
+  }
+}
+```
+
+## sonner
+
+- 上游來源： https://github.com/emilkowalski/sonner
+- 本地路徑： repos/emilkowalski--sonner
+- 來源版本： 8e4662b39255120b62138312058f5d77c0139a5e
+- 授權： "MIT"
+- 授權檔： repos/emilkowalski--sonner/LICENSE.md
+- 套件管理工具： pnpm@9.15.9
+- 建置狀態： not-run
+- 使用方式： 使用上游指定的套件管理工具安裝依賴，再依下列指令建置
+
+```json
+{
+  "engines": null,
+  "scripts": {
+    "dev": "bunchee --watch",
+    "build": "bunchee && cp src/styles.css dist/styles.css",
+    "type-check": "tsc --noEmit",
+    "dev:website": "turbo run dev --filter=website...",
+    "dev:test": "turbo run dev --filter=test...",
+    "format": "prettier --write .",
+    "test": "playwright test"
+  }
+}
+```
+
+## embla-carousel
+
+- 上游來源： https://github.com/davidjerleke/embla-carousel
+- 本地路徑： repos/davidjerleke--embla-carousel
+- 來源版本： 0423b61463dd6f095d7aca810a49bbf194d6c291
+- 授權： "MIT"
+- 授權檔： repos/davidjerleke--embla-carousel/LICENSE
+- 套件管理工具： yarn@3.3.1
+- 建置狀態： not-run
+- 使用方式： 使用上游指定的套件管理工具安裝依賴，再依下列指令建置
+
+```json
+{
+  "engines": null,
+  "scripts": {
+    "eslint:report": "yarn workspaces foreach -v --exclude \"{embla-carousel-monorepo,embla-carousel-playground-vanilla,embla-carousel-playground-react,embla-carousel-playground-solid,embla-carousel-playground-vue,embla-carousel-playground-svelte}\" run eslint:report",
+    "prettier:report": "prettier \"**/*.{js,jsx,tsx,ts,scss,json}\" --check",
+    "lint": "npm-run-all prettier:report eslint:report",
+    "format": "prettier \"**/*.{js,jsx,tsx,ts,scss,json}\" --write",
+    "test": "yarn workspaces foreach -v --exclude \"{embla-carousel-monorepo,embla-carousel-playground-vanilla,embla-carousel-playground-react,embla-carousel-playground-solid,embla-carousel-playground-vue,embla-carousel-playground-svelte}\" run test",
+    "watch:package-vanilla": "yarn workspace embla-carousel run start",
+    "watch:package-react": "yarn workspace embla-carousel-react run start",
+    "watch:package-solid": "yarn workspace embla-carousel-solid run start",
+    "watch:package-vue": "yarn workspace embla-carousel-vue run start",
+    "watch:package-svelte": "yarn workspace embla-carousel-svelte run start",
+    "watch:playground-vanilla": "yarn workspace embla-carousel-playground-vanilla run dev",
+    "watch:playground-react": "yarn workspace embla-carousel-playground-react run dev",
+    "watch:playground-solid": "yarn workspace embla-carousel-playground-solid run dev",
+    "watch:playground-vue": "yarn workspace embla-carousel-playground-vue run dev",
+    "watch:playground-svelte": "yarn workspace embla-carousel-playground-svelte run dev",
+    "start": "yarn workspace embla-carousel-website run dev",
+    "start:vanilla": "npm-run-all --parallel watch:package-vanilla watch:playground-vanilla",
+    "start:react": "npm-run-all --parallel watch:package-vanilla watch:package-react watch:playground-react",
+    "start:solid": "npm-run-all --parallel watch:package-vanilla watch:package-solid watch:playground-solid",
+    "start:vue": "npm-run-all --parallel watch:package-vanilla watch:package-vue watch:playground-vue",
+    "start:svelte": "npm-run-all --parallel watch:package-vanilla watch:package-svelte watch:playground-svelte",
+    "build": "npm-run-all build:packages format",
+    "build:packages": "yarn workspaces foreach -vt --exclude \"{embla-carousel-monorepo,embla-carousel-playground-vanilla,embla-carousel-playground-react,embla-carousel-playground-solid,embla-carousel-playground-vue,embla-carousel-playground-svelte,embla-carousel-website}\" run build",
+    "build:package-readmes": "npx ts-node --project scripts/tsconfig.json scripts/create-readmes/index.ts --templatePath=scripts/create-readmes/readme-template.md",
+    "build:docs": "yarn workspace embla-carousel-website run predeploy",
+    "version:patch": "yarn workspaces foreach version patch && yarn version:push",
+    "version:minor": "yarn workspaces foreach version minor && yarn version:push",
+    "version:major": "yarn workspaces foreach version major && yarn version:push",
+    "version:create": "git add -A && git commit -m \"$npm_package_version\" && git tag v$npm_package_version",
+    "version:push": "yarn install && yarn build && yarn build:package-readmes && yarn format && yarn version:create && git add -A && git push && git push --tags"
+  }
+}
+```
+
+## dnd-kit
+
+- 上游來源： https://github.com/clauderic/dnd-kit
+- 本地路徑： repos/clauderic--dnd-kit
+- 來源版本： ccaf3d583903a5d0b68616310a24aec891ee0d69
+- 授權： "See licenseFiles"
+- 授權檔： repos/clauderic--dnd-kit/LICENSE
+- 套件管理工具： bun@1.3.11
+- 建置狀態： not-run
+- 使用方式： 使用上游指定的套件管理工具安裝依賴，再依下列指令建置
+
+```json
+{
+  "engines": null,
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev --concurrency 20",
+    "test": "turbo run test",
+    "test:e2e": "turbo run test:e2e",
+    "lint": "turbo run lint",
+    "clean": "turbo run clean && rm -rf node_modules",
+    "format": "prettier --write \"**/*.{ts,tsx,md}\"",
+    "changeset": "changeset",
+    "version-packages": "changeset version",
+    "release": "changeset publish",
+    "version-packages:beta": "changeset version --snapshot beta",
+    "release:beta": "changeset publish --snapshot --tag beta"
+  }
+}
+```
+
+## recharts
+
+- 上游來源： https://github.com/recharts/recharts
+- 本地路徑： repos/recharts--recharts
+- 來源版本： 10c385e9fd9245fe23432c2657a1fa1b94f82e83
+- 授權： "MIT"
+- 授權檔： repos/recharts--recharts/LICENSE
+- 套件管理工具： See upstream README
+- 建置狀態： not-run
+- 使用方式： 使用上游指定的套件管理工具安裝依賴，再依下列指令建置
+
+```json
+{
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "prepare": "husky || true",
+    "prebuild": "npm run omnidoc",
+    "build": "npm run build-types && npm run build-cjs && npm run build-es6 && npm run build-umd && npm run test-build-output",
+    "build-cjs": "rimraf lib && cross-env NODE_ENV=commonjs babel ./src -d lib --extensions '.js,.ts,.tsx'",
+    "build-es6": "rimraf es6 && cross-env NODE_ENV=es6 babel ./src -d es6 --extensions '.js,.ts,.tsx'",
+    "build-umd": "rimraf umd && cross-env NODE_ENV=production webpack -o umd",
+    "build-types": "rimraf types && npm run tsc",
+    "check-types": "npm run check-types-lib && npm run check-types-test && npm run check-types-storybook && npm run check-types-test-vr && npm run check-types-website",
+    "check-types-lib": "tsc --noEmit --incremental --tsBuildInfoFile ./node_modules/.cache/tsbuildinfo/lib-check.tsbuildinfo",
+    "check-types-test": "tsc --project test/tsconfig.json",
+    "check-types-storybook": "tsc --project storybook/tsconfig.json",
+    "check-types-test-vr": "tsc --project test-vr/tsconfig.json",
+    "check-types-website": "tsc --project www/tsconfig.json",
+    "check-playwright-versions": "node scripts/check-playwright-versions.mjs",
+    "check-orphan-snapshots": "node scripts/check-orphan-snapshots.mjs",
+    "check-eslint-suppressions": "node scripts/check-eslint-suppressions.mjs",
+    "test": "vitest run --config vitest.config.mts --project unit:*",
+    "test-lib": "vitest run --config vitest.config.mts --project unit:lib",
+    "test-website": "vitest run --config vitest.config.mts --project unit:website",
+    "test-coverage": "vitest run --config vitest.config.mts --coverage --project unit:*",
+    "test-omnidoc": "vitest run --project unit:omnidoc --config vitest.config.mts",
+    "test-exports": "vitest run scripts/verify-exports.test.ts",
+    "test-treeshaking": "vitest run scripts/treeshaking.test.ts scripts/generate-bundle-data.test.ts",
+    "omnidoc": "npm exec --prefix ./www -- tsx ./omnidoc/generateAll.ts",
+    "test-mutation": "stryker run",
+    "test-mutation-file": "stryker run --checkers \"\" --incremental --mutate",
+    "test-watch": "vitest --config vitest.config.mts --project unit:*",
+    "lint": "eslint . --cache --cache-location node_modules/.cache/eslint/.eslintcache",
+    "autofix": "eslint . --fix",
+    "analyse": "cross-env NODE_ENV=analyse webpack -o umd/Recharts.js",
+    "trace-bundle": "node scripts/trace-bundle.ts",
+    "generate-bundle-data": "npm exec --prefix ./www -- tsx ./scripts/generate-bundle-data.ts",
+    "prettier": "prettier . --write",
+    "tsc": "tsc",
+    "storybook-doctor": "npx storybook doctor --config-dir storybook",
+    "storybook": "npx storybook dev -p 6006 -c storybook",
+    "build-storybook": "npx storybook build -o storybook/public -c storybook",
+    "chromatic": "npx chromatic",
+    "test-build-output": "vitest run --project build-output --config vitest.config.mts",
+    "test-storybook": "vitest --config vitest.config.mts --project storybook",
+    "test-vr:prepare": "docker compose up -d --build",
+    "test-vr:dev": "vite --config test-vr/vite.config.ts",
+    "test-vr": "docker compose run --rm test-vr playwright-test",
+    "test-vr:update": "docker compose run --rm test-vr playwright-test --update-snapshots changed",
+    "test-vr:ui": "docker compose run -p 8080:8080 -p 3100:3100 --rm test-vr sh -c 'npx vite --config test-vr/vite.config.ts --host 0.0.0.0 --port 3100 --strictPort & exec playwright-test --ui --ui-host=0.0.0.0 --ui-port=8080'",
+    "test-vr:report": "npx playwright show-report test-vr/playwright-report",
+    "bundlewatch": "bundlewatch --config .bundlewatch.config.json",
+    "lgtm": "npm run build && npm run lint && npm run test && npm run check-types"
+  }
+}
+```
+
+## axe-core
+
+- 上游來源： https://github.com/dequelabs/axe-core
+- 本地路徑： repos/dequelabs--axe-core
+- 來源版本： 32d9bd503128d4b52d818ca89140c1debe5d70d5
+- 授權： "MPL-2.0"
+- 授權檔： repos/dequelabs--axe-core/LICENSE, repos/dequelabs--axe-core/LICENSE-3RD-PARTY.txt
+- 套件管理工具： pnpm@11.17.0
+- 建置狀態： not-run
+- 使用方式： 使用上游指定的套件管理工具安裝依賴，再依下列指令建置
+
+```json
+{
+  "engines": {
+    "node": ">=4"
+  },
+  "scripts": {
+    "start": "http-server -a \"\" -p 9876 --silent",
+    "develop": "node build/run-build.mjs --watch",
+    "api-docs": "jsdoc --configure .jsdoc.json",
+    "build": "node build/run-build.mjs",
+    "translate": "node build/run-build.mjs translate",
+    "eslint": "eslint --color --format stylish '{lib,test}/**/*.{js,mjs}' 'build/**/*.mjs' 'doc/**/*.{js,mjs}' '.github/bin/*.mjs'",
+    "test": "pnpm run test:tsc && run-s \"test:unit:* -- {@}\" --",
+    "test:tsc": "tsc",
+    "test:unit": "web-test-runner --config test/wtr.config.mjs",
+    "test:debug": "web-test-runner --config test/wtr.debug.config.mjs --manual",
+    "build:integration-tests": "node build/generate-integration-tests.js",
+    "test:unit:core": "web-test-runner --config test/wtr.config.mjs --files 'test/core/**/*.js'",
+    "test:unit:commons": "web-test-runner --config test/wtr.config.mjs --files 'test/commons/**/*.js'",
+    "test:unit:rule-matches": "web-test-runner --config test/wtr.config.mjs --files 'test/rule-matches/**/*.js'",
+    "test:unit:checks": "web-test-runner --config test/wtr.config.mjs --files 'test/checks/**/*.js'",
+    "test:unit:api": "web-test-runner --config test/wtr.config.mjs --files 'test/integration/api/**/*.js'",
+    "test:unit:integration": "web-test-runner --config test/wtr.config.mjs --files 'tmp/integration-tests/**/*.test.js'",
+    "test:unit:virtual-rules": "web-test-runner --config test/wtr.config.mjs --files 'test/integration/virtual-rules/**/*.js'",
+    "test:unit:gather-internals": "web-test-runner --config test/wtr.config.mjs --files 'test/gather-internals/**/*.js'",
+    "integration": "node test/integration/full/test-webdriver.js",
+    "integration:apg": "mocha --fail-zero test/aria-practices/*.spec.js",
+    "integration:chrome": "pnpm run integration -- browser=Chrome",
+    "integration:firefox": "pnpm run integration -- browser=Firefox",
+    "test:integration": "pnpm run test:integration:chrome",
+    "test:integration:chrome": "start-server-and-test 9876 integration:chrome",
+    "test:integration:firefox": "start-server-and-test 9876 integration:firefox",
+    "test:examples": "node ./doc/examples/test-examples",
+    "test:act": "mocha --fail-zero test/act-rules/*.spec.js",
+    "test:apg": "start-server-and-test 9876 integration:apg",
+    "test:locales": "mocha test/test-locales.js",
+    "test:virtual-rules": "mocha test/test-virtual-rules.js",
+    "test:rule-help-version": "mocha test/test-rule-help-version.js",
+    "test:node": "node test/node/node.js",
+    "test:jsdom": "mocha test/node/jsdom.js",
+    "version": "echo \"use 'pnpm run release' to bump axe-core version\" && exit 1",
+    "release": "git fetch origin --tags --force && commit-and-tag-version -a",
+    "rule-gen": "node build/rule-generator.mjs",
+    "sri-update": "pnpm run build && node build/sri-update.mjs && git add sri-history.json",
+    "sri-validate": "node build/sri-update.mjs --validate",
+    "fmt": "prettier --write .",
+    "fmt:check": "prettier --check .",
+    "perf:report": "node perf/report.js",
+    "prepare": "husky",
+    "prebuild": "node ./build/check-node-version.mjs",
+    "pretest": "node ./build/check-node-version.mjs",
+    "pretest:unit:integration": "pnpm run build:integration-tests",
+    "test:build": "node --test build/run-build/*.test.mjs",
+    "validate": "node build/run-build.mjs validate",
+    "postbuild": "prettier --write ./locales/_template.json ./doc/rule-descriptions.md"
+  }
+}
+```
+
+## motion
+
+- 上游來源： https://github.com/motiondivision/motion
+- 本地路徑： repos/motiondivision--motion
+- 來源版本： 6390e6d2ddde40128258aaa0499587505f008f1e
+- 授權： "MIT"
+- 授權檔： repos/motiondivision--motion/LICENSE.md
+- 套件管理工具： yarn@3.6.4
+- 建置狀態： not-run
+- 使用方式： 使用上游指定的套件管理工具安裝依賴，再依下列指令建置
+
+```json
+{
+  "engines": null,
+  "scripts": {
+    "build": "turbo run build",
+    "watch": "turbo run watch",
+    "dev": "turbo run dev",
+    "dev-server": "turbo run dev-server",
+    "test": "turbo run test --filter='./packages/*' && turbo run typecheck --filter='./packages/*'",
+    "test-playwright": "turbo run build && yarn playwright test",
+    "test-ci": "turbo run test-ci --no-cache",
+    "measure": "turbo run measure --force && node dev/inc/bundlesize.mjs",
+    "size": "node dev/inc/size-scenarios.mjs",
+    "version": "yarn install && git stage yarn.lock",
+    "prepare": "turbo run build measure",
+    "generate-changelog-csv": "node scripts/generate-changelog.js",
+    "new": "yarn generate-changelog-csv && yarn test-playwright && lerna publish from-package && yarn push-to-site",
+    "new-alpha": "turbo run build && lerna publish from-package --canary --preid alpha",
+    "push-to-site": "node scripts/push-to-site.js",
+    "notify-slack": "NODE_ENV=production node scripts/notify-slack.js",
+    "test-notify-slack": "NODE_ENV=development node scripts/notify-slack.js"
+  }
+}
+```
+
+## motion-canvas
+
+- 上游來源： https://github.com/motion-canvas/motion-canvas
+- 本地路徑： repos/motion-canvas--motion-canvas
+- 來源版本： 7b91435c301d530351dcf5ebb91dd139c002e405
+- 授權： "See licenseFiles"
+- 授權檔： repos/motion-canvas--motion-canvas/LICENSE
+- 套件管理工具： See upstream README
+- 建置狀態： not-run
+- 使用方式： 使用上游指定的套件管理工具安裝依賴，再依下列指令建置
+
+```json
+{
+  "engines": null,
+  "scripts": {
+    "prepare": "husky install",
+    "core:dev": "npm run dev -w packages/core",
+    "core:build": "npm run build -w packages/core",
+    "core:bundle": "npm run bundle -w packages/core",
+    "core:test": "npm run test -w packages/core",
+    "2d:dev": "npm run dev -w packages/2d",
+    "2d:build": "npm run build -w packages/2d",
+    "2d:bundle": "npm run bundle -w packages/2d",
+    "2d:test": "npm run test -w packages/2d",
+    "ui:dev": "npm run dev -w packages/ui",
+    "ui:build": "npm run build -w packages/ui",
+    "ui:showcase": "npm run showcase -w packages/ui",
+    "ui:type": "npm run type -w packages/ui",
+    "template:dev": "npm run dev -w packages/template",
+    "template:build": "npm run build -w packages/template",
+    "examples:dev": "npm run dev -w packages/examples",
+    "examples:build": "npm run build -w packages/examples",
+    "player:dev": "npm run dev -w packages/player",
+    "player:build": "npm run build -w packages/player",
+    "docs:dev": "npm run dev -w packages/docs",
+    "docs:build": "npm run build -w packages/docs",
+    "docs:blog": "npm run blog -w packages/docs",
+    "vite-plugin:dev": "npm run dev -w packages/vite-plugin",
+    "vite-plugin:build": "npm run build -w packages/vite-plugin",
+    "e2e:test": "npm run test -w packages/e2e",
+    "eslint": "eslint \"**/*.ts?(x)\"",
+    "eslint:fix": "eslint --fix \"**/*.ts?(x)\"",
+    "prettier": "prettier --check .",
+    "prettier:fix": "prettier --write ."
+  }
+}
+```
+
+## animejs
+
+- 上游來源： https://github.com/juliangarnier/anime
+- 本地路徑： repos/juliangarnier--anime
+- 來源版本： 01b81be1df6843ccfe0a71c0699a746bf740dd77
+- 授權： "MIT"
+- 授權檔： repos/juliangarnier--anime/LICENSE.md
+- 套件管理工具： See upstream README
+- 建置狀態： not-run
+- 使用方式： 使用上游指定的套件管理工具安裝依賴，再依下列指令建置
+
+```json
+{
+  "engines": null,
+  "scripts": {
+    "dev": "nodemon --quiet --watch src --ext js --exec \"rollup -c && tsc -p tsconfig.types.json && echo '\\n\\033[32m✓ modules and types compiled\\n\\033[36m⊙ watching for changes...\\n\\033[0m'\"",
+    "dev:test": "npm run dev & npm run test:browser",
+    "build": "rm -rf dist && build=true rollup -c && tsc -p tsconfig.types.json && echo '\\n\\033[32m✓ build completed\\n\\033[0m'",
+    "test:browser": "browser-sync start --startPath tests/index.html --server --files 'dist/modules/**/*.js' 'tests/suites/**/*.js' --no-notify --directory",
+    "test:node": "node --allow-natives-syntax \"node_modules/.bin/mocha\" -u tdd --timeout 20000 \"./tests/suites/node.test.js\"",
+    "open:examples": "browser-sync start --startPath examples --server --no-notify --directory --files '**/*.js'",
+    "typecheck": "tsc -p . && tsc -p tests && tsc -p examples",
+    "typecheck:examples": "tsc -p examples",
+    "typecheck:tests": "tsc -p tests"
+  }
+}
+```
+
+## auto-animate
+
+- 上游來源： https://github.com/formkit/auto-animate
+- 本地路徑： repos/formkit--auto-animate
+- 來源版本： cdaef5660220f562770f84fec6733a13b97438e8
+- 授權： "MIT"
+- 授權檔： repos/formkit--auto-animate/LICENSE
+- 套件管理工具： pnpm@10.14.0+sha512.ad27a79641b49c3e481a16a805baa71817a04bbe06a38d17e60e2eaee83f6a146c6a688125f5792e48dd5ba30e7da52a5cda4c3992b9ccf333f9ce223af84748
+- 建置狀態： not-run
+- 使用方式： 使用上游指定的套件管理工具安裝依賴，再依下列指令建置
+
+```json
+{
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "dev": "cd docs && vite --config=./vite.config.ts",
+    "build": "node ./build/build.mjs",
+    "build-docs": "cd docs && vite-ssg build --config=./vite.config.ts",
+    "release": "bumpp && node ./build/build.mjs --publish",
+    "nuxt:dev": "nuxi dev build/nuxt-playground",
+    "playwright:install": "pnpm exec playwright install",
+    "test:e2e": "playwright test",
+    "test:e2e:headed": "playwright test --headed --project=chromium",
+    "test:e2e:ui": "playwright test --ui",
+    "test:e2e:leak": "LEAK_STRICT=1 playwright test -g memory --project=chromium",
+    "test:e2e:visual": "VISUAL=1 playwright test -g 'Visual:' --project=chromium"
+  }
+}
+```
+
+## lottie-web
+
+- 上游來源： https://github.com/airbnb/lottie-web
+- 本地路徑： repos/airbnb--lottie-web
+- 來源版本： bede03d25d232826e0c9dca1733d542d8a7754fb
+- 授權： "MIT"
+- 授權檔： repos/airbnb--lottie-web/LICENSE.md
+- 套件管理工具： See upstream README
+- 建置狀態： not-run
+- 使用方式： 使用上游指定的套件管理工具安裝依賴，再依下列指令建置
+
+```json
+{
+  "engines": null,
+  "scripts": {
+    "build": "npx eslint ./player/js/**/* && rollup -c && node tasks/build_worker",
+    "build_test": "node tasks/build.js",
+    "lint": "npx eslint ./player/js/**/*",
+    "lint:fix": "npx eslint ./player/js/**/* --fix",
+    "test:create": "node test/index.js",
+    "test:compare": "node test/index.js -s compare"
+  }
+}
+```
+
+## svg-spinners
+
+- 上游來源： https://github.com/n3r4zzurr0/svg-spinners
+- 本地路徑： repos/n3r4zzurr0--svg-spinners
+- 來源版本： abfa05c49acf005b8b1e0ef8eb25a67a7057eb20
+- 授權： "See licenseFiles"
+- 授權檔： repos/n3r4zzurr0--svg-spinners/LICENSE
+- 套件管理工具： See upstream README
+- 建置狀態： not-run
+- 使用方式： 請閱讀上游 README 的 Python、Docker 或其他執行需求
+
+```json
+{
+  "engines": null,
+  "scripts": {}
+}
+```

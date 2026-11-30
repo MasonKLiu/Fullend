@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "dnd-kit",
+  "name": "dnd kit",
+  "repo": "clauderic/dnd-kit",
+  "url": "https://github.com/clauderic/dnd-kit",
+  "category": "components",
+  "subpath": "",
+  "description": "輕量、模組化且支援鍵盤無障礙的 React 拖曳排序工具包",
+  "licenseNote": "以下載版本 LICENSE 為準",
+  "requirements": "React 前端專案",
+  "tags": [
+    "react",
+    "drag-and-drop",
+    "sortable",
+    "components"
+  ],
+  "localPath": "repos/clauderic--dnd-kit",
+  "collection": "curated-x-2026-11",
+  "integrationLevel": "source-index-only",
+  "reviewedAt": "2026-11-30",
+  "recommendation": "建議收錄",
+  "executionStatus": "尚未安裝與實測",
+  "sourceEvidence": "https://github.com/clauderic/dnd-kit",
+  "source": {
+    "status": "downloaded",
+    "commit": "ccaf3d583903a5d0b68616310a24aec891ee0d69",
+    "downloadedAt": "2026-11-30T06:45:10.758Z"
+  },
+  "available": true,
+  "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\clauderic--dnd-kit",
+  "runtime": {
+    "id": "dnd-kit",
+    "repo": "clauderic/dnd-kit",
+    "localPath": "repos/clauderic--dnd-kit",
+    "available": true,
+    "commit": "ccaf3d583903a5d0b68616310a24aec891ee0d69",
+    "license": "See licenseFiles",
+    "licenseFiles": [
+      "repos/clauderic--dnd-kit/LICENSE"
+    ],
+    "packageManager": "bun@1.3.11",
+    "engines": null,
+    "scripts": {
+      "build": "turbo run build",
+      "dev": "turbo run dev --concurrency 20",
+      "test": "turbo run test",
+      "test:e2e": "turbo run test:e2e",
+      "lint": "turbo run lint",
+      "clean": "turbo run clean && rm -rf node_modules",
+      "format": "prettier --write \"**/*.{ts,tsx,md}\"",
+      "changeset": "changeset",
+      "version-packages": "changeset version",
+      "release": "changeset publish",
+      "version-packages:beta": "changeset version --snapshot beta",
+      "release:beta": "changeset publish --snapshot --tag beta"
+    },
+    "execution": "使用上游指定的套件管理工具安裝依賴，再依下列指令建置",
+    "buildStatus": "not-run"
+  },
+  "tools": {
+    "inspect": {
+      "name": "get_project",
+      "arguments": {
+        "id": "dnd-kit"
+      }
+    },
+    "files": {
+      "name": "list_source_files",
+      "arguments": {
+        "id": "dnd-kit"
+      }
+    },
+    "search": {
+      "name": "search_library",
+      "arguments": {
+        "project": "dnd-kit",
+        "query": "YOUR_QUERY"
+      }
+    },
+    "read": {
+      "name": "read_source",
+      "arguments": {
+        "id": "dnd-kit",
+        "path": "RELATIVE_FILE"
+      }
+    }
+  }
+}

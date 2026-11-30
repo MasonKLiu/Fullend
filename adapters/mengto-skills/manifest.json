@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "mengto-skills",
+  "name": "MengTo Design Skills",
+  "repo": "MengTo/Skills",
+  "url": "https://github.com/MengTo/Skills",
+  "category": "skills",
+  "subpath": "",
+  "description": "設計師導向 Agent 技能集（含 beautiful-shadows 自然層次陰影規範）",
+  "licenseNote": "以下載版本 LICENSE 為準",
+  "requirements": "讀取 SKILL.md；搭配 Tailwind CSS 或現代 CSS 樣式系統",
+  "tags": [
+    "skills",
+    "shadows",
+    "tailwind",
+    "design"
+  ],
+  "localPath": "repos/MengTo--Skills",
+  "collection": "curated-x-2026-11",
+  "integrationLevel": "source-index-only",
+  "reviewedAt": "2026-11-30",
+  "recommendation": "建議收錄",
+  "executionStatus": "尚未安裝與實測",
+  "sourceEvidence": "https://github.com/MengTo/Skills",
+  "source": {
+    "status": "downloaded",
+    "commit": "93b6c196a1c0511128a82be7d23ed25f0e7a1d6b",
+    "downloadedAt": "2026-11-30T06:44:55.268Z"
+  },
+  "available": true,
+  "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\MengTo--Skills",
+  "runtime": {
+    "id": "mengto-skills",
+    "repo": "MengTo/Skills",
+    "localPath": "repos/MengTo--Skills",
+    "available": true,
+    "commit": "93b6c196a1c0511128a82be7d23ed25f0e7a1d6b",
+    "license": "See licenseFiles",
+    "licenseFiles": [
+      "repos/MengTo--Skills/LICENSE"
+    ],
+    "packageManager": null,
+    "engines": null,
+    "scripts": {},
+    "execution": "讀取 SKILL.md；依賴依個別技能需求",
+    "buildStatus": "not-run"
+  },
+  "tools": {
+    "inspect": {
+      "name": "get_project",
+      "arguments": {
+        "id": "mengto-skills"
+      }
+    },
+    "files": {
+      "name": "list_source_files",
+      "arguments": {
+        "id": "mengto-skills"
+      }
+    },
+    "search": {
+      "name": "search_library",
+      "arguments": {
+        "project": "mengto-skills",
+        "query": "YOUR_QUERY"
+      }
+    },
+    "read": {
+      "name": "read_source",
+      "arguments": {
+        "id": "mengto-skills",
+        "path": "RELATIVE_FILE"
+      }
+    }
+  }
+}

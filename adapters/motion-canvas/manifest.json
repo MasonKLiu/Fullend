@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "id": "motion-canvas",
+  "name": "Motion Canvas",
+  "repo": "motion-canvas/motion-canvas",
+  "url": "https://github.com/motion-canvas/motion-canvas",
+  "category": "video",
+  "subpath": "",
+  "description": "以 TypeScript 撰寫程式化向量動畫與即時預覽渲染影片",
+  "licenseNote": "以下載版本 LICENSE 為準",
+  "requirements": "Node.js、Vite 與瀏覽器預覽環境",
+  "tags": [
+    "影片 渲染",
+    "motion-canvas",
+    "typescript",
+    "animation"
+  ],
+  "localPath": "repos/motion-canvas--motion-canvas",
+  "collection": "curated-x-2026-11",
+  "integrationLevel": "source-index-only",
+  "reviewedAt": "2026-11-30",
+  "recommendation": "建議收錄",
+  "executionStatus": "尚未安裝與實測",
+  "sourceEvidence": "https://github.com/motion-canvas/motion-canvas",
+  "source": {
+    "status": "downloaded",
+    "commit": "7b91435c301d530351dcf5ebb91dd139c002e405",
+    "downloadedAt": "2026-11-30T06:45:53.837Z"
+  },
+  "available": true,
+  "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\motion-canvas--motion-canvas",
+  "runtime": {
+    "id": "motion-canvas",
+    "repo": "motion-canvas/motion-canvas",
+    "localPath": "repos/motion-canvas--motion-canvas",
+    "available": true,
+    "commit": "7b91435c301d530351dcf5ebb91dd139c002e405",
+    "license": "See licenseFiles",
+    "licenseFiles": [
+      "repos/motion-canvas--motion-canvas/LICENSE"
+    ],
+    "packageManager": null,
+    "engines": null,
+    "scripts": {
+      "prepare": "husky install",
+      "core:dev": "npm run dev -w packages/core",
+      "core:build": "npm run build -w packages/core",
+      "core:bundle": "npm run bundle -w packages/core",
+      "core:test": "npm run test -w packages/core",
+      "2d:dev": "npm run dev -w packages/2d",
+      "2d:build": "npm run build -w packages/2d",
+      "2d:bundle": "npm run bundle -w packages/2d",
+      "2d:test": "npm run test -w packages/2d",
+      "ui:dev": "npm run dev -w packages/ui",
+      "ui:build": "npm run build -w packages/ui",
+      "ui:showcase": "npm run showcase -w packages/ui",
+      "ui:type": "npm run type -w packages/ui",
+      "template:dev": "npm run dev -w packages/template",
+      "template:build": "npm run build -w packages/template",
+      "examples:dev": "npm run dev -w packages/examples",
+      "examples:build": "npm run build -w packages/examples",
+      "player:dev": "npm run dev -w packages/player",
+      "player:build": "npm run build -w packages/player",
+      "docs:dev": "npm run dev -w packages/docs",
+      "docs:build": "npm run build -w packages/docs",
+      "docs:blog": "npm run blog -w packages/docs",
+      "vite-plugin:dev": "npm run dev -w packages/vite-plugin",
+      "vite-plugin:build": "npm run build -w packages/vite-plugin",
+      "e2e:test": "npm run test -w packages/e2e",
+      "eslint": "eslint \"**/*.ts?(x)\"",
+      "eslint:fix": "eslint --fix \"**/*.ts?(x)\"",
+      "prettier": "prettier --check .",
+      "prettier:fix": "prettier --write ."
+    },
+    "execution": "使用上游指定的套件管理工具安裝依賴，再依下列指令建置",
+    "buildStatus": "not-run"
+  },
+  "tools": {
+    "inspect": {
+      "name": "get_project",
+      "arguments": {
+        "id": "motion-canvas"
+      }
+    },
+    "files": {
+      "name": "list_source_files",
+      "arguments": {
+        "id": "motion-canvas"
+      }
+    },
+    "search": {
+      "name": "search_library",
+      "arguments": {
+        "project": "motion-canvas",
+        "query": "YOUR_QUERY"
+      }
+    },
+    "read": {
+      "name": "read_source",
+      "arguments": {
+        "id": "motion-canvas",
+        "path": "RELATIVE_FILE"
+      }
+    }
+  }
+}

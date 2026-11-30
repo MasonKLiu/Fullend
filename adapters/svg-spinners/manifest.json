@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "svg-spinners",
+  "name": "SVG Spinners",
+  "repo": "n3r4zzurr0/svg-spinners",
+  "url": "https://github.com/n3r4zzurr0/svg-spinners",
+  "category": "assets",
+  "subpath": "",
+  "description": "零依賴、輕量純 SVG（CSS / SMIL）載入與思考狀態動效圖示集",
+  "licenseNote": "以下載版本 LICENSE 為準",
+  "requirements": "直接引用 SVG 檔案；無執行期依賴",
+  "tags": [
+    "svg",
+    "spinners",
+    "loading",
+    "assets"
+  ],
+  "localPath": "repos/n3r4zzurr0--svg-spinners",
+  "collection": "curated-x-2026-11",
+  "integrationLevel": "source-index-only",
+  "reviewedAt": "2026-11-30",
+  "recommendation": "建議收錄",
+  "executionStatus": "尚未安裝與實測",
+  "sourceEvidence": "https://github.com/n3r4zzurr0/svg-spinners",
+  "source": {
+    "status": "downloaded",
+    "commit": "abfa05c49acf005b8b1e0ef8eb25a67a7057eb20",
+    "downloadedAt": "2026-11-30T06:46:10.467Z"
+  },
+  "available": true,
+  "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\n3r4zzurr0--svg-spinners",
+  "runtime": {
+    "id": "svg-spinners",
+    "repo": "n3r4zzurr0/svg-spinners",
+    "localPath": "repos/n3r4zzurr0--svg-spinners",
+    "available": true,
+    "commit": "abfa05c49acf005b8b1e0ef8eb25a67a7057eb20",
+    "license": "See licenseFiles",
+    "licenseFiles": [
+      "repos/n3r4zzurr0--svg-spinners/LICENSE"
+    ],
+    "packageManager": null,
+    "engines": null,
+    "scripts": {},
+    "execution": "請閱讀上游 README 的 Python、Docker 或其他執行需求",
+    "buildStatus": "not-run"
+  },
+  "tools": {
+    "inspect": {
+      "name": "get_project",
+      "arguments": {
+        "id": "svg-spinners"
+      }
+    },
+    "files": {
+      "name": "list_source_files",
+      "arguments": {
+        "id": "svg-spinners"
+      }
+    },
+    "search": {
+      "name": "search_library",
+      "arguments": {
+        "project": "svg-spinners",
+        "query": "YOUR_QUERY"
+      }
+    },
+    "read": {
+      "name": "read_source",
+      "arguments": {
+        "id": "svg-spinners",
+        "path": "RELATIVE_FILE"
+      }
+    }
+  }
+}

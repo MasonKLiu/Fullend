@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "auto-animate",
+  "name": "AutoAnimate",
+  "repo": "formkit/auto-animate",
+  "url": "https://github.com/formkit/auto-animate",
+  "category": "motion",
+  "subpath": "",
+  "description": "零設定、單行加入即可自動平滑過渡 DOM 版面變動的動畫工具",
+  "licenseNote": "以下載版本 LICENSE 為準",
+  "requirements": "瀏覽器或 React/Vue/Solid/Svelte 前端專案",
+  "tags": [
+    "動畫 緩動",
+    "auto-animate",
+    "layout"
+  ],
+  "localPath": "repos/formkit--auto-animate",
+  "collection": "curated-x-2026-11",
+  "integrationLevel": "source-index-only",
+  "reviewedAt": "2026-11-30",
+  "recommendation": "建議收錄",
+  "executionStatus": "尚未安裝與實測",
+  "sourceEvidence": "https://github.com/formkit/auto-animate",
+  "source": {
+    "status": "downloaded",
+    "commit": "cdaef5660220f562770f84fec6733a13b97438e8",
+    "downloadedAt": "2026-11-30T06:46:06.377Z"
+  },
+  "available": true,
+  "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\formkit--auto-animate",
+  "runtime": {
+    "id": "auto-animate",
+    "repo": "formkit/auto-animate",
+    "localPath": "repos/formkit--auto-animate",
+    "available": true,
+    "commit": "cdaef5660220f562770f84fec6733a13b97438e8",
+    "license": "MIT",
+    "licenseFiles": [
+      "repos/formkit--auto-animate/LICENSE"
+    ],
+    "packageManager": "pnpm@10.14.0+sha512.ad27a79641b49c3e481a16a805baa71817a04bbe06a38d17e60e2eaee83f6a146c6a688125f5792e48dd5ba30e7da52a5cda4c3992b9ccf333f9ce223af84748",
+    "engines": {
+      "node": "24.x"
+    },
+    "scripts": {
+      "dev": "cd docs && vite --config=./vite.config.ts",
+      "build": "node ./build/build.mjs",
+      "build-docs": "cd docs && vite-ssg build --config=./vite.config.ts",
+      "release": "bumpp && node ./build/build.mjs --publish",
+      "nuxt:dev": "nuxi dev build/nuxt-playground",
+      "playwright:install": "pnpm exec playwright install",
+      "test:e2e": "playwright test",
+      "test:e2e:headed": "playwright test --headed --project=chromium",
+      "test:e2e:ui": "playwright test --ui",
+      "test:e2e:leak": "LEAK_STRICT=1 playwright test -g memory --project=chromium",
+      "test:e2e:visual": "VISUAL=1 playwright test -g 'Visual:' --project=chromium"
+    },
+    "execution": "使用上游指定的套件管理工具安裝依賴，再依下列指令建置",
+    "buildStatus": "not-run"
+  },
+  "tools": {
+    "inspect": {
+      "name": "get_project",
+      "arguments": {
+        "id": "auto-animate"
+      }
+    },
+    "files": {
+      "name": "list_source_files",
+      "arguments": {
+        "id": "auto-animate"
+      }
+    },
+    "search": {
+      "name": "search_library",
+      "arguments": {
+        "project": "auto-animate",
+        "query": "YOUR_QUERY"
+      }
+    },
+    "read": {
+      "name": "read_source",
+      "arguments": {
+        "id": "auto-animate",
+        "path": "RELATIVE_FILE"
+      }
+    }
+  }
+}

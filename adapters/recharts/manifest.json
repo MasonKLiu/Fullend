@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "recharts",
+  "name": "Recharts",
+  "repo": "recharts/recharts",
+  "url": "https://github.com/recharts/recharts",
+  "category": "components",
+  "subpath": "",
+  "description": "基於 React 與 D3 的可組合互動式資料視覺化圖表庫",
+  "licenseNote": "以下載版本 LICENSE 為準",
+  "requirements": "React 前端專案",
+  "tags": [
+    "react",
+    "charts",
+    "visualization",
+    "components"
+  ],
+  "localPath": "repos/recharts--recharts",
+  "collection": "curated-x-2026-11",
+  "integrationLevel": "source-index-only",
+  "reviewedAt": "2026-11-30",
+  "recommendation": "建議收錄",
+  "executionStatus": "尚未安裝與實測",
+  "sourceEvidence": "https://github.com/recharts/recharts",
+  "source": {
+    "status": "downloaded",
+    "commit": "10c385e9fd9245fe23432c2657a1fa1b94f82e83",
+    "downloadedAt": "2026-11-30T06:46:03.049Z"
+  },
+  "available": true,
+  "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\recharts--recharts",
+  "runtime": {
+    "id": "recharts",
+    "repo": "recharts/recharts",
+    "localPath": "repos/recharts--recharts",
+    "available": true,
+    "commit": "10c385e9fd9245fe23432c2657a1fa1b94f82e83",
+    "license": "MIT",
+    "licenseFiles": [
+      "repos/recharts--recharts/LICENSE"
+    ],
+    "packageManager": null,
+    "engines": {
+      "node": ">=18"
+    },
+    "scripts": {
+      "prepare": "husky || true",
+      "prebuild": "npm run omnidoc",
+      "build": "npm run build-types && npm run build-cjs && npm run build-es6 && npm run build-umd && npm run test-build-output",
+      "build-cjs": "rimraf lib && cross-env NODE_ENV=commonjs babel ./src -d lib --extensions '.js,.ts,.tsx'",
+      "build-es6": "rimraf es6 && cross-env NODE_ENV=es6 babel ./src -d es6 --extensions '.js,.ts,.tsx'",
+      "build-umd": "rimraf umd && cross-env NODE_ENV=production webpack -o umd",
+      "build-types": "rimraf types && npm run tsc",
+      "check-types": "npm run check-types-lib && npm run check-types-test && npm run check-types-storybook && npm run check-types-test-vr && npm run check-types-website",
+      "check-types-lib": "tsc --noEmit --incremental --tsBuildInfoFile ./node_modules/.cache/tsbuildinfo/lib-check.tsbuildinfo",
+      "check-types-test": "tsc --project test/tsconfig.json",
+      "check-types-storybook": "tsc --project storybook/tsconfig.json",
+      "check-types-test-vr": "tsc --project test-vr/tsconfig.json",
+      "check-types-website": "tsc --project www/tsconfig.json",
+      "check-playwright-versions": "node scripts/check-playwright-versions.mjs",
+      "check-orphan-snapshots": "node scripts/check-orphan-snapshots.mjs",
+      "check-eslint-suppressions": "node scripts/check-eslint-suppressions.mjs",
+      "test": "vitest run --config vitest.config.mts --project unit:*",
+      "test-lib": "vitest run --config vitest.config.mts --project unit:lib",
+      "test-website": "vitest run --config vitest.config.mts --project unit:website",
+      "test-coverage": "vitest run --config vitest.config.mts --coverage --project unit:*",
+      "test-omnidoc": "vitest run --project unit:omnidoc --config vitest.config.mts",
+      "test-exports": "vitest run scripts/verify-exports.test.ts",
+      "test-treeshaking": "vitest run scripts/treeshaking.test.ts scripts/generate-bundle-data.test.ts",
+      "omnidoc": "npm exec --prefix ./www -- tsx ./omnidoc/generateAll.ts",
+      "test-mutation": "stryker run",
+      "test-mutation-file": "stryker run --checkers \"\" --incremental --mutate",
+      "test-watch": "vitest --config vitest.config.mts --project unit:*",
+      "lint": "eslint . --cache --cache-location node_modules/.cache/eslint/.eslintcache",
+      "autofix": "eslint . --fix",
+      "analyse": "cross-env NODE_ENV=analyse webpack -o umd/Recharts.js",
+      "trace-bundle": "node scripts/trace-bundle.ts",
+      "generate-bundle-data": "npm exec --prefix ./www -- tsx ./scripts/generate-bundle-data.ts",
+      "prettier": "prettier . --write",
+      "tsc": "tsc",
+      "storybook-doctor": "npx storybook doctor --config-dir storybook",
+      "storybook": "npx storybook dev -p 6006 -c storybook",
+      "build-storybook": "npx storybook build -o storybook/public -c storybook",
+      "chromatic": "npx chromatic",
+      "test-build-output": "vitest run --project build-output --config vitest.config.mts",
+      "test-storybook": "vitest --config vitest.config.mts --project storybook",
+      "test-vr:prepare": "docker compose up -d --build",
+      "test-vr:dev": "vite --config test-vr/vite.config.ts",
+      "test-vr": "docker compose run --rm test-vr playwright-test",
+      "test-vr:update": "docker compose run --rm test-vr playwright-test --update-snapshots changed",
+      "test-vr:ui": "docker compose run -p 8080:8080 -p 3100:3100 --rm test-vr sh -c 'npx vite --config test-vr/vite.config.ts --host 0.0.0.0 --port 3100 --strictPort & exec playwright-test --ui --ui-host=0.0.0.0 --ui-port=8080'",
+      "test-vr:report": "npx playwright show-report test-vr/playwright-report",
+      "bundlewatch": "bundlewatch --config .bundlewatch.config.json",
+      "lgtm": "npm run build && npm run lint && npm run test && npm run check-types"
+    },
+    "execution": "使用上游指定的套件管理工具安裝依賴，再依下列指令建置",
+    "buildStatus": "not-run"
+  },
+  "tools": {
+    "inspect": {
+      "name": "get_project",
+      "arguments": {
+        "id": "recharts"
+      }
+    },
+    "files": {
+      "name": "list_source_files",
+      "arguments": {
+        "id": "recharts"
+      }
+    },
+    "search": {
+      "name": "search_library",
+      "arguments": {
+        "project": "recharts",
+        "query": "YOUR_QUERY"
+      }
+    },
+    "read": {
+      "name": "read_source",
+      "arguments": {
+        "id": "recharts",
+        "path": "RELATIVE_FILE"
+      }
+    }
+  }
+}
