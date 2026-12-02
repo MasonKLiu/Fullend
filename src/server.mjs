@@ -1,7 +1,7 @@
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
-import {ROOT,projects,search,readSource,readJSON,buildIndex,scaffold} from './library.mjs';
+import {ROOT,projects,search,readSource,readJSON,buildIndex,scaffold,listDesignStyles} from './library.mjs';
 import {providers,configure,models,generate} from './ai.mjs';
 import {toolDefinitions,callTool} from './tools.mjs';
 import {repositories} from './repositories.mjs';
@@ -11,6 +11,7 @@ const send=(data,status=200)=>{res.writeHead(status,{'Content-Type':'application
 try{const url=new URL(req.url,'http://'+host),route=url.pathname;let body={};if(req.method==='POST'){if(!req.headers['content-type']?.startsWith('application/json'))return send({error:'JSON required'},415);let text='';for await(const part of req){text+=part;if(text.length>200000)return send({error:'Request too large'},413)}body=JSON.parse(text||'{}')}
 if(req.method==='GET'&&route==='/api/status')return send({projects:projects().length,downloaded:projects().filter(p=>p.available).length,index:readJSON('data/index-meta.json',null)});
 if(req.method==='GET'&&route==='/api/projects')return send(projects());
+if(req.method==='GET'&&route==='/api/design-styles')return send(listDesignStyles());
 if(req.method==='GET'&&route==='/api/repositories/active')return send(repositories.active());
 if(req.method==='GET'&&route.startsWith('/api/jobs/')){const job=repositories.job(route.split('/').pop());return send(job||{error:'Job not found'},job?200:404)}
 if(req.method==='POST'&&route.startsWith('/api/repositories/'))return send(repositories.start(route.split('/').pop(),body),202);

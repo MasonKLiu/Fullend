@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "awesome-design-md",
+  "name": "Awesome DESIGN.md",
+  "repo": "VoltAgent/awesome-design-md",
+  "url": "https://github.com/VoltAgent/awesome-design-md",
+  "category": "specification",
+  "subpath": "",
+  "description": "知名品牌與網站風格的 DESIGN.md 視覺設計系統範本精選集（供 AI Agent 直接套用設計語言）",
+  "licenseNote": "以下載版本 LICENSE 為準；範本為社群參考整理，非各品牌官方文件",
+  "requirements": "直接讀取 DESIGN.md 範本；無執行期依賴",
+  "tags": [
+    "design",
+    "design-md",
+    "tokens",
+    "specification",
+    "style-presets"
+  ],
+  "localPath": "repos/VoltAgent--awesome-design-md",
+  "integrationLevel": "source-index-only",
+  "reviewedAt": "2026-12-02",
+  "recommendation": "建議收錄",
+  "executionStatus": "尚未安裝與實測",
+  "sourceEvidence": "https://github.com/VoltAgent/awesome-design-md",
+  "source": {
+    "status": "downloaded",
+    "commit": "fcc70284932276d085f01ef9f83edde90b1258cb",
+    "downloadedAt": "2026-12-02T07:49:44.652Z"
+  },
+  "available": true,
+  "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\VoltAgent--awesome-design-md",
+  "runtime": {
+    "id": "awesome-design-md",
+    "repo": "VoltAgent/awesome-design-md",
+    "localPath": "repos/VoltAgent--awesome-design-md",
+    "available": true,
+    "commit": "fcc70284932276d085f01ef9f83edde90b1258cb",
+    "license": "See licenseFiles",
+    "licenseFiles": [
+      "repos/VoltAgent--awesome-design-md/LICENSE"
+    ],
+    "packageManager": null,
+    "engines": null,
+    "scripts": {},
+    "execution": "讀取規格；不需要應用程式建置",
+    "buildStatus": "not-run"
+  },
+  "tools": {
+    "inspect": {
+      "name": "get_project",
+      "arguments": {
+        "id": "awesome-design-md"
+      }
+    },
+    "files": {
+      "name": "list_source_files",
+      "arguments": {
+        "id": "awesome-design-md"
+      }
+    },
+    "search": {
+      "name": "search_library",
+      "arguments": {
+        "project": "awesome-design-md",
+        "query": "YOUR_QUERY"
+      }
+    },
+    "read": {
+      "name": "read_source",
+      "arguments": {
+        "id": "awesome-design-md",
+        "path": "RELATIVE_FILE"
+      }
+    }
+  }
+}

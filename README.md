@@ -1,6 +1,6 @@
 # Fullend · Agent Design Library
 
-本機設計與影音專案庫：**60 個能力項目、57 個上游 GitHub repo**，提供正體中文管理介面、MCP stdio 工具、REST API、本地文件索引（RAG）與多供應商 AI 連接，讓 AI Coding Agent 在設計介面、製作動效與影音時能直接查閱真實原始碼與高質感設計技能。
+本機設計與影音專案庫：**61 個能力項目、58 個上游 GitHub repo**，提供正體中文管理介面、MCP stdio 工具、REST API、本地文件索引（RAG）與多供應商 AI 連接，讓 AI Coding Agent 在設計介面、製作動效與影音時能直接查閱真實原始碼與高質感設計技能。
 
 - 2026-11 影音資源收錄判斷與授權說明見 [docs/MOTION-MEDIA.md](docs/MOTION-MEDIA.md)。
 - 2026-11 設計工程 Skills、UI 元件與動效精選收錄見 [docs/CURATED-2026-11.md](docs/CURATED-2026-11.md)。
@@ -41,8 +41,11 @@ npm run scaffold -- my-app emilkowalski-skills shadcn-ui motion lucide
 從專案庫挑選想參考的 Skills、元件或動效庫，快速產生包含 `index.html`、`DESIGN.md`、`AGENTS.md` 與 `fullend.context.json` 的起始框架（輸出於 `generated/`）：
 
 ```powershell
-# 範例：高質感 React UI + 微互動
-npm run scaffold -- my-dashboard emilkowalski-skills taste-skill shadcn-ui radix-ui recharts sonner motion
+# 查詢所有可用的 DESIGN.md 風格範本（來自 awesome-design-md）
+npm run scaffold -- --list-styles
+
+# 範例：套用 Vercel 風格 DESIGN.md + 高質感 React UI + 微互動
+npm run scaffold -- my-dashboard --style vercel emilkowalski-skills taste-skill shadcn-ui radix-ui recharts sonner motion
 
 # 範例：程式化教學／產品影片
 npm run scaffold -- product-demo motion-canvas motion-design-skill ffmpeg
@@ -73,6 +76,7 @@ npm run scaffold -- product-demo motion-canvas motion-design-skill ffmpeg
 
 ```text
 GET  /api/projects
+GET  /api/design-styles
 GET  /api/status
 GET  /api/search?q=accessibility&project=frontend-design
 GET  /api/source?id=emilkowalski-skills&path=README.md
@@ -80,7 +84,7 @@ GET  /api/export
 GET  /api/tools
 POST /api/tools/call        {"name":"search_library","arguments":{"query":"shadows"}}
 POST /api/index             {}
-POST /api/scaffold          {"name":"demo","projectIds":["lucide","motion"]}
+POST /api/scaffold          {"name":"demo","designStyle":"vercel","projectIds":["lucide","motion"]}
 POST /api/repositories/add  {"url":"https://github.com/owner/repo","category":"components"}
 GET  /api/providers
 GET  /api/models?provider=ollama
@@ -92,7 +96,7 @@ POST /api/generate          {"providerId":"ollama","model":"YOUR_MODEL","prompt"
 
 ---
 
-## 專案庫完整清單（60 項）
+## 專案庫完整清單（61 項）
 
 ### 設計工程與 Agent Skills（`skills`，12 項）
 
@@ -111,7 +115,7 @@ POST /api/generate          {"providerId":"ollama","model":"YOUR_MODEL","prompt"
 | `vercel-agent-skills` | Vercel Agent Skills *(新增)* | `vercel-labs/agent-skills` | Vercel 官方 Agent 技能集（含 `web-design-guidelines`；無根目錄 LICENSE，先作本地參考） |
 | `mengto-skills` | MengTo Design Skills *(新增)* | `MengTo/Skills` | 設計師導向技能（含 `beautiful-shadows` 自然層次陰影） |
 
-### UI 元件原語與樣式系統（`components` / `styling` / `specification`，13 項）
+### UI 元件原語與樣式系統（`components` / `styling` / `specification`，14 項）
 
 | ID | 名稱 | 上游 Repo | 說明 |
 | --- | --- | --- | --- |
@@ -128,6 +132,7 @@ POST /api/generate          {"providerId":"ollama","model":"YOUR_MODEL","prompt"
 | `tailwindcss` | Tailwind CSS | `tailwindlabs/tailwindcss` | Utility-first CSS 框架 |
 | `leonardo` | Leonardo | `adobe/leonardo` | 依對比度建立無障礙色彩系統 |
 | `design-md` | DESIGN.md | `google-labs-code/design.md` | 設計系統與視覺識別規格 |
+| `awesome-design-md` | Awesome DESIGN.md *(新增)* | `VoltAgent/awesome-design-md` | 知名品牌與網站風格的 DESIGN.md 視覺設計系統範本精選集 |
 
 ### 動態設計與網頁微互動（`motion`，9 項）
 
@@ -195,9 +200,9 @@ POST /api/generate          {"providerId":"ollama","model":"YOUR_MODEL","prompt"
 
 | 路徑 | 內容 |
 | --- | --- |
-| `catalog/projects.json` | 去重後的能力登錄與正體中文說明（60 項） |
+| `catalog/projects.json` | 去重後的能力登錄與正體中文說明（61 項） |
 | `catalog/providers.json` | AI 供應商及可擴充連接設定 |
-| `repos/` | 57 個上游 Git shallow checkout（gitignored，由 `npm run sync` 下載） |
+| `repos/` | 58 個上游 Git shallow checkout（gitignored，由 `npm run sync` 下載） |
 | `adapters/` | 由 `npm run build` 產生的各專案 Agent manifest 與工具 schema |
 | `data/` | `repos.lock.json`、`inventory.json`、`chunks.jsonl`（gitignored，由本機產生） |
 | `docs/` | `PROJECTS.md`、`MOTION-MEDIA.md`、`CURATED-2026-11.md`、`VALIDATION.md` |

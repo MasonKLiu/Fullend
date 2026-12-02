@@ -2032,3 +2032,21 @@
   "scripts": {}
 }
 ```
+
+## awesome-design-md
+
+- 上游來源： https://github.com/VoltAgent/awesome-design-md
+- 本地路徑： repos/VoltAgent--awesome-design-md
+- 來源版本： fcc70284932276d085f01ef9f83edde90b1258cb
+- 授權： "See licenseFiles"
+- 授權檔： repos/VoltAgent--awesome-design-md/LICENSE
+- 套件管理工具： See upstream README
+- 建置狀態： not-run
+- 使用方式： 讀取規格；不需要應用程式建置
+
+```json
+{
+  "engines": null,
+  "scripts": {}
+}
+```
