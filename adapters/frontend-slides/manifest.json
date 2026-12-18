@@ -26,10 +26,26 @@
   "source": {
     "status": "downloaded",
     "commit": "9906a34d640d2111f724544cbc50f7f130569ae1",
-    "downloadedAt": "2026-12-18T08:33:41.622Z"
+    "downloadedAt": "2026-12-18T08:36:40.659Z"
   },
   "available": true,
   "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\zarazhangrui--frontend-slides",
+  "runtime": {
+    "id": "frontend-slides",
+    "repo": "zarazhangrui/frontend-slides",
+    "localPath": "repos/zarazhangrui--frontend-slides",
+    "available": true,
+    "commit": "9906a34d640d2111f724544cbc50f7f130569ae1",
+    "license": "See licenseFiles",
+    "licenseFiles": [
+      "repos/zarazhangrui--frontend-slides/LICENSE"
+    ],
+    "packageManager": null,
+    "engines": null,
+    "scripts": {},
+    "execution": "讀取 SKILL.md；依賴依個別技能需求",
+    "buildStatus": "not-run"
+  },
   "tools": {
     "inspect": {
       "name": "get_project",

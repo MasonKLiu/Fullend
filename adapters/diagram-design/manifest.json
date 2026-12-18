@@ -26,10 +26,26 @@
   "source": {
     "status": "downloaded",
     "commit": "f2013f5efdaedc65706aaf4fecedce7687c1223e",
-    "downloadedAt": "2026-12-18T08:33:43.851Z"
+    "downloadedAt": "2026-12-18T08:36:40.635Z"
   },
   "available": true,
   "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\cathrynlavery--diagram-design",
+  "runtime": {
+    "id": "diagram-design",
+    "repo": "cathrynlavery/diagram-design",
+    "localPath": "repos/cathrynlavery--diagram-design",
+    "available": true,
+    "commit": "f2013f5efdaedc65706aaf4fecedce7687c1223e",
+    "license": "See licenseFiles",
+    "licenseFiles": [
+      "repos/cathrynlavery--diagram-design/LICENSE"
+    ],
+    "packageManager": null,
+    "engines": null,
+    "scripts": {},
+    "execution": "讀取 SKILL.md；依賴依個別技能需求",
+    "buildStatus": "not-run"
+  },
   "tools": {
     "inspect": {
       "name": "get_project",

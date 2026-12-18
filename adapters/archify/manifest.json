@@ -26,10 +26,40 @@
   "source": {
     "status": "downloaded",
     "commit": "37d174b93361eb1a90db1e454a6eab946ddf1bb7",
-    "downloadedAt": "2026-12-18T08:34:20.445Z"
+    "downloadedAt": "2026-12-18T08:36:40.608Z"
   },
   "available": true,
   "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\tt-a1i--archify",
+  "runtime": {
+    "id": "archify",
+    "repo": "tt-a1i/archify",
+    "localPath": "repos/tt-a1i--archify",
+    "available": true,
+    "commit": "37d174b93361eb1a90db1e454a6eab946ddf1bb7",
+    "license": "See licenseFiles",
+    "licenseFiles": [
+      "repos/tt-a1i--archify/LICENSE",
+      "repos/tt-a1i--archify/LICENSE-MIT"
+    ],
+    "packageManager": "pnpm@12.21.0",
+    "engines": {
+      "node": ">=18"
+    },
+    "scripts": {
+      "test": "pnpm run test:core",
+      "test:changed": "node scripts/run-affected-tests.mjs --local",
+      "test:focus": "node scripts/run-tests.mjs --require-files",
+      "test:compat": "pnpm run test:core",
+      "test:browser": "node scripts/run-browser-tests.mjs",
+      "test:webm": "node test/webm-artifact.smoke.mjs && node --test test/site-language-integration.mjs",
+      "test:core": "node scripts/run-tests.mjs test/core-smoke.test.mjs",
+      "test:generated": "pnpm --dir archify run check:viewer && pnpm --dir archify run check:brand-marks && pnpm --dir archify run check:validators && pnpm --dir archify run check:release-identity && node test/golden.mjs",
+      "test:full": "pnpm run test:generated && pnpm --dir archify/modules/code-analysis test && node scripts/run-tests.mjs",
+      "test:affected": "node scripts/run-affected-tests.mjs"
+    },
+    "execution": "讀取 SKILL.md；依賴依個別技能需求",
+    "buildStatus": "not-run"
+  },
   "tools": {
     "inspect": {
       "name": "get_project",

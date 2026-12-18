@@ -1601,5 +1601,30 @@
     "recommendation": "建議收錄",
     "executionStatus": "尚未安裝與實測",
     "sourceEvidence": "https://github.com/Nutlope/hallmark"
+  },
+  {
+    "id": "scroll-world",
+    "name": "Scroll World",
+    "repo": "oso95/scroll-world",
+    "url": "https://github.com/oso95/scroll-world",
+    "category": "skills",
+    "subpath": "",
+    "description": "打造 Apple 風格捲動驅動影片穿梭（Scroll-Scrubbed 3D World）Landing Page 的 Agent 技能與輕量 JS 捲動引擎",
+    "licenseNote": "MIT（以下載版本 LICENSE 為準；完整 AI 影片生成管線需另接外部服務）",
+    "requirements": "直接讀取 Skill 與前端 scroll-scrub 引擎；影片素材需自備或另接生成工具",
+    "tags": [
+      "scroll",
+      "landing-page",
+      "video",
+      "motion",
+      "skills"
+    ],
+    "localPath": "repos/oso95--scroll-world",
+    "collection": "curated-2026-12",
+    "integrationLevel": "source-index-only",
+    "reviewedAt": "2026-12-18",
+    "recommendation": "建議收錄",
+    "executionStatus": "尚未安裝與實測",
+    "sourceEvidence": "https://github.com/oso95/scroll-world"
   }
 ]

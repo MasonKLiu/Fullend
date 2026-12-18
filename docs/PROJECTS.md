@@ -2306,3 +2306,21 @@
   }
 }
 ```
+
+## scroll-world
+
+- 上游來源： https://github.com/oso95/scroll-world
+- 本地路徑： repos/oso95--scroll-world
+- 來源版本： 71cc36d3bb150248ae36a2c552f9cbf88802a79c
+- 授權： "See licenseFiles"
+- 授權檔： repos/oso95--scroll-world/LICENSE
+- 套件管理工具： See upstream README
+- 建置狀態： not-run
+- 使用方式： 讀取 SKILL.md；依賴依個別技能需求
+
+```json
+{
+  "engines": null,
+  "scripts": {}
+}
+```
