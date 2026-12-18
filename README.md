@@ -44,6 +44,12 @@ npm run scaffold -- my-app emilkowalski-skills shadcn-ui motion lucide
 # 查詢所有可用的 DESIGN.md 風格範本（來自 awesome-design-md）
 npm run scaffold -- --list-styles
 
+# 查詢所有預先整理好的風格與產品組合配方（catalog/recipes.json）
+npm run scaffold -- --list-recipes
+
+# 範例：直接套用組合配方（自動帶入對應的 DESIGN.md 與工具清單）
+npm run scaffold -- my-dashboard --recipe saas-dashboard-linear
+
 # 範例：套用 Vercel 風格 DESIGN.md + 高質感 React UI + 微互動
 npm run scaffold -- my-dashboard --style vercel emilkowalski-skills taste-skill shadcn-ui radix-ui recharts sonner motion
 
@@ -68,7 +74,7 @@ npm run scaffold -- product-demo motion-canvas motion-design-skill ffmpeg
 }
 ```
 
-提供 7 個 MCP 工具：`list_projects`、`get_project`、`search_library`、`list_source_files`、`read_source`、`create_starter`、`library_status`（採 stdio JSON-RPC，不代理遠端第三方 MCP）。設定範例見 `integrations/mcp.json` 與 `integrations/codex.toml`。
+提供 10 個 MCP 工具：`list_projects`、`get_project`、`list_design_styles`、`list_recipes`、`recommend_stack`、`search_library`、`list_source_files`、`read_source`、`create_starter`、`library_status`（採 stdio JSON-RPC，不代理遠端第三方 MCP）。設定範例見 `integrations/mcp.json` 與 `integrations/codex.toml`。
 
 ### 5. REST API 與外部 RAG 匯出
 
@@ -76,7 +82,9 @@ npm run scaffold -- product-demo motion-canvas motion-design-skill ffmpeg
 
 ```text
 GET  /api/projects
-GET  /api/design-styles
+GET  /api/design-styles?q=vercel
+GET  /api/recipes
+GET  /api/recommend?goal=極簡暗黑儀表板&style=linear
 GET  /api/status
 GET  /api/search?q=accessibility&project=frontend-design
 GET  /api/source?id=emilkowalski-skills&path=README.md
@@ -206,7 +214,8 @@ POST /api/generate          {"providerId":"ollama","model":"YOUR_MODEL","prompt"
 
 | 路徑 | 內容 |
 | --- | --- |
-| `catalog/projects.json` | 去重後的能力登錄與正體中文說明（61 項） |
+| `catalog/projects.json` | 去重後的能力登錄與正體中文說明（67 項） |
+| `catalog/recipes.json` | 10 套常見風格與產品組合配方（對應 `DESIGN.md` 與分層工具） |
 | `catalog/providers.json` | AI 供應商及可擴充連接設定 |
 | `repos/` | 58 個上游 Git shallow checkout（gitignored，由 `npm run sync` 下載） |
 | `adapters/` | 由 `npm run build` 產生的各專案 Agent manifest 與工具 schema |

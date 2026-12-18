@@ -1,0 +1,293 @@
+[
+  {
+    "id": "saas-dashboard-linear",
+    "name": "極簡精密 SaaS 儀表板",
+    "summary": "高密度但克制的現代 SaaS / 開發者後台風格，結合細膩微互動、快捷指令面板與高質感圖表。",
+    "productTypes": ["saas", "dashboard", "admin", "console", "app", "workspace", "儀表板", "後台", "管理系統", "工作台"],
+    "styleVibes": ["minimal", "dark", "precision", "linear", "vercel", "clean", "modern", "極簡", "暗黑", "科技感", "俐落", "精密"],
+    "designStyles": ["linear.app", "vercel", "raycast", "supabase"],
+    "layers": {
+      "skills": ["emilkowalski-skills", "taste-skill", "impeccable"],
+      "ui": ["shadcn-ui", "radix-ui", "tailwindcss", "cmdk", "sonner", "lucide"],
+      "motion": ["motion", "auto-animate"],
+      "mediaOrExtras": ["evilcharts", "recharts", "axe-core"]
+    },
+    "projectIds": [
+      "emilkowalski-skills",
+      "taste-skill",
+      "impeccable",
+      "shadcn-ui",
+      "radix-ui",
+      "tailwindcss",
+      "cmdk",
+      "sonner",
+      "lucide",
+      "motion",
+      "auto-animate",
+      "evilcharts",
+      "recharts",
+      "axe-core"
+    ]
+  },
+  {
+    "id": "ai-agent-workspace",
+    "name": "AI Agent 工作台與對話介面",
+    "summary": "專為 AI 助手、多代理協作與串流輸出設計的介面組合，含思考狀態動畫、指令選單與高密度卡片佈局。",
+    "productTypes": ["ai", "agent", "chat", "copilot", "assistant", "llm", "console", "對話", "助手", "代理", "工作區"],
+    "styleVibes": ["calm", "warm", "minimal", "claude", "cursor", "developer", "沈靜", "溫暖", "極簡", "開發者", "質感"],
+    "designStyles": ["claude", "cursor", "warp", "opencode.ai"],
+    "layers": {
+      "skills": ["emilkowalski-skills", "jakubkrehel-skills", "vercel-agent-skills"],
+      "ui": ["boardui", "shadcn-ui", "radix-ui", "cmdk", "sonner", "tailwindcss", "lucide"],
+      "motion": ["motion", "auto-animate"],
+      "mediaOrExtras": ["svg-spinners", "axe-core"]
+    },
+    "projectIds": [
+      "emilkowalski-skills",
+      "jakubkrehel-skills",
+      "vercel-agent-skills",
+      "boardui",
+      "shadcn-ui",
+      "radix-ui",
+      "cmdk",
+      "sonner",
+      "tailwindcss",
+      "lucide",
+      "motion",
+      "auto-animate",
+      "svg-spinners",
+      "axe-core"
+    ]
+  },
+  {
+    "id": "apple-minimal-landing",
+    "name": "高質感極簡產品官網",
+    "summary": "強調留白、字體層次、自然陰影與流暢捲動進場的產品落地頁，避免常見 AI 模板廉價感。",
+    "productTypes": ["landing", "marketing", "website", "product", "homepage", "portfolio", "官網", "落地頁", "產品頁", "形象網站", "作品集"],
+    "styleVibes": ["apple", "stripe", "minimal", "elegant", "editorial", "light", "clean", "高級感", "蘋果風", "極簡", "留白", "優雅"],
+    "designStyles": ["apple", "stripe", "framer", "notion"],
+    "layers": {
+      "skills": ["taste-skill", "emilkowalski-skills", "mengto-skills", "impeccable"],
+      "ui": ["shadcn-ui", "magic-ui", "tailwindcss", "embla-carousel", "lucide"],
+      "motion": ["motion", "gsap", "motion-design-skill"],
+      "mediaOrExtras": ["agent-browser", "axe-core"]
+    },
+    "projectIds": [
+      "taste-skill",
+      "emilkowalski-skills",
+      "mengto-skills",
+      "impeccable",
+      "shadcn-ui",
+      "magic-ui",
+      "tailwindcss",
+      "embla-carousel",
+      "lucide",
+      "motion",
+      "gsap",
+      "motion-design-skill",
+      "agent-browser",
+      "axe-core"
+    ]
+  },
+  {
+    "id": "shader-creative-landing",
+    "name": "視覺張力 Shader 與特效互動落地頁",
+    "summary": "主打 GPU 動態背景、WebGL / WebGPU 著色器、光澤與互動特效的前衛品牌或 AI 產品首頁。",
+    "productTypes": ["landing", "creative", "campaign", "launch", "showcase", "interactive", "落地頁", "活動頁", "互動頁", "視覺網站", "創意首頁"],
+    "styleVibes": ["cyber", "futuristic", "shader", "glow", "bold", "dark", "neon", "前衛", "酷炫", "未來感", "光影", "特效", "視覺張力"],
+    "designStyles": ["runwayml", "x.ai", "replicate", "together.ai"],
+    "layers": {
+      "skills": ["taste-skill", "frontend-design", "motion-design-skill"],
+      "ui": ["magic-ui", "tailwindcss", "lucide"],
+      "motion": ["motion", "gsap", "vfx-js", "hairline"],
+      "mediaOrExtras": ["paper-shaders", "shaders-webgpu", "holospot"]
+    },
+    "projectIds": [
+      "taste-skill",
+      "frontend-design",
+      "motion-design-skill",
+      "magic-ui",
+      "tailwindcss",
+      "lucide",
+      "motion",
+      "gsap",
+      "vfx-js",
+      "hairline",
+      "paper-shaders",
+      "shaders-webgpu",
+      "holospot"
+    ]
+  },
+  {
+    "id": "data-analytics-console",
+    "name": "資料密集監控與商業分析系統",
+    "summary": "針對即時指標、圖表分析、可排序卡片與無障礙對比度設計的數據看板與營運後台。",
+    "productTypes": ["analytics", "bi", "monitoring", "metrics", "charts", "dashboard", "finance", "數據", "分析", "監控", "圖表", "報表", "看板"],
+    "styleVibes": ["data", "structured", "high-contrast", "crisp", "enterprise", "專業", "清晰", "數據感", "高對比", "企業級"],
+    "designStyles": ["clickhouse", "posthog", "sentry", "mongodb"],
+    "layers": {
+      "skills": ["ui-ux-pro-max", "jakubkrehel-skills", "impeccable"],
+      "ui": ["boardui", "shadcn-ui", "radix-ui", "recharts", "evilcharts", "dnd-kit", "floating-ui", "tailwindcss", "leonardo", "lucide"],
+      "motion": ["auto-animate", "motion"],
+      "mediaOrExtras": ["axe-core"]
+    },
+    "projectIds": [
+      "ui-ux-pro-max",
+      "jakubkrehel-skills",
+      "impeccable",
+      "boardui",
+      "shadcn-ui",
+      "radix-ui",
+      "recharts",
+      "evilcharts",
+      "dnd-kit",
+      "floating-ui",
+      "tailwindcss",
+      "leonardo",
+      "lucide",
+      "auto-animate",
+      "motion",
+      "axe-core"
+    ]
+  },
+  {
+    "id": "interactive-3d-showcase",
+    "name": "3D 互動產品拆解與展演頁",
+    "summary": "結合 Three.js 場景、時間軸鏡頭編排、後製輝光與機械／產品爆炸圖拆解的高階互動展示頁。",
+    "productTypes": ["3d", "hardware", "showcase", "product-tour", "explainer", "interactive", "3D展示", "產品拆解", "硬體官網", "互動展演"],
+    "styleVibes": ["3d", "cinematic", "hardware", "industrial", "dramatic", "立體", "電影感", "工業設計", "科技", "沉浸"],
+    "designStyles": ["tesla", "dji", "nvidia", "spacex"],
+    "layers": {
+      "skills": ["frontend-design", "motion-design-skill", "scenario-blender-skills"],
+      "ui": ["tailwindcss", "lucide"],
+      "motion": ["gsap", "motion"],
+      "mediaOrExtras": ["three-js", "theatre-js", "react-postprocessing", "three-quarks", "anatomy", "anatomy-reveal", "holospot"]
+    },
+    "projectIds": [
+      "frontend-design",
+      "motion-design-skill",
+      "scenario-blender-skills",
+      "tailwindcss",
+      "lucide",
+      "gsap",
+      "motion",
+      "three-js",
+      "theatre-js",
+      "react-postprocessing",
+      "three-quarks",
+      "anatomy",
+      "anatomy-reveal",
+      "holospot"
+    ]
+  },
+  {
+    "id": "editorial-brand-site",
+    "name": "編輯排版與品牌內容網站",
+    "summary": "注重字體排印、閱讀節奏、色彩對比與卡片瀏覽體驗的媒體、電商或品牌故事網站。",
+    "productTypes": ["blog", "editorial", "magazine", "brand", "store", "ecommerce", "content", "部落格", "媒體", "品牌官網", "內容網站", "電商"],
+    "styleVibes": ["editorial", "typography", "warm", "human", "magazine", "serif", "編輯感", "雜誌風", "排版", "人文", "品牌感"],
+    "designStyles": ["airbnb", "theverge", "wired", "spotify"],
+    "layers": {
+      "skills": ["jakubkrehel-skills", "taste-skill", "ui-ux-pro-max", "mengto-skills"],
+      "ui": ["shadcn-ui", "tailwindcss", "embla-carousel", "leonardo", "lucide"],
+      "motion": ["motion", "animejs"],
+      "mediaOrExtras": ["axe-core"]
+    },
+    "projectIds": [
+      "jakubkrehel-skills",
+      "taste-skill",
+      "ui-ux-pro-max",
+      "mengto-skills",
+      "shadcn-ui",
+      "tailwindcss",
+      "embla-carousel",
+      "leonardo",
+      "lucide",
+      "motion",
+      "animejs",
+      "axe-core"
+    ]
+  },
+  {
+    "id": "canvas-whiteboard-tool",
+    "name": "無限畫布與視覺協作工具",
+    "summary": "打造白板、節點流程圖、設計編輯器或自訂 AI 創意工具的畫布與圖層互動組合。",
+    "productTypes": ["canvas", "whiteboard", "editor", "diagram", "design-tool", "workflow", "畫布", "白板", "編輯器", "流程圖", "設計工具"],
+    "styleVibes": ["tool", "spatial", "figma", "playful", "interactive", "工具感", "空間感", "互動", "協作"],
+    "designStyles": ["figma", "miro", "webflow", "lovable"],
+    "layers": {
+      "skills": ["emilkowalski-skills", "frontend-design"],
+      "ui": ["shadcn-ui", "radix-ui", "floating-ui", "cmdk", "dnd-kit", "tailwindcss", "lucide"],
+      "motion": ["motion", "auto-animate"],
+      "mediaOrExtras": ["tldraw", "excalidraw", "toolcraft"]
+    },
+    "projectIds": [
+      "emilkowalski-skills",
+      "frontend-design",
+      "shadcn-ui",
+      "radix-ui",
+      "floating-ui",
+      "cmdk",
+      "dnd-kit",
+      "tailwindcss",
+      "lucide",
+      "motion",
+      "auto-animate",
+      "tldraw",
+      "excalidraw",
+      "toolcraft"
+    ]
+  },
+  {
+    "id": "programmatic-product-video",
+    "name": "程式化產品宣傳與教學影片",
+    "summary": "以程式碼編排產品 Demo、教學解說動畫、字幕時間對齊與節拍同步的自動化影音管線。",
+    "productTypes": ["video", "demo", "trailer", "tutorial", "motion-graphics", "animation", "影片", "宣傳片", "教學影片", "動畫", "短片"],
+    "styleVibes": ["motion", "dynamic", "kinetic", "clean", "explainer", "動態", "節奏感", "解說", "流暢"],
+    "designStyles": ["vercel", "linear.app", "apple"],
+    "layers": {
+      "skills": ["motion-design-skill", "remotion-skills"],
+      "ui": ["lucide", "tailwindcss"],
+      "motion": ["animejs", "lottie-web"],
+      "mediaOrExtras": ["motion-canvas", "remotion", "hyperframes", "manim", "whisperx", "librosa", "ffmpeg"]
+    },
+    "projectIds": [
+      "motion-design-skill",
+      "remotion-skills",
+      "lucide",
+      "tailwindcss",
+      "animejs",
+      "lottie-web",
+      "motion-canvas",
+      "remotion",
+      "hyperframes",
+      "manim",
+      "whisperx",
+      "librosa",
+      "ffmpeg"
+    ]
+  },
+  {
+    "id": "presentation-visual-kit",
+    "name": "簡報、海報與靜態品牌視覺套件",
+    "summary": "製作高質感簡報投影片、品牌海報、主題色票與去背素材的靜態視覺創作組合。",
+    "productTypes": ["slides", "pptx", "presentation", "poster", "deck", "branding", "簡報", "投影片", "海報", "品牌視覺", "主視覺"],
+    "styleVibes": ["editorial", "branded", "clean", "theme", "visual", "品牌", "視覺", "簡報風", "排版"],
+    "designStyles": ["claude", "notion", "airbnb", "figma"],
+    "layers": {
+      "skills": ["pptx", "canvas-design", "theme-factory", "ui-ux-pro-max"],
+      "ui": ["leonardo", "lucide"],
+      "motion": [],
+      "mediaOrExtras": ["rembg"]
+    },
+    "projectIds": [
+      "pptx",
+      "canvas-design",
+      "theme-factory",
+      "ui-ux-pro-max",
+      "leonardo",
+      "lucide",
+      "rembg"
+    ]
+  }
+]

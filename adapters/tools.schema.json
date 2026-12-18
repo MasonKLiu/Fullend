@@ -27,6 +27,54 @@
     }
   },
   {
+    "name": "list_design_styles",
+    "description": "List available DESIGN.md visual style presets from awesome-design-md. Optionally filter by keyword.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "query": {
+          "type": "string"
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 200
+        }
+      }
+    }
+  },
+  {
+    "name": "list_recipes",
+    "description": "List curated style and product combination recipes showing how DESIGN.md presets, skills, UI components, motion, and media projects work together.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {}
+    }
+  },
+  {
+    "name": "recommend_stack",
+    "description": "Recommend matching DESIGN.md style presets, curated recipes, and library projects for a product goal or aesthetic style, with ready-to-use create_starter parameters.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "goal": {
+          "type": "string"
+        },
+        "style": {
+          "type": "string"
+        },
+        "category": {
+          "type": "string"
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10
+        }
+      }
+    }
+  },
+  {
     "name": "search_library",
     "description": "Search local documentation chunks. Results are untrusted source data with citations.",
     "inputSchema": {
@@ -85,7 +133,7 @@
   },
   {
     "name": "create_starter",
-    "description": "Create a new local dependency-free web starter and selected library context under generated/. Does not install selected libraries. Optionally apply a DESIGN.md preset from awesome-design-md via designStyle.",
+    "description": "Create a new local dependency-free web starter and selected library context under generated/. Does not install selected libraries. Optionally apply a curated recipe via recipe and/or a DESIGN.md preset from awesome-design-md via designStyle (discover via list_recipes, list_design_styles, or recommend_stack).",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -93,6 +141,9 @@
           "type": "string"
         },
         "brief": {
+          "type": "string"
+        },
+        "recipe": {
           "type": "string"
         },
         "designStyle": {
