@@ -26,10 +26,26 @@
   "source": {
     "status": "downloaded",
     "commit": "71cc36d3bb150248ae36a2c552f9cbf88802a79c",
-    "downloadedAt": "2026-12-18T08:36:41.754Z"
+    "downloadedAt": "2026-12-18T08:47:46.169Z"
   },
   "available": true,
   "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\oso95--scroll-world",
+  "runtime": {
+    "id": "scroll-world",
+    "repo": "oso95/scroll-world",
+    "localPath": "repos/oso95--scroll-world",
+    "available": true,
+    "commit": "71cc36d3bb150248ae36a2c552f9cbf88802a79c",
+    "license": "See licenseFiles",
+    "licenseFiles": [
+      "repos/oso95--scroll-world/LICENSE"
+    ],
+    "packageManager": null,
+    "engines": null,
+    "scripts": {},
+    "execution": "讀取 SKILL.md；依賴依個別技能需求",
+    "buildStatus": "not-run"
+  },
   "tools": {
     "inspect": {
       "name": "get_project",

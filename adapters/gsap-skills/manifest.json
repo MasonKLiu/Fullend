@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "gsap-skills",
+  "name": "GSAP Official Skills",
+  "repo": "greensock/gsap-skills",
+  "url": "https://github.com/greensock/gsap-skills",
+  "category": "motion",
+  "subpath": "",
+  "description": "GSAP 官方 Agent 技能集，涵蓋 gsap-core、ScrollTrigger、Timeline 與 Flip/Draggable 等外掛最佳實踐",
+  "licenseNote": "MIT（以下載版本 LICENSE 為準；GSAP 核心授權另依 greensock/GSAP 條款）",
+  "requirements": "直接讀取 Skill 規範；搭配 GSAP 前端專案使用",
+  "tags": [
+    "gsap",
+    "scrolltrigger",
+    "timeline",
+    "motion",
+    "skills"
+  ],
+  "localPath": "repos/greensock--gsap-skills",
+  "collection": "curated-2026-12",
+  "integrationLevel": "source-index-only",
+  "reviewedAt": "2026-12-18",
+  "recommendation": "建議收錄",
+  "executionStatus": "尚未安裝與實測",
+  "sourceEvidence": "https://github.com/greensock/gsap-skills",
+  "source": {
+    "status": "downloaded",
+    "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+    "downloadedAt": "2026-12-18T08:47:47.300Z"
+  },
+  "available": true,
+  "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\greensock--gsap-skills",
+  "tools": {
+    "inspect": {
+      "name": "get_project",
+      "arguments": {
+        "id": "gsap-skills"
+      }
+    },
+    "files": {
+      "name": "list_source_files",
+      "arguments": {
+        "id": "gsap-skills"
+      }
+    },
+    "search": {
+      "name": "search_library",
+      "arguments": {
+        "project": "gsap-skills",
+        "query": "YOUR_QUERY"
+      }
+    },
+    "read": {
+      "name": "read_source",
+      "arguments": {
+        "id": "gsap-skills",
+        "path": "RELATIVE_FILE"
+      }
+    }
+  }
+}

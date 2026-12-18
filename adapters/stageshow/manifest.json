@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "stageshow",
+  "name": "Stageshow",
+  "repo": "benjitaylor/skills",
+  "url": "https://github.com/benjitaylor/skills",
+  "category": "skills",
+  "subpath": "stageshow",
+  "description": "以 React 與 CSS 打造擬真產品介面插畫與游標互動展示卡片（Faux Product UI）的官網設計技能",
+  "licenseNote": "MIT（以下載版本 stageshow/LICENSE 與 NOTICE.md 為準）",
+  "requirements": "直接讀取 Skill 規範；搭配 React / CSS 專案使用",
+  "tags": [
+    "product-ui",
+    "landing-page",
+    "illustration",
+    "react",
+    "skills"
+  ],
+  "localPath": "repos/benjitaylor--skills/stageshow",
+  "collection": "curated-2026-12",
+  "integrationLevel": "source-index-only",
+  "reviewedAt": "2026-12-18",
+  "recommendation": "建議收錄",
+  "executionStatus": "尚未安裝與實測",
+  "sourceEvidence": "https://github.com/benjitaylor/skills",
+  "source": {
+    "status": "downloaded",
+    "commit": "299140fafd08df55a9c234e610c3f64af3f45531",
+    "downloadedAt": "2026-12-18T08:47:49.657Z"
+  },
+  "available": true,
+  "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\benjitaylor--skills\\stageshow",
+  "tools": {
+    "inspect": {
+      "name": "get_project",
+      "arguments": {
+        "id": "stageshow"
+      }
+    },
+    "files": {
+      "name": "list_source_files",
+      "arguments": {
+        "id": "stageshow"
+      }
+    },
+    "search": {
+      "name": "search_library",
+      "arguments": {
+        "project": "stageshow",
+        "query": "YOUR_QUERY"
+      }
+    },
+    "read": {
+      "name": "read_source",
+      "arguments": {
+        "id": "stageshow",
+        "path": "RELATIVE_FILE"
+      }
+    }
+  }
+}

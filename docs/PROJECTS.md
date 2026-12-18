@@ -2324,3 +2324,111 @@
   "scripts": {}
 }
 ```
+
+## gsap-skills
+
+- 上游來源： https://github.com/greensock/gsap-skills
+- 本地路徑： repos/greensock--gsap-skills
+- 來源版本： aed9cfd3277740755f6bfc1155c7aa645403b760
+- 授權： "See licenseFiles"
+- 授權檔： repos/greensock--gsap-skills/LICENSE
+- 套件管理工具： See upstream README
+- 建置狀態： not-run
+- 使用方式： 請閱讀上游 README 的 Python、Docker 或其他執行需求
+
+```json
+{
+  "engines": null,
+  "scripts": {}
+}
+```
+
+## threejs-skills
+
+- 上游來源： https://github.com/cloudai-x/threejs-skills
+- 本地路徑： repos/cloudai-x--threejs-skills
+- 來源版本： 0e181866f095b5f06d005133876e926515390d95
+- 授權： "See licenseFiles"
+- 授權檔： repos/cloudai-x--threejs-skills/LICENSE
+- 套件管理工具： See upstream README
+- 建置狀態： not-run
+- 使用方式： 請閱讀上游 README 的 Python、Docker 或其他執行需求
+
+```json
+{
+  "engines": null,
+  "scripts": {}
+}
+```
+
+## data-visualization-skill
+
+- 上游來源： https://github.com/anthropics/knowledge-work-plugins
+- 本地路徑： repos/anthropics--knowledge-work-plugins/data/skills/data-visualization
+- 來源版本： 8c4d3998a134409430a7596fff7167de6260ed16
+- 授權： "See licenseFiles"
+- 授權檔： repos/anthropics--knowledge-work-plugins/LICENSE
+- 套件管理工具： See upstream README
+- 建置狀態： not-run
+- 使用方式： 讀取 SKILL.md；依賴依個別技能需求
+
+```json
+{
+  "engines": null,
+  "scripts": {}
+}
+```
+
+## build-dashboard-skill
+
+- 上游來源： https://github.com/anthropics/knowledge-work-plugins
+- 本地路徑： repos/anthropics--knowledge-work-plugins/data/skills/build-dashboard
+- 來源版本： 8c4d3998a134409430a7596fff7167de6260ed16
+- 授權： "See licenseFiles"
+- 授權檔： repos/anthropics--knowledge-work-plugins/LICENSE
+- 套件管理工具： See upstream README
+- 建置狀態： not-run
+- 使用方式： 讀取 SKILL.md；依賴依個別技能需求
+
+```json
+{
+  "engines": null,
+  "scripts": {}
+}
+```
+
+## logo-design-skill
+
+- 上游來源： https://github.com/kaankiziltug/logo-design-skill
+- 本地路徑： repos/kaankiziltug--logo-design-skill
+- 來源版本： 9e92d677c1c4b971c13f492d62d81a3de7d27442
+- 授權： "See licenseFiles"
+- 授權檔： repos/kaankiziltug--logo-design-skill/LICENSE
+- 套件管理工具： See upstream README
+- 建置狀態： not-run
+- 使用方式： 讀取 SKILL.md；依賴依個別技能需求
+
+```json
+{
+  "engines": null,
+  "scripts": {}
+}
+```
+
+## stageshow
+
+- 上游來源： https://github.com/benjitaylor/skills
+- 本地路徑： repos/benjitaylor--skills/stageshow
+- 來源版本： 299140fafd08df55a9c234e610c3f64af3f45531
+- 授權： "See licenseFiles"
+- 授權檔： 
+- 套件管理工具： See upstream README
+- 建置狀態： not-run
+- 使用方式： 讀取 SKILL.md；依賴依個別技能需求
+
+```json
+{
+  "engines": null,
+  "scripts": {}
+}
+```

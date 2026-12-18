@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "build-dashboard-skill",
+  "name": "Anthropic Build Dashboard",
+  "repo": "anthropics/knowledge-work-plugins",
+  "url": "https://github.com/anthropics/knowledge-work-plugins",
+  "category": "skills",
+  "subpath": "data/skills/build-dashboard",
+  "description": "Anthropic 官方互動儀表板設計技能，產出含圖表、篩選器與可排序表格的單檔 HTML 儀表板",
+  "licenseNote": "Apache-2.0（以下載版本 LICENSE 為準）",
+  "requirements": "直接讀取 Skill 規範；無執行期依賴",
+  "tags": [
+    "dashboard",
+    "dataviz",
+    "html",
+    "tables",
+    "skills"
+  ],
+  "localPath": "repos/anthropics--knowledge-work-plugins/data/skills/build-dashboard",
+  "collection": "curated-2026-12",
+  "integrationLevel": "source-index-only",
+  "reviewedAt": "2026-12-18",
+  "recommendation": "建議收錄",
+  "executionStatus": "尚未安裝與實測",
+  "sourceEvidence": "https://github.com/anthropics/knowledge-work-plugins",
+  "source": {
+    "status": "downloaded",
+    "commit": "8c4d3998a134409430a7596fff7167de6260ed16",
+    "downloadedAt": "2026-12-18T08:47:50.006Z"
+  },
+  "available": true,
+  "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\anthropics--knowledge-work-plugins\\data\\skills\\build-dashboard",
+  "tools": {
+    "inspect": {
+      "name": "get_project",
+      "arguments": {
+        "id": "build-dashboard-skill"
+      }
+    },
+    "files": {
+      "name": "list_source_files",
+      "arguments": {
+        "id": "build-dashboard-skill"
+      }
+    },
+    "search": {
+      "name": "search_library",
+      "arguments": {
+        "project": "build-dashboard-skill",
+        "query": "YOUR_QUERY"
+      }
+    },
+    "read": {
+      "name": "read_source",
+      "arguments": {
+        "id": "build-dashboard-skill",
+        "path": "RELATIVE_FILE"
+      }
+    }
+  }
+}

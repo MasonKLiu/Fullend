@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "threejs-skills",
+  "name": "Three.js Skills",
+  "repo": "cloudai-x/threejs-skills",
+  "url": "https://github.com/cloudai-x/threejs-skills",
+  "category": "three-d",
+  "subpath": "",
+  "description": "Three.js 專屬 Agent 技能集，涵蓋 WebGL / WebGPU（TSL）場景建置、材質、自訂著色器與動畫",
+  "licenseNote": "MIT（以下載版本 LICENSE 為準）",
+  "requirements": "直接讀取 Skill 規範；搭配 Three.js 前端專案使用",
+  "tags": [
+    "threejs",
+    "webgl",
+    "webgpu",
+    "shaders",
+    "skills"
+  ],
+  "localPath": "repos/cloudai-x--threejs-skills",
+  "collection": "curated-2026-12",
+  "integrationLevel": "source-index-only",
+  "reviewedAt": "2026-12-18",
+  "recommendation": "建議收錄",
+  "executionStatus": "尚未安裝與實測",
+  "sourceEvidence": "https://github.com/cloudai-x/threejs-skills",
+  "source": {
+    "status": "downloaded",
+    "commit": "0e181866f095b5f06d005133876e926515390d95",
+    "downloadedAt": "2026-12-18T08:47:48.059Z"
+  },
+  "available": true,
+  "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\cloudai-x--threejs-skills",
+  "tools": {
+    "inspect": {
+      "name": "get_project",
+      "arguments": {
+        "id": "threejs-skills"
+      }
+    },
+    "files": {
+      "name": "list_source_files",
+      "arguments": {
+        "id": "threejs-skills"
+      }
+    },
+    "search": {
+      "name": "search_library",
+      "arguments": {
+        "project": "threejs-skills",
+        "query": "YOUR_QUERY"
+      }
+    },
+    "read": {
+      "name": "read_source",
+      "arguments": {
+        "id": "threejs-skills",
+        "path": "RELATIVE_FILE"
+      }
+    }
+  }
+}

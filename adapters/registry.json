@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T08:37:09.503Z",
+  "generatedAt": "2026-12-18T08:48:41.853Z",
   "projects": [
     {
       "id": "ui-ux-pro-max",
@@ -293,6 +293,30 @@
     {
       "id": "scroll-world",
       "manifest": "scroll-world/manifest.json"
+    },
+    {
+      "id": "gsap-skills",
+      "manifest": "gsap-skills/manifest.json"
+    },
+    {
+      "id": "threejs-skills",
+      "manifest": "threejs-skills/manifest.json"
+    },
+    {
+      "id": "data-visualization-skill",
+      "manifest": "data-visualization-skill/manifest.json"
+    },
+    {
+      "id": "build-dashboard-skill",
+      "manifest": "build-dashboard-skill/manifest.json"
+    },
+    {
+      "id": "logo-design-skill",
+      "manifest": "logo-design-skill/manifest.json"
+    },
+    {
+      "id": "stageshow",
+      "manifest": "stageshow/manifest.json"
     }
   ]
 }

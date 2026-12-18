@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "logo-design-skill",
+  "name": "Logo Design Skill",
+  "repo": "kaankiziltug/logo-design-skill",
+  "url": "https://github.com/kaankiziltug/logo-design-skill",
+  "category": "skills",
+  "subpath": "",
+  "description": "專業 Logo 與品牌標誌設計技能，涵蓋設計簡報、幾何比例、視覺探索至正式向量檔交付流程",
+  "licenseNote": "MIT（以下載版本 LICENSE 為準；參考商標素材依 TRADEMARKS.md 排除）",
+  "requirements": "直接讀取 Skill 規範；無執行期依賴",
+  "tags": [
+    "logo",
+    "brand",
+    "identity",
+    "svg",
+    "skills"
+  ],
+  "localPath": "repos/kaankiziltug--logo-design-skill",
+  "collection": "curated-2026-12",
+  "integrationLevel": "source-index-only",
+  "reviewedAt": "2026-12-18",
+  "recommendation": "建議收錄",
+  "executionStatus": "尚未安裝與實測",
+  "sourceEvidence": "https://github.com/kaankiziltug/logo-design-skill",
+  "source": {
+    "status": "downloaded",
+    "commit": "9e92d677c1c4b971c13f492d62d81a3de7d27442",
+    "downloadedAt": "2026-12-18T08:47:51.576Z"
+  },
+  "available": true,
+  "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\kaankiziltug--logo-design-skill",
+  "tools": {
+    "inspect": {
+      "name": "get_project",
+      "arguments": {
+        "id": "logo-design-skill"
+      }
+    },
+    "files": {
+      "name": "list_source_files",
+      "arguments": {
+        "id": "logo-design-skill"
+      }
+    },
+    "search": {
+      "name": "search_library",
+      "arguments": {
+        "project": "logo-design-skill",
+        "query": "YOUR_QUERY"
+      }
+    },
+    "read": {
+      "name": "read_source",
+      "arguments": {
+        "id": "logo-design-skill",
+        "path": "RELATIVE_FILE"
+      }
+    }
+  }
+}

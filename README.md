@@ -1,6 +1,6 @@
 # Fullend · Agent Design Library
 
-本機設計與影音專案庫：**73 個能力項目、70 個上游 GitHub repo**，提供正體中文管理介面、MCP stdio 工具、REST API、本地文件索引（RAG）與多供應商 AI 連接，讓 AI Coding Agent 在設計介面、製作動效與影音時能直接查閱真實原始碼與高質感設計技能。
+本機設計與影音專案庫：**79 個能力項目、75 個上游 GitHub repo**，提供正體中文管理介面、MCP stdio 工具、REST API、本地文件索引（RAG）與多供應商 AI 連接，讓 AI Coding Agent 在設計介面、製作動效與影音時能直接查閱真實原始碼與高質感設計技能。
 
 - 2026-11 影音資源收錄判斷與授權說明見 [docs/MOTION-MEDIA.md](docs/MOTION-MEDIA.md)。
 - 2026-11 設計工程 Skills、UI 元件與動效精選收錄見 [docs/CURATED-2026-11.md](docs/CURATED-2026-11.md)。
@@ -105,9 +105,9 @@ POST /api/generate          {"providerId":"ollama","model":"YOUR_MODEL","prompt"
 
 ---
 
-## 專案庫完整清單（73 項）
+## 專案庫完整清單（79 項）
 
-### 設計工程與 Agent Skills（`skills`，17 項）
+### 設計工程與 Agent Skills（`skills`，21 項）
 
 | ID | 名稱 | 上游 Repo | 說明 |
 | --- | --- | --- | --- |
@@ -128,6 +128,10 @@ POST /api/generate          {"providerId":"ollama","model":"YOUR_MODEL","prompt"
 | `frontend-slides` | Frontend Slides *(新增)* | `zarazhangrui/frontend-slides` | 零依賴、帶動效 16:9 網頁 HTML 簡報製作技能 |
 | `hallmark` | Hallmark *(新增)* | `Nutlope/hallmark` | 反 AI-Slop 設計品味引擎與自動化 `sloplint` 審查技能 |
 | `scroll-world` | Scroll World *(新增)* | `oso95/scroll-world` | Apple 風格捲動驅動影片穿梭 Landing Page 技能與輕量捲動引擎 |
+| `data-visualization-skill` | Anthropic Data Visualization *(新增)* | `anthropics/knowledge-work-plugins` (`data/skills/data-visualization`) | Anthropic 官方資料視覺化圖表選型與無障礙設計技能 |
+| `build-dashboard-skill` | Anthropic Build Dashboard *(新增)* | `anthropics/knowledge-work-plugins` (`data/skills/build-dashboard`) | Anthropic 官方單檔互動 HTML 儀表板設計技能 |
+| `logo-design-skill` | Logo Design Skill *(新增)* | `kaankiziltug/logo-design-skill` | 專業 Logo 與品牌標誌設計技能（簡報至向量交付） |
+| `stageshow` | Stageshow *(新增)* | `benjitaylor/skills` (`stageshow`) | React + CSS 擬真產品介面插畫與游標互動展示卡片技能 |
 
 ### UI 元件原語與樣式系統（`components` / `styling` / `specification`，17 項）
 
@@ -151,7 +155,7 @@ POST /api/generate          {"providerId":"ollama","model":"YOUR_MODEL","prompt"
 | `design-md` | DESIGN.md | `google-labs-code/design.md` | 設計系統與視覺識別規格 |
 | `awesome-design-md` | Awesome DESIGN.md *(新增)* | `VoltAgent/awesome-design-md` | 知名品牌與網站風格的 DESIGN.md 視覺設計系統範本精選集 |
 
-### 動態設計與網頁微互動（`motion`，9 項）
+### 動態設計與網頁微互動（`motion`，10 項）
 
 | ID | 名稱 | 上游 Repo | 說明 |
 | --- | --- | --- | --- |
@@ -162,10 +166,11 @@ POST /api/generate          {"providerId":"ollama","model":"YOUR_MODEL","prompt"
 | `auto-animate` | AutoAnimate *(新增)* | `formkit/auto-animate` | 零設定、單行自動平滑過渡 DOM 版面變動 |
 | `lottie-web` | Lottie Web *(新增)* | `airbnb/lottie-web` | 網頁端原生渲染 After Effects / Lottie 向量動畫 |
 | `gsap` | GSAP 動畫時間軸 | `greensock/GSAP` | 網頁動畫、捲動互動與時間軸編排（採 GSAP 自訂授權） |
+| `gsap-skills` | GSAP Official Skills *(新增)* | `greensock/gsap-skills` | GSAP 官方 Agent 技能集（Core、ScrollTrigger、Timeline、外掛） |
 | `hairline` | Hairline 互動線條圖形 | `lucasmarkes/hairline` | 從概念或 SVG 建立可互動的線條圖形 |
 | `vfx-js` | VFX-JS 網頁特效 | `fand/vfx-js` | 為網頁元素加入故障、發光與扭曲 GPU 特效 |
 
-### 3D 與視覺特效（`three-d`，10 項）
+### 3D 與視覺特效（`three-d`，11 項）
 
 | ID | 名稱 | 上游 Repo | 說明 |
 | --- | --- | --- | --- |
@@ -179,6 +184,7 @@ POST /api/generate          {"providerId":"ollama","model":"YOUR_MODEL","prompt"
 | `paper-shaders` | Paper Shaders *(新增)* | `paper-design/shaders` | 零依賴 WebGL / Canvas 網頁著色器庫與 React 動態背景元件 |
 | `shaders-webgpu` | Shaders (WebGPU) *(新增)* | `shader-effects-inc/shaders` | WebGPU 著色器渲染引擎與 200+ 跨框架可組合著色器元件 |
 | `holospot` | HoloSpot *(新增)* | `dmitrykurash/holospot` | Three.js 物理光學全息燙金、閃卡與彩虹繞射材質 |
+| `threejs-skills` | Three.js Skills *(新增)* | `cloudai-x/threejs-skills` | Three.js 專屬 Agent 技能集（WebGL / WebGPU TSL、材質、著色器與動畫） |
 
 ### 動畫與程式化影片（`video`，5 項）
 

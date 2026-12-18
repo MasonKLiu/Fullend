@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "data-visualization-skill",
+  "name": "Anthropic Data Visualization",
+  "repo": "anthropics/knowledge-work-plugins",
+  "url": "https://github.com/anthropics/knowledge-work-plugins",
+  "category": "skills",
+  "subpath": "data/skills/data-visualization",
+  "description": "Anthropic 官方資料視覺化設計技能，規範圖表選型、無障礙對比、排版與清晰呈現原則",
+  "licenseNote": "Apache-2.0（以下載版本 LICENSE 為準）",
+  "requirements": "直接讀取 Skill 規範；無執行期依賴",
+  "tags": [
+    "dataviz",
+    "charts",
+    "visualization",
+    "accessibility",
+    "skills"
+  ],
+  "localPath": "repos/anthropics--knowledge-work-plugins/data/skills/data-visualization",
+  "collection": "curated-2026-12",
+  "integrationLevel": "source-index-only",
+  "reviewedAt": "2026-12-18",
+  "recommendation": "建議收錄",
+  "executionStatus": "尚未安裝與實測",
+  "sourceEvidence": "https://github.com/anthropics/knowledge-work-plugins",
+  "source": {
+    "status": "downloaded",
+    "commit": "8c4d3998a134409430a7596fff7167de6260ed16",
+    "downloadedAt": "2026-12-18T08:47:50.006Z"
+  },
+  "available": true,
+  "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\anthropics--knowledge-work-plugins\\data\\skills\\data-visualization",
+  "tools": {
+    "inspect": {
+      "name": "get_project",
+      "arguments": {
+        "id": "data-visualization-skill"
+      }
+    },
+    "files": {
+      "name": "list_source_files",
+      "arguments": {
+        "id": "data-visualization-skill"
+      }
+    },
+    "search": {
+      "name": "search_library",
+      "arguments": {
+        "project": "data-visualization-skill",
+        "query": "YOUR_QUERY"
+      }
+    },
+    "read": {
+      "name": "read_source",
+      "arguments": {
+        "id": "data-visualization-skill",
+        "path": "RELATIVE_FILE"
+      }
+    }
+  }
+}
