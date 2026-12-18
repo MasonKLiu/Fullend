@@ -4,6 +4,7 @@
 
 - 2026-11 影音資源收錄判斷與授權說明見 [docs/MOTION-MEDIA.md](docs/MOTION-MEDIA.md)。
 - 2026-11 設計工程 Skills、UI 元件與動效精選收錄見 [docs/CURATED-2026-11.md](docs/CURATED-2026-11.md)。
+- AI Agent 全域 MCP 設定（Antigravity / `agy` CLI / Claude Code / Claude Desktop）與自動調用規則見 [docs/AGENT-SETUP.md](docs/AGENT-SETUP.md)。
 - 所有已下載專案之 commit、授權檔與建置腳本清冊見 [docs/PROJECTS.md](docs/PROJECTS.md)。
 
 > 註：所有項目皆採 `source-index-only` 納入來源管理與文件檢索，不會自動安裝第三方執行環境、模型權重或啟動付費服務。Fullend 摘要與介面使用正體中文，上游原始檔案維持原文；搜尋結果中標註 `[Fullend 正體中文摘要]`（`kind: catalog-summary`）為本地整理摘要，並非上游原文。
