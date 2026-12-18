@@ -329,5 +329,89 @@
       "anatomy",
       "excalidraw"
     ]
+  },
+  {
+    "id": "cinematic-scroll-story",
+    "name": "電影感捲動敘事與鏡頭穿梭頁",
+    "summary": "結合逐字模糊進場、捲動驅動影片穿梭（Scroll-Scrub）與戲劇張力分鏡的頂級品牌發表頁。",
+    "productTypes": ["landing", "launch", "story", "cinematic", "campaign", "brand-film", "電影感", "捲動敘事", "品牌發表頁", "故事頁", "分鏡網頁"],
+    "styleVibes": ["cinematic", "dramatic", "scroll", "blur", "editorial", "film", "電影", "張力", "捲動", "沉浸", "高級感"],
+    "designStyles": ["runwayml", "apple", "tesla", "x.ai"],
+    "layers": {
+      "skills": ["taste-skill", "hallmark", "motion-design-skill", "scroll-world"],
+      "ui": ["tailwindcss", "lucide"],
+      "motion": ["gsap", "gsap-skills", "motion"],
+      "mediaOrExtras": ["paper-shaders", "agent-browser"]
+    },
+    "projectIds": [
+      "taste-skill",
+      "hallmark",
+      "motion-design-skill",
+      "scroll-world",
+      "tailwindcss",
+      "lucide",
+      "gsap",
+      "gsap-skills",
+      "motion",
+      "paper-shaders",
+      "agent-browser"
+    ]
+  },
+  {
+    "id": "liquid-glass-lookbook",
+    "name": "液態玻璃與景深視差展演頁",
+    "summary": "以液態玻璃折射材質、全息光澤與景深視差輪播打造時尚 Lookbook、創意作品集或精品展示站。",
+    "productTypes": ["lookbook", "portfolio", "gallery", "luxury", "showcase", "creative", "作品集", "畫廊", "精品展演", "液態玻璃", "視覺展示"],
+    "styleVibes": ["glass", "liquid", "parallax", "luxury", "holographic", "depth", "玻璃", "液態", "景深", "視差", "光澤"],
+    "designStyles": ["apple", "framer", "stripe", "airbnb"],
+    "layers": {
+      "skills": ["mengto-skills", "jakubkrehel-skills", "impeccable"],
+      "ui": ["tailwindcss", "embla-carousel", "lucide"],
+      "motion": ["gsap", "gsap-skills", "motion"],
+      "mediaOrExtras": ["toolcraft", "holospot", "paper-shaders"]
+    },
+    "projectIds": [
+      "mengto-skills",
+      "jakubkrehel-skills",
+      "impeccable",
+      "tailwindcss",
+      "embla-carousel",
+      "lucide",
+      "gsap",
+      "gsap-skills",
+      "motion",
+      "toolcraft",
+      "holospot",
+      "paper-shaders"
+    ]
+  },
+  {
+    "id": "floating-island-saas-hero",
+    "name": "懸浮島嶼電影感 SaaS 發表頁",
+    "summary": "在流光動態背景上懸浮多層擬真產品介面島嶼卡片，搭配細膩微互動與視覺自檢迴圈的新世代 SaaS 首頁。",
+    "productTypes": ["saas", "landing", "product", "launch", "hero", "startup", "產品首頁", "軟體官網", "發表頁", "懸浮卡片", "互動展示"],
+    "styleVibes": ["floating", "polished", "modern", "linear", "vercel", "cinematic", "懸浮", "精緻", "現代感", "流光", "質感"],
+    "designStyles": ["linear.app", "vercel", "raycast", "stripe"],
+    "layers": {
+      "skills": ["emilkowalski-skills", "hallmark", "taste-skill", "stageshow"],
+      "ui": ["shadcn-ui", "magic-ui", "tailwindcss", "lucide"],
+      "motion": ["motion", "gsap-skills"],
+      "mediaOrExtras": ["paper-shaders", "agent-browser", "axe-core"]
+    },
+    "projectIds": [
+      "emilkowalski-skills",
+      "hallmark",
+      "taste-skill",
+      "stageshow",
+      "shadcn-ui",
+      "magic-ui",
+      "tailwindcss",
+      "lucide",
+      "motion",
+      "gsap-skills",
+      "paper-shaders",
+      "agent-browser",
+      "axe-core"
+    ]
   }
 ]

@@ -195,6 +195,68 @@ function recipeScene(id) {
           </svg>
         </div>`;
 
+    case 'cinematic-scroll-story':
+      return `
+        <div class="pv-stage pv-cinema">
+          <div class="pv-cinema-ring r1"></div>
+          <div class="pv-cinema-ring r2"></div>
+          <div class="pv-cinema-ring r3"></div>
+          <div class="pv-cinema-copy">
+            <span class="pv-cinema-kicker pv-d1">CHAPTER 01 · SCROLL SCRUB</span>
+            <div class="pv-blur-line">
+              <b class="pv-word pv-d1">Every</b>
+              <b class="pv-word pv-d2">scroll</b>
+              <b class="pv-word pv-d3">flies</b>
+              <b class="pv-word acc pv-d4">deeper.</b>
+            </div>
+            <p class="pv-cinema-sub pv-d5">Blur-reveal headlines · Seamless camera dive</p>
+          </div>
+          <div class="pv-cinema-rail">
+            <span>01 INTRO</span>
+            <div class="pv-track"><i class="pv-head"></i></div>
+            <span>03 REVEAL</span>
+          </div>
+        </div>`;
+
+    case 'liquid-glass-lookbook':
+      return `
+        <div class="pv-stage pv-glass">
+          <div class="pv-glass-bg"></div>
+          <div class="pv-depth-deck">
+            <div class="pv-depth-card c-left pv-d1"><span>01</span><b>Editorial</b></div>
+            <div class="pv-depth-card c-mid pv-d2"><span>02</span><b>Refraction</b><i></i></div>
+            <div class="pv-depth-card c-right pv-d3"><span>03</span><b>Holo Foil</b></div>
+          </div>
+          <div class="pv-liquid-lens" aria-hidden="true"></div>
+        </div>`;
+
+    case 'floating-island-saas-hero':
+      return `
+        <div class="pv-stage pv-island">
+          <div class="pv-orb o1"></div>
+          <div class="pv-orb o2"></div>
+          <div class="pv-is-head pv-d1">
+            <span>FLOATING ISLAND HERO</span>
+            <strong>Software at cinema speed.</strong>
+          </div>
+          <div class="pv-is-cluster">
+            <div class="pv-is-card left pv-d2">
+              <small>Latency</small>
+              <b>14ms</b>
+            </div>
+            <div class="pv-is-card center pv-d3">
+              <div class="pv-is-bar"><i></i><i></i><i></i></div>
+              <svg viewBox="0 0 110 34" aria-hidden="true">
+                <path class="pv-draw" d="M4,28 C26,26 34,12 56,16 C76,20 84,6 106,5" fill="none" stroke="#c0f47d" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="pv-is-card right pv-d4">
+              <span class="pv-spin-dot"></span>
+              <small>Synced</small>
+            </div>
+          </div>
+        </div>`;
+
     default:
       return `<div class="pv-stage pv-apple"><div class="pv-apple-hero"><strong>${esc(id)}</strong></div></div>`;
   }
@@ -208,17 +270,20 @@ function renderRecipePopover(r) {
     layers.motion?.length ? `Motion ${layers.motion.length}` : '',
     layers.mediaOrExtras?.length ? `視覺/工具 ${layers.mediaOrExtras.length}` : ''
   ].filter(Boolean);
-  const highlights = (r.projectIds || []).slice(0, 6);
+  const highlights = (r.projectIds || []).slice(0, 8);
   return {
     html: `
-      ${recipeScene(r.id)}
+      <div class="pv-stage-wrap">
+        <span class="pv-live-pill">LIVE PREVIEW</span>
+        ${recipeScene(r.id)}
+      </div>
       <div class="pv-body">
         <div class="pv-head">
           <strong>${esc(r.name)}</strong>
           <span>${esc(r.designStyles?.[0] || '預設風格')}</span>
         </div>
         <div class="pv-layers">${counts.map(c => `<i>${esc(c)}</i>`).join('')}</div>
-        <div class="pv-tags">${highlights.map(id => `<code>${esc(id)}</code>`).join('')}${r.projectIds.length > 6 ? `<code>+${r.projectIds.length - 6}</code>` : ''}</div>
+        <div class="pv-tags">${highlights.map(id => `<code>${esc(id)}</code>`).join('')}${r.projectIds.length > 8 ? `<code>+${r.projectIds.length - 8}</code>` : ''}</div>
       </div>`
   };
 }
@@ -309,8 +374,8 @@ export function createStarterPreview({ getRecipe, getStyle }) {
     const gap = 10;
     const vw = window.innerWidth;
     const vh = window.innerHeight;
-    const pw = el.offsetWidth || 296;
-    const ph = el.offsetHeight || 228;
+    const pw = el.offsetWidth || 388;
+    const ph = el.offsetHeight || 312;
 
     let top = rect.top - ph - gap;
     let placement = 'top';

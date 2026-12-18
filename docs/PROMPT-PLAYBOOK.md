@@ -1,6 +1,6 @@
 # Fullend 實戰提示詞手冊（Prompt Playbook）
 
-> 直接複製下方任一範本，替換 `[中括號]` 內的產品資訊後貼給 AI（Antigravity / Claude Code / Cursor / Codex），即可自動呼叫你的 **Fullend MCP（79 項能力、10 組配方、50+ 品牌 `DESIGN.md`）** 產出高質感介面與作品。
+> 直接複製下方任一範本，替換 `[中括號]` 內的產品資訊後貼給 AI（Antigravity / Claude Code / Cursor / Codex），即可自動呼叫你的 **Fullend MCP（79 項能力、13 組配方、50+ 品牌 `DESIGN.md`）** 產出高質感介面與作品。
 
 ---
 
@@ -266,12 +266,76 @@
 
 ---
 
+## 六、電影感動態專區（對標 MotionSites 等級特效）
+
+### 14. 電影感捲動敘事與鏡頭穿梭頁（Cinematic Scroll Story）
+> 適用：品牌發表主頁、沉浸式故事落地頁（逐字模糊進場 ＋ 捲動控鏡／捲動分鏡 ＋ 無縫轉場）
+
+```text
+我要為 [品牌／產品名稱與故事主軸，例如：下一代空間計算眼鏡發表頁] 打造一個電影級的捲動敘事官網。
+請透過 Fullend MCP 依以下 4 步實作（對標 MotionSites 電影感品質，嚴禁廉價模板）：
+
+1. 配方與視覺規格：
+   套用 Fullend 的 cinematic-scroll-story 配方，並從 awesome-design-md 讀取 [runwayml / apple / tesla / x.ai 擇一] 的 DESIGN.md，嚴格遵守其字體比例、字距（tracking）、暗色層次與對比度。
+2. 電影感動態實作（務必先 read_source 查真實 API）：
+   - 標題動效：實作「逐字模糊浮現（Word-by-Word Blur Reveal）」進場，搭配精準緩動曲線（cubic-bezier / spring）。
+   - 捲動敘事分鏡：參考 gsap-skills（ScrollTrigger pinning + scrub）與 scroll-world 的捲動驅動結構，規劃 3 個無縫章節（01 Intro → 02 Deep Dive → 03 Reveal），底部附上極簡章節進度條。
+   - 氛圍動態背景：參考 paper-shaders 或純 GPU 動態光暈層，避免單調純黑死板背景。
+3. 品味把關：
+   讀取 taste-skill、hallmark 與 motion-design-skill，確保每個動效都有敘事目的且支援 prefers-reduced-motion。
+4. Look-and-Fix 自檢：
+   啟動本機預覽，截圖檢查桌面與手機版的捲動章節與文字可讀性，主動修正一輪後交付。
+```
+
+---
+
+### 15. 液態玻璃與景深視差展演頁（Liquid Glass & Depth Lookbook）
+> 適用：精品／時尚 Lookbook、創意作品集、重視材質折射與景深層次的視覺網站
+
+```text
+我要為 [品牌／作品集名稱，例如：前衛工業設計與數位藝術作品集] 打造一個「液態玻璃 ＋ 景深視差」風格的視覺展演頁。
+請透過 Fullend MCP 依以下步驟實作：
+
+1. 配方與風格：
+   套用 liquid-glass-lookbook 配方，讀取 awesome-design-md 中的 [apple / framer / stripe / airbnb 擇一] DESIGN.md。
+2. 材質與景深動效（務必先 read_source）：
+   - 液態玻璃與全息質感：參考 toolcraft 內的 liquid-glass 範例與 holospot（物理光學傾斜反光／全息邊框高光），搭配 backdrop-filter、內發光細邊框與細膩游標追蹤光澤。
+   - 景深視差輪播（Depth Carousel）：參考 embla-carousel ＋ gsap-skills ＋ motion，做出前後景縮放、3D 微傾與平滑慣性滑動的作品卡片展演。
+   - 排版與細節打磨：讀取 mengto-skills（beautiful-shadows）、jakubkrehel-skills（better-typography）與 impeccable。
+3. 視覺自檢：
+   確保毛玻璃文字在各種背景光澤下皆具高對比度、支援 prefers-reduced-motion，並截圖驗收修正一輪。
+```
+
+---
+
+### 16. 懸浮島嶼電影感 SaaS 發表頁（Floating-Island Cinematic SaaS Hero）
+> 適用：頂級 AI／開發者軟體首頁（流光背景 ＋ 多層懸浮互動 UI 島嶼卡片 ＋ 細膩微互動）
+
+```text
+我要為 [軟體／AI 產品名稱，例如：即時協作與多代理部署平台] 打造一個「懸浮島嶼（Floating-Island）」電影感 SaaS 發表頁。
+請透過 Fullend MCP 依以下步驟實作：
+
+1. 配方與品牌規範：
+   套用 floating-island-saas-hero 配方，讀取 awesome-design-md 的 [linear.app / vercel / raycast / stripe 擇一] DESIGN.md。
+2. 核心視覺與互動實作（務必先 read_source）：
+   - 流光背景舞台：參考 paper-shaders 或克制的暗色極光層作為 Hero 舞台底層。
+   - 多層懸浮產品島嶼：參考 stageshow 寫法，製作 3 張懸浮在空間中的「擬真互動產品介面小卡」（例如即時延遲卡、動態折線圖／指令面板、即時同步狀態膠囊），具錯峰浮現、不同相位的微幅懸浮感與游標互動回饋。
+   - 元件與品味把關：參考 shadcn-ui、magic-ui、emilkowalski-skills、hallmark 與 gsap-skills。
+3. Look-and-Fix 驗收：
+   建置完畢後開啟預覽截圖檢查桌面與手機版，並以 axe-core 與 hallmark 標準確認對比度、鍵盤操作與零 AI 模板感後交付。
+```
+
+---
+
 ## 附錄：快速選型對照表
 
 | 我現在想做… | 推薦配方（`recipes.json`） | 推薦 `DESIGN.md` 風格 | 必點核心工具 ID |
 | :--- | :--- | :--- | :--- |
 | 極簡高質感產品官網 | `apple-minimal-landing` | `apple`、`stripe`、`framer` | `taste-skill`、`hallmark`、`stageshow`、`gsap-skills` |
 | 電影感流光／特效首頁 | `shader-creative-landing` | `runwayml`、`x.ai`、`replicate` | `paper-shaders`、`shaders-webgpu`、`scroll-world`、`toolcraft` |
+| 電影感捲動敘事與鏡頭穿梭 | `cinematic-scroll-story` | `runwayml`、`apple`、`tesla` | `scroll-world`、`gsap-skills`、`paper-shaders`、`hallmark` |
+| 液態玻璃與景深視差展演 | `liquid-glass-lookbook` | `apple`、`framer`、`stripe` | `toolcraft`、`holospot`、`embla-carousel`、`mengto-skills` |
+| 懸浮島嶼電影感 SaaS 首頁 | `floating-island-saas-hero` | `linear.app`、`vercel`、`raycast` | `stageshow`、`paper-shaders`、`emilkowalski-skills`、`hallmark` |
 | SaaS 儀表板／後台 | `saas-dashboard-linear` | `linear.app`、`vercel`、`raycast` | `shadcn-ui`、`evilcharts`、`cmdk`、`build-dashboard-skill` |
 | AI Agent 對話／控制台 | `ai-agent-workspace` | `claude`、`cursor`、`warp` | `boardui`、`affectui`、`svg-spinners`、`sonner` |
 | 企業數據分析看板 | `data-analytics-console` | `clickhouse`、`posthog`、`sentry` | `data-visualization-skill`、`evilcharts`、`recharts`、`leonardo` |
