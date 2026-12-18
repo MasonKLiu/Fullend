@@ -1475,5 +1475,31 @@
     "recommendation": "建議收錄",
     "executionStatus": "尚未安裝與實測",
     "sourceEvidence": "https://github.com/BoardUI/boardui"
+  },
+  {
+    "id": "affectui",
+    "name": "AffectUI",
+    "repo": "flohoeller/affectui",
+    "url": "https://github.com/flohoeller/affectui",
+    "category": "components",
+    "subpath": "",
+    "description": "專為 AI Agent 執行介面打造的 React 元件庫（Agent 樹狀圖、Tool Call、Trace 追蹤、Handoff 與 Approval 審批）",
+    "licenseNote": "MIT（以下載版本 LICENSE 為準）",
+    "requirements": "React、Tailwind CSS 前端專案",
+    "tags": [
+      "ai-agent",
+      "agent-ui",
+      "tool-call",
+      "trace",
+      "react",
+      "components"
+    ],
+    "localPath": "repos/flohoeller--affectui",
+    "collection": "curated-2026-12",
+    "integrationLevel": "source-index-only",
+    "reviewedAt": "2026-12-18",
+    "recommendation": "建議收錄",
+    "executionStatus": "尚未安裝與實測",
+    "sourceEvidence": "https://github.com/flohoeller/affectui"
   }
 ]

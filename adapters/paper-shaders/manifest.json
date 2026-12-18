@@ -26,10 +26,35 @@
   "source": {
     "status": "downloaded",
     "commit": "0b37965274993bdc37217cdb70bbbed6360a3b40",
-    "downloadedAt": "2026-12-18T03:10:14.209Z"
+    "downloadedAt": "2026-12-18T08:13:29.073Z"
   },
   "available": true,
   "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\paper-design--shaders",
+  "runtime": {
+    "id": "paper-shaders",
+    "repo": "paper-design/shaders",
+    "localPath": "repos/paper-design--shaders",
+    "available": true,
+    "commit": "0b37965274993bdc37217cdb70bbbed6360a3b40",
+    "license": "Apache-2.0",
+    "licenseFiles": [
+      "repos/paper-design--shaders/LICENSE"
+    ],
+    "packageManager": null,
+    "engines": null,
+    "scripts": {
+      "build": "bun run build.js",
+      "publish-all": "run-s clean build && bun run publish.js",
+      "publish-canary": "run-s clean build && bun run publish.js --canary",
+      "publish-all-test": "run-s clean build && bun run publish.js --dry-run",
+      "dev:docs": "bun run --filter docs dev",
+      "dev:packages": "nodemon --watch 'packages/*/src/**/*' --ext ts,tsx --exec 'bun run build' --on-change-only",
+      "dev": "run-s clean build && run-p dev:*",
+      "clean": "rimraf packages/*/dist"
+    },
+    "execution": "使用上游指定的套件管理工具安裝依賴，再依下列指令建置",
+    "buildStatus": "not-run"
+  },
   "tools": {
     "inspect": {
       "name": "get_project",

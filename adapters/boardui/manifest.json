@@ -26,10 +26,31 @@
   "source": {
     "status": "downloaded",
     "commit": "8190cb4318307e7c3ed193e2a6bc6c18fcc73517",
-    "downloadedAt": "2026-12-18T03:10:27.672Z"
+    "downloadedAt": "2026-12-18T08:13:29.238Z"
   },
   "available": true,
   "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\BoardUI--boardui",
+  "runtime": {
+    "id": "boardui",
+    "repo": "BoardUI/boardui",
+    "localPath": "repos/BoardUI--boardui",
+    "available": true,
+    "commit": "8190cb4318307e7c3ed193e2a6bc6c18fcc73517",
+    "license": "See licenseFiles",
+    "licenseFiles": [
+      "repos/BoardUI--boardui/LICENSE"
+    ],
+    "packageManager": null,
+    "engines": null,
+    "scripts": {
+      "dev": "next dev",
+      "build": "next build",
+      "start": "next start",
+      "typecheck": "tsc --noEmit"
+    },
+    "execution": "使用上游指定的套件管理工具安裝依賴，再依下列指令建置",
+    "buildStatus": "not-run"
+  },
   "tools": {
     "inspect": {
       "name": "get_project",

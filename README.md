@@ -1,6 +1,6 @@
 # Fullend · Agent Design Library
 
-本機設計與影音專案庫：**67 個能力項目、64 個上游 GitHub repo**，提供正體中文管理介面、MCP stdio 工具、REST API、本地文件索引（RAG）與多供應商 AI 連接，讓 AI Coding Agent 在設計介面、製作動效與影音時能直接查閱真實原始碼與高質感設計技能。
+本機設計與影音專案庫：**68 個能力項目、65 個上游 GitHub repo**，提供正體中文管理介面、MCP stdio 工具、REST API、本地文件索引（RAG）與多供應商 AI 連接，讓 AI Coding Agent 在設計介面、製作動效與影音時能直接查閱真實原始碼與高質感設計技能。
 
 - 2026-11 影音資源收錄判斷與授權說明見 [docs/MOTION-MEDIA.md](docs/MOTION-MEDIA.md)。
 - 2026-11 設計工程 Skills、UI 元件與動效精選收錄見 [docs/CURATED-2026-11.md](docs/CURATED-2026-11.md)。
@@ -104,7 +104,7 @@ POST /api/generate          {"providerId":"ollama","model":"YOUR_MODEL","prompt"
 
 ---
 
-## 專案庫完整清單（67 項）
+## 專案庫完整清單（68 項）
 
 ### 設計工程與 Agent Skills（`skills`，12 項）
 
@@ -123,7 +123,7 @@ POST /api/generate          {"providerId":"ollama","model":"YOUR_MODEL","prompt"
 | `vercel-agent-skills` | Vercel Agent Skills *(新增)* | `vercel-labs/agent-skills` | Vercel 官方 Agent 技能集（含 `web-design-guidelines`；無根目錄 LICENSE，先作本地參考） |
 | `mengto-skills` | MengTo Design Skills *(新增)* | `MengTo/Skills` | 設計師導向技能（含 `beautiful-shadows` 自然層次陰影） |
 
-### UI 元件原語與樣式系統（`components` / `styling` / `specification`，16 項）
+### UI 元件原語與樣式系統（`components` / `styling` / `specification`，17 項）
 
 | ID | 名稱 | 上游 Repo | 說明 |
 | --- | --- | --- | --- |
@@ -139,6 +139,7 @@ POST /api/generate          {"providerId":"ollama","model":"YOUR_MODEL","prompt"
 | `recharts` | Recharts *(新增)* | `recharts/recharts` | 基於 React 與 D3 的互動式資料視覺化圖表庫 |
 | `evilcharts` | EvilCharts *(新增)* | `legions-developer/evilcharts` | shadcn/ui 風格高質感動畫圖表元件庫（Recharts / ECharts） |
 | `boardui` | BoardUI *(新增)* | `BoardUI/boardui` | 專為 AI Agent 介面與資料密集儀表板設計的 React 元件系統 |
+| `affectui` | AffectUI *(新增)* | `flohoeller/affectui` | 專為 AI Agent 執行介面打造的 React 元件庫（Agent 樹、Tool Call、Trace、Approval） |
 | `tailwindcss` | Tailwind CSS | `tailwindlabs/tailwindcss` | Utility-first CSS 框架 |
 | `leonardo` | Leonardo | `adobe/leonardo` | 依對比度建立無障礙色彩系統 |
 | `design-md` | DESIGN.md | `google-labs-code/design.md` | 設計系統與視覺識別規格 |

@@ -26,10 +26,33 @@
   "source": {
     "status": "downloaded",
     "commit": "cc972f687d3cdb6997459e9ec47c080416e0efa4",
-    "downloadedAt": "2026-12-18T03:10:15.595Z"
+    "downloadedAt": "2026-12-18T08:13:29.101Z"
   },
   "available": true,
   "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\shader-effects-inc--shaders",
+  "runtime": {
+    "id": "shaders-webgpu",
+    "repo": "shader-effects-inc/shaders",
+    "localPath": "repos/shader-effects-inc--shaders",
+    "available": true,
+    "commit": "cc972f687d3cdb6997459e9ec47c080416e0efa4",
+    "license": "See licenseFiles",
+    "licenseFiles": [
+      "repos/shader-effects-inc--shaders/LICENSE"
+    ],
+    "packageManager": "pnpm@10.0.0",
+    "engines": {
+      "node": "22.20.x",
+      "pnpm": "10.0.0"
+    },
+    "scripts": {
+      "lib:build": "turbo run shaders#build",
+      "test": "pnpm --filter shaders-core test:run",
+      "release": "node scripts/release.mjs"
+    },
+    "execution": "使用上游指定的套件管理工具安裝依賴，再依下列指令建置",
+    "buildStatus": "not-run"
+  },
   "tools": {
     "inspect": {
       "name": "get_project",

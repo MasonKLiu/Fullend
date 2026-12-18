@@ -26,10 +26,38 @@
   "source": {
     "status": "downloaded",
     "commit": "7ca9873f7834c4952df628fb26b85c78d9639c1d",
-    "downloadedAt": "2026-12-18T03:10:18.132Z"
+    "downloadedAt": "2026-12-18T08:13:29.145Z"
   },
   "available": true,
   "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\dmitrykurash--holospot",
+  "runtime": {
+    "id": "holospot",
+    "repo": "dmitrykurash/holospot",
+    "localPath": "repos/dmitrykurash--holospot",
+    "available": true,
+    "commit": "7ca9873f7834c4952df628fb26b85c78d9639c1d",
+    "license": "MIT",
+    "licenseFiles": [
+      "repos/dmitrykurash--holospot/LICENSE"
+    ],
+    "packageManager": null,
+    "engines": {
+      "node": ">=22.18"
+    },
+    "scripts": {
+      "build": "vite build && node tools/build-meta.mjs",
+      "typecheck": "tsc --noEmit",
+      "test": "node --test \"tests/**/*.test.mjs\" \"tests/**/*.test.ts\"",
+      "dev": "vite",
+      "shot": "node tools/shot.mjs",
+      "video": "node tools/render-video.mjs",
+      "parity": "node tools/parity.mjs",
+      "bake": "node tools/bake-hologram.mjs",
+      "compare": "node tools/compare.mjs"
+    },
+    "execution": "使用上游指定的套件管理工具安裝依賴，再依下列指令建置",
+    "buildStatus": "not-run"
+  },
   "tools": {
     "inspect": {
       "name": "get_project",

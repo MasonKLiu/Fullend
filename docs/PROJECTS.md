@@ -2201,3 +2201,21 @@
   }
 }
 ```
+
+## affectui
+
+- 上游來源： https://github.com/flohoeller/affectui
+- 本地路徑： repos/flohoeller--affectui
+- 來源版本： 8c4be48e0aaf132051ade4f8ce462af958b7e5a6
+- 授權： "See licenseFiles"
+- 授權檔： repos/flohoeller--affectui/LICENSE
+- 套件管理工具： See upstream README
+- 建置狀態： not-run
+- 使用方式： 請閱讀上游 README 的 Python、Docker 或其他執行需求
+
+```json
+{
+  "engines": null,
+  "scripts": {}
+}
+```

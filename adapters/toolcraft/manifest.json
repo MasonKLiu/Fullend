@@ -26,10 +26,26 @@
   "source": {
     "status": "downloaded",
     "commit": "1c9e240c3487d9d8f70765d785f85b473235fb92",
-    "downloadedAt": "2026-12-18T03:11:20.392Z"
+    "downloadedAt": "2026-12-18T08:13:29.181Z"
   },
   "available": true,
   "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\pixel-point--toolcraft",
+  "runtime": {
+    "id": "toolcraft",
+    "repo": "pixel-point/toolcraft",
+    "localPath": "repos/pixel-point--toolcraft",
+    "available": true,
+    "commit": "1c9e240c3487d9d8f70765d785f85b473235fb92",
+    "license": "See licenseFiles",
+    "licenseFiles": [
+      "repos/pixel-point--toolcraft/LICENSE.md"
+    ],
+    "packageManager": null,
+    "engines": null,
+    "scripts": {},
+    "execution": "請閱讀上游 README 的 Python、Docker 或其他執行需求",
+    "buildStatus": "not-run"
+  },
   "tools": {
     "inspect": {
       "name": "get_project",

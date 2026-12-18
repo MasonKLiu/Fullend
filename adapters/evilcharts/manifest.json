@@ -26,10 +26,36 @@
   "source": {
     "status": "downloaded",
     "commit": "4c2dd7c9bae780703244265c9a4b509d40c055ad",
-    "downloadedAt": "2026-12-18T03:10:18.955Z"
+    "downloadedAt": "2026-12-18T08:13:29.208Z"
   },
   "available": true,
   "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\legions-developer--evilcharts",
+  "runtime": {
+    "id": "evilcharts",
+    "repo": "legions-developer/evilcharts",
+    "localPath": "repos/legions-developer--evilcharts",
+    "available": true,
+    "commit": "4c2dd7c9bae780703244265c9a4b509d40c055ad",
+    "license": "See licenseFiles",
+    "licenseFiles": [
+      "repos/legions-developer--evilcharts/LICENSE"
+    ],
+    "packageManager": null,
+    "engines": null,
+    "scripts": {
+      "dev": "next dev",
+      "build": "bun run registry:fresh && next build",
+      "start": "next start",
+      "lint": "eslint",
+      "test:tooltip": "node --import tsx --test tests/echarts-tooltip.test.ts",
+      "clean": "rm -rf node_modules && rm -rf .next && rm -rf .source",
+      "registry:build": "bun run ./src/scripts/build-registry.mts",
+      "registry:clean": "rm -rf public/r && rm -rf registry.json && rm -rf src/registry/__index__.tsx",
+      "registry:fresh": "bun run registry:clean && bun run registry:build"
+    },
+    "execution": "使用上游指定的套件管理工具安裝依賴，再依下列指令建置",
+    "buildStatus": "not-run"
+  },
   "tools": {
     "inspect": {
       "name": "get_project",

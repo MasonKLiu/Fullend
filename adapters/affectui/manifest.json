@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "affectui",
+  "name": "AffectUI",
+  "repo": "flohoeller/affectui",
+  "url": "https://github.com/flohoeller/affectui",
+  "category": "components",
+  "subpath": "",
+  "description": "專為 AI Agent 執行介面打造的 React 元件庫（Agent 樹狀圖、Tool Call、Trace 追蹤、Handoff 與 Approval 審批）",
+  "licenseNote": "MIT（以下載版本 LICENSE 為準）",
+  "requirements": "React、Tailwind CSS 前端專案",
+  "tags": [
+    "ai-agent",
+    "agent-ui",
+    "tool-call",
+    "trace",
+    "react",
+    "components"
+  ],
+  "localPath": "repos/flohoeller--affectui",
+  "collection": "curated-2026-12",
+  "integrationLevel": "source-index-only",
+  "reviewedAt": "2026-12-18",
+  "recommendation": "建議收錄",
+  "executionStatus": "尚未安裝與實測",
+  "sourceEvidence": "https://github.com/flohoeller/affectui",
+  "source": {
+    "status": "downloaded",
+    "commit": "8c4be48e0aaf132051ade4f8ce462af958b7e5a6",
+    "downloadedAt": "2026-12-18T08:13:34.541Z"
+  },
+  "available": true,
+  "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\flohoeller--affectui",
+  "tools": {
+    "inspect": {
+      "name": "get_project",
+      "arguments": {
+        "id": "affectui"
+      }
+    },
+    "files": {
+      "name": "list_source_files",
+      "arguments": {
+        "id": "affectui"
+      }
+    },
+    "search": {
+      "name": "search_library",
+      "arguments": {
+        "project": "affectui",
+        "query": "YOUR_QUERY"
+      }
+    },
+    "read": {
+      "name": "read_source",
+      "arguments": {
+        "id": "affectui",
+        "path": "RELATIVE_FILE"
+      }
+    }
+  }
+}
