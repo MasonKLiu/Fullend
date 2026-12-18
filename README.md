@@ -1,6 +1,6 @@
 # Fullend · Agent Design Library
 
-本機設計與影音專案庫：**61 個能力項目、58 個上游 GitHub repo**，提供正體中文管理介面、MCP stdio 工具、REST API、本地文件索引（RAG）與多供應商 AI 連接，讓 AI Coding Agent 在設計介面、製作動效與影音時能直接查閱真實原始碼與高質感設計技能。
+本機設計與影音專案庫：**67 個能力項目、64 個上游 GitHub repo**，提供正體中文管理介面、MCP stdio 工具、REST API、本地文件索引（RAG）與多供應商 AI 連接，讓 AI Coding Agent 在設計介面、製作動效與影音時能直接查閱真實原始碼與高質感設計技能。
 
 - 2026-11 影音資源收錄判斷與授權說明見 [docs/MOTION-MEDIA.md](docs/MOTION-MEDIA.md)。
 - 2026-11 設計工程 Skills、UI 元件與動效精選收錄見 [docs/CURATED-2026-11.md](docs/CURATED-2026-11.md)。
@@ -96,7 +96,7 @@ POST /api/generate          {"providerId":"ollama","model":"YOUR_MODEL","prompt"
 
 ---
 
-## 專案庫完整清單（61 項）
+## 專案庫完整清單（67 項）
 
 ### 設計工程與 Agent Skills（`skills`，12 項）
 
@@ -115,7 +115,7 @@ POST /api/generate          {"providerId":"ollama","model":"YOUR_MODEL","prompt"
 | `vercel-agent-skills` | Vercel Agent Skills *(新增)* | `vercel-labs/agent-skills` | Vercel 官方 Agent 技能集（含 `web-design-guidelines`；無根目錄 LICENSE，先作本地參考） |
 | `mengto-skills` | MengTo Design Skills *(新增)* | `MengTo/Skills` | 設計師導向技能（含 `beautiful-shadows` 自然層次陰影） |
 
-### UI 元件原語與樣式系統（`components` / `styling` / `specification`，14 項）
+### UI 元件原語與樣式系統（`components` / `styling` / `specification`，16 項）
 
 | ID | 名稱 | 上游 Repo | 說明 |
 | --- | --- | --- | --- |
@@ -129,6 +129,8 @@ POST /api/generate          {"providerId":"ollama","model":"YOUR_MODEL","prompt"
 | `embla-carousel` | Embla Carousel *(新增)* | `davidjerleke/embla-carousel` | 輕量無依賴、流暢手勢滑動輪播庫 |
 | `dnd-kit` | dnd kit *(新增)* | `clauderic/dnd-kit` | 模組化且支援無障礙的 React 拖曳排序工具包 |
 | `recharts` | Recharts *(新增)* | `recharts/recharts` | 基於 React 與 D3 的互動式資料視覺化圖表庫 |
+| `evilcharts` | EvilCharts *(新增)* | `legions-developer/evilcharts` | shadcn/ui 風格高質感動畫圖表元件庫（Recharts / ECharts） |
+| `boardui` | BoardUI *(新增)* | `BoardUI/boardui` | 專為 AI Agent 介面與資料密集儀表板設計的 React 元件系統 |
 | `tailwindcss` | Tailwind CSS | `tailwindlabs/tailwindcss` | Utility-first CSS 框架 |
 | `leonardo` | Leonardo | `adobe/leonardo` | 依對比度建立無障礙色彩系統 |
 | `design-md` | DESIGN.md | `google-labs-code/design.md` | 設計系統與視覺識別規格 |
@@ -148,7 +150,7 @@ POST /api/generate          {"providerId":"ollama","model":"YOUR_MODEL","prompt"
 | `hairline` | Hairline 互動線條圖形 | `lucasmarkes/hairline` | 從概念或 SVG 建立可互動的線條圖形 |
 | `vfx-js` | VFX-JS 網頁特效 | `fand/vfx-js` | 為網頁元素加入故障、發光與扭曲 GPU 特效 |
 
-### 3D 與視覺特效（`three-d`，7 項）
+### 3D 與視覺特效（`three-d`，10 項）
 
 | ID | 名稱 | 上游 Repo | 說明 |
 | --- | --- | --- | --- |
@@ -159,6 +161,9 @@ POST /api/generate          {"providerId":"ollama","model":"YOUR_MODEL","prompt"
 | `anatomy` | Anatomy 等軸測圖形 | `wheresryan22/anatomy` | 以機械構造解釋系統的等軸測互動圖形 |
 | `anatomy-reveal` | Anatomy Reveal 產品拆解 | `annnguyentt/anatomy-reveal-skill` | 產品爆炸圖、互動拆解頁面與揭示動畫 |
 | `scenario-blender-skills` | Scenario Blender 技能集合 | `scenario-labs/skills` | Blender 建模、材質、動畫與 Agent 工作流程 |
+| `paper-shaders` | Paper Shaders *(新增)* | `paper-design/shaders` | 零依賴 WebGL / Canvas 網頁著色器庫與 React 動態背景元件 |
+| `shaders-webgpu` | Shaders (WebGPU) *(新增)* | `shader-effects-inc/shaders` | WebGPU 著色器渲染引擎與 200+ 跨框架可組合著色器元件 |
+| `holospot` | HoloSpot *(新增)* | `dmitrykurash/holospot` | Three.js 物理光學全息燙金、閃卡與彩虹繞射材質 |
 
 ### 動畫與程式化影片（`video`，5 項）
 
@@ -180,13 +185,14 @@ POST /api/generate          {"providerId":"ollama","model":"YOUR_MODEL","prompt"
 | `rembg` | rembg | `danielgatis/rembg` | 圖像背景移除工具與 Python 套件 |
 | `ffmpeg` | FFmpeg 編碼與交付 | `FFmpeg/FFmpeg` | 影音轉碼、合成、濾鏡與輸出交付 |
 
-### 畫布、設計平台、MCP、圖示與自動化驗證（`canvas` / `application` / `mcp` / `assets` / `automation`，9 項）
+### 畫布、設計平台、MCP、圖示與自動化驗證（`canvas` / `application` / `mcp` / `assets` / `automation`，10 項）
 
 | ID | 名稱 | 上游 Repo | 說明 |
 | --- | --- | --- | --- |
 | `penpot` | Penpot | `penpot/penpot` | 開源協作設計平台 |
 | `excalidraw` | Excalidraw | `excalidraw/excalidraw` | 手繪圖表與線框圖 |
 | `tldraw` | tldraw | `tldraw/tldraw` | 無限畫布 SDK（正式部署前確認授權） |
+| `toolcraft` | Toolcraft *(新增)* | `pixel-point/toolcraft` | 用 AI 打造自訂設計工具的開源框架（畫布、圖層、曲線、時間軸） |
 | `magic-mcp` | Magic MCP | `21st-dev/magic-mcp` | 21st UI 元件搜尋與生成 MCP |
 | `figma-context-mcp` | Figma Context MCP | `GLips/Figma-Context-MCP` | 將 Figma 設計上下文提供給 Agent |
 | `lucide` | Lucide | `lucide-icons/lucide` | 一致性開源 SVG 圖示庫 |

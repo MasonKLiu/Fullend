@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "paper-shaders",
+  "name": "Paper Shaders",
+  "repo": "paper-design/shaders",
+  "url": "https://github.com/paper-design/shaders",
+  "category": "three-d",
+  "subpath": "",
+  "description": "零依賴 WebGL / Canvas 網頁著色器庫與 React 元件（含 MeshGradient、DotOrbit 等動態背景特效）",
+  "licenseNote": "Apache-2.0（以下載版本 LICENSE 為準）",
+  "requirements": "瀏覽器（WebGL）或 React 前端專案",
+  "tags": [
+    "shader",
+    "webgl",
+    "react",
+    "gradient",
+    "background"
+  ],
+  "localPath": "repos/paper-design--shaders",
+  "collection": "curated-2026-12",
+  "integrationLevel": "source-index-only",
+  "reviewedAt": "2026-12-18",
+  "recommendation": "建議收錄",
+  "executionStatus": "尚未安裝與實測",
+  "sourceEvidence": "https://github.com/paper-design/shaders",
+  "source": {
+    "status": "downloaded",
+    "commit": "0b37965274993bdc37217cdb70bbbed6360a3b40",
+    "downloadedAt": "2026-12-18T03:10:14.209Z"
+  },
+  "available": true,
+  "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\paper-design--shaders",
+  "tools": {
+    "inspect": {
+      "name": "get_project",
+      "arguments": {
+        "id": "paper-shaders"
+      }
+    },
+    "files": {
+      "name": "list_source_files",
+      "arguments": {
+        "id": "paper-shaders"
+      }
+    },
+    "search": {
+      "name": "search_library",
+      "arguments": {
+        "project": "paper-shaders",
+        "query": "YOUR_QUERY"
+      }
+    },
+    "read": {
+      "name": "read_source",
+      "arguments": {
+        "id": "paper-shaders",
+        "path": "RELATIVE_FILE"
+      }
+    }
+  }
+}

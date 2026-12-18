@@ -2050,3 +2050,154 @@
   "scripts": {}
 }
 ```
+
+## paper-shaders
+
+- 上游來源： https://github.com/paper-design/shaders
+- 本地路徑： repos/paper-design--shaders
+- 來源版本： 0b37965274993bdc37217cdb70bbbed6360a3b40
+- 授權： "Apache-2.0"
+- 授權檔： repos/paper-design--shaders/LICENSE
+- 套件管理工具： See upstream README
+- 建置狀態： not-run
+- 使用方式： 使用上游指定的套件管理工具安裝依賴，再依下列指令建置
+
+```json
+{
+  "engines": null,
+  "scripts": {
+    "build": "bun run build.js",
+    "publish-all": "run-s clean build && bun run publish.js",
+    "publish-canary": "run-s clean build && bun run publish.js --canary",
+    "publish-all-test": "run-s clean build && bun run publish.js --dry-run",
+    "dev:docs": "bun run --filter docs dev",
+    "dev:packages": "nodemon --watch 'packages/*/src/**/*' --ext ts,tsx --exec 'bun run build' --on-change-only",
+    "dev": "run-s clean build && run-p dev:*",
+    "clean": "rimraf packages/*/dist"
+  }
+}
+```
+
+## shaders-webgpu
+
+- 上游來源： https://github.com/shader-effects-inc/shaders
+- 本地路徑： repos/shader-effects-inc--shaders
+- 來源版本： cc972f687d3cdb6997459e9ec47c080416e0efa4
+- 授權： "See licenseFiles"
+- 授權檔： repos/shader-effects-inc--shaders/LICENSE
+- 套件管理工具： pnpm@10.0.0
+- 建置狀態： not-run
+- 使用方式： 使用上游指定的套件管理工具安裝依賴，再依下列指令建置
+
+```json
+{
+  "engines": {
+    "node": "22.20.x",
+    "pnpm": "10.0.0"
+  },
+  "scripts": {
+    "lib:build": "turbo run shaders#build",
+    "test": "pnpm --filter shaders-core test:run",
+    "release": "node scripts/release.mjs"
+  }
+}
+```
+
+## holospot
+
+- 上游來源： https://github.com/dmitrykurash/holospot
+- 本地路徑： repos/dmitrykurash--holospot
+- 來源版本： 7ca9873f7834c4952df628fb26b85c78d9639c1d
+- 授權： "MIT"
+- 授權檔： repos/dmitrykurash--holospot/LICENSE
+- 套件管理工具： See upstream README
+- 建置狀態： not-run
+- 使用方式： 使用上游指定的套件管理工具安裝依賴，再依下列指令建置
+
+```json
+{
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "build": "vite build && node tools/build-meta.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test \"tests/**/*.test.mjs\" \"tests/**/*.test.ts\"",
+    "dev": "vite",
+    "shot": "node tools/shot.mjs",
+    "video": "node tools/render-video.mjs",
+    "parity": "node tools/parity.mjs",
+    "bake": "node tools/bake-hologram.mjs",
+    "compare": "node tools/compare.mjs"
+  }
+}
+```
+
+## toolcraft
+
+- 上游來源： https://github.com/pixel-point/toolcraft
+- 本地路徑： repos/pixel-point--toolcraft
+- 來源版本： 1c9e240c3487d9d8f70765d785f85b473235fb92
+- 授權： "See licenseFiles"
+- 授權檔： repos/pixel-point--toolcraft/LICENSE.md
+- 套件管理工具： See upstream README
+- 建置狀態： not-run
+- 使用方式： 請閱讀上游 README 的 Python、Docker 或其他執行需求
+
+```json
+{
+  "engines": null,
+  "scripts": {}
+}
+```
+
+## evilcharts
+
+- 上游來源： https://github.com/legions-developer/evilcharts
+- 本地路徑： repos/legions-developer--evilcharts
+- 來源版本： 4c2dd7c9bae780703244265c9a4b509d40c055ad
+- 授權： "See licenseFiles"
+- 授權檔： repos/legions-developer--evilcharts/LICENSE
+- 套件管理工具： See upstream README
+- 建置狀態： not-run
+- 使用方式： 使用上游指定的套件管理工具安裝依賴，再依下列指令建置
+
+```json
+{
+  "engines": null,
+  "scripts": {
+    "dev": "next dev",
+    "build": "bun run registry:fresh && next build",
+    "start": "next start",
+    "lint": "eslint",
+    "test:tooltip": "node --import tsx --test tests/echarts-tooltip.test.ts",
+    "clean": "rm -rf node_modules && rm -rf .next && rm -rf .source",
+    "registry:build": "bun run ./src/scripts/build-registry.mts",
+    "registry:clean": "rm -rf public/r && rm -rf registry.json && rm -rf src/registry/__index__.tsx",
+    "registry:fresh": "bun run registry:clean && bun run registry:build"
+  }
+}
+```
+
+## boardui
+
+- 上游來源： https://github.com/BoardUI/boardui
+- 本地路徑： repos/BoardUI--boardui
+- 來源版本： 8190cb4318307e7c3ed193e2a6bc6c18fcc73517
+- 授權： "See licenseFiles"
+- 授權檔： repos/BoardUI--boardui/LICENSE
+- 套件管理工具： See upstream README
+- 建置狀態： not-run
+- 使用方式： 使用上游指定的套件管理工具安裝依賴，再依下列指令建置
+
+```json
+{
+  "engines": null,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  }
+}
+```

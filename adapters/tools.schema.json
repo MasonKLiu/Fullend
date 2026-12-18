@@ -85,7 +85,7 @@
   },
   {
     "name": "create_starter",
-    "description": "Create a new local dependency-free web starter and selected library context under generated/. Does not install selected libraries.",
+    "description": "Create a new local dependency-free web starter and selected library context under generated/. Does not install selected libraries. Optionally apply a DESIGN.md preset from awesome-design-md via designStyle.",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -93,6 +93,9 @@
           "type": "string"
         },
         "brief": {
+          "type": "string"
+        },
+        "designStyle": {
           "type": "string"
         },
         "projectIds": {

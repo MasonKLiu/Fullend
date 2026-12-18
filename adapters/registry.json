@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T07:50:54.744Z",
+  "generatedAt": "2026-12-18T03:14:52.056Z",
   "projects": [
     {
       "id": "ui-ux-pro-max",
@@ -245,6 +245,30 @@
     {
       "id": "awesome-design-md",
       "manifest": "awesome-design-md/manifest.json"
+    },
+    {
+      "id": "paper-shaders",
+      "manifest": "paper-shaders/manifest.json"
+    },
+    {
+      "id": "shaders-webgpu",
+      "manifest": "shaders-webgpu/manifest.json"
+    },
+    {
+      "id": "holospot",
+      "manifest": "holospot/manifest.json"
+    },
+    {
+      "id": "toolcraft",
+      "manifest": "toolcraft/manifest.json"
+    },
+    {
+      "id": "evilcharts",
+      "manifest": "evilcharts/manifest.json"
+    },
+    {
+      "id": "boardui",
+      "manifest": "boardui/manifest.json"
     }
   ]
 }

@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "boardui",
+  "name": "BoardUI",
+  "repo": "BoardUI/boardui",
+  "url": "https://github.com/BoardUI/boardui",
+  "category": "components",
+  "subpath": "",
+  "description": "專為 AI Agent 介面（對話、執行紀錄、多代理工作台）與資料密集儀表板設計的 React 元件系統",
+  "licenseNote": "核心元件庫為 MIT（以下載版本 LICENSE 為準；BoardUI Pro 商業範本另計）",
+  "requirements": "React、Tailwind CSS v4、React Aria",
+  "tags": [
+    "dashboard",
+    "ai-chat",
+    "agent-ui",
+    "react",
+    "design-system"
+  ],
+  "localPath": "repos/BoardUI--boardui",
+  "collection": "curated-2026-12",
+  "integrationLevel": "source-index-only",
+  "reviewedAt": "2026-12-18",
+  "recommendation": "建議收錄",
+  "executionStatus": "尚未安裝與實測",
+  "sourceEvidence": "https://github.com/BoardUI/boardui",
+  "source": {
+    "status": "downloaded",
+    "commit": "8190cb4318307e7c3ed193e2a6bc6c18fcc73517",
+    "downloadedAt": "2026-12-18T03:10:27.672Z"
+  },
+  "available": true,
+  "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\BoardUI--boardui",
+  "tools": {
+    "inspect": {
+      "name": "get_project",
+      "arguments": {
+        "id": "boardui"
+      }
+    },
+    "files": {
+      "name": "list_source_files",
+      "arguments": {
+        "id": "boardui"
+      }
+    },
+    "search": {
+      "name": "search_library",
+      "arguments": {
+        "project": "boardui",
+        "query": "YOUR_QUERY"
+      }
+    },
+    "read": {
+      "name": "read_source",
+      "arguments": {
+        "id": "boardui",
+        "path": "RELATIVE_FILE"
+      }
+    }
+  }
+}

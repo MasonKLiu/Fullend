@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "evilcharts",
+  "name": "EvilCharts",
+  "repo": "legions-developer/evilcharts",
+  "url": "https://github.com/legions-developer/evilcharts",
+  "category": "components",
+  "subpath": "",
+  "description": "shadcn/ui 風格的高質感互動動畫圖表元件庫（基於 Recharts 與 Apache ECharts）",
+  "licenseNote": "MIT（以下載版本 LICENSE 為準）",
+  "requirements": "React、Tailwind CSS、Recharts 或 ECharts",
+  "tags": [
+    "charts",
+    "shadcn",
+    "recharts",
+    "echarts",
+    "dataviz"
+  ],
+  "localPath": "repos/legions-developer--evilcharts",
+  "collection": "curated-2026-12",
+  "integrationLevel": "source-index-only",
+  "reviewedAt": "2026-12-18",
+  "recommendation": "建議收錄",
+  "executionStatus": "尚未安裝與實測",
+  "sourceEvidence": "https://github.com/legions-developer/evilcharts",
+  "source": {
+    "status": "downloaded",
+    "commit": "4c2dd7c9bae780703244265c9a4b509d40c055ad",
+    "downloadedAt": "2026-12-18T03:10:18.955Z"
+  },
+  "available": true,
+  "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\legions-developer--evilcharts",
+  "tools": {
+    "inspect": {
+      "name": "get_project",
+      "arguments": {
+        "id": "evilcharts"
+      }
+    },
+    "files": {
+      "name": "list_source_files",
+      "arguments": {
+        "id": "evilcharts"
+      }
+    },
+    "search": {
+      "name": "search_library",
+      "arguments": {
+        "project": "evilcharts",
+        "query": "YOUR_QUERY"
+      }
+    },
+    "read": {
+      "name": "read_source",
+      "arguments": {
+        "id": "evilcharts",
+        "path": "RELATIVE_FILE"
+      }
+    }
+  }
+}

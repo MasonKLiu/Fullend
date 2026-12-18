@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "holospot",
+  "name": "HoloSpot",
+  "repo": "dmitrykurash/holospot",
+  "url": "https://github.com/dmitrykurash/holospot",
+  "category": "three-d",
+  "subpath": "",
+  "description": "基於 Three.js 的物理光學全息燙金、閃卡與彩虹繞射材質（專為 AI Agent 整合設計）",
+  "licenseNote": "MIT（以下載版本 LICENSE 為準）",
+  "requirements": "Three.js 與支援 WebGL 之瀏覽器",
+  "tags": [
+    "holographic",
+    "threejs",
+    "shader",
+    "card",
+    "foil"
+  ],
+  "localPath": "repos/dmitrykurash--holospot",
+  "collection": "curated-2026-12",
+  "integrationLevel": "source-index-only",
+  "reviewedAt": "2026-12-18",
+  "recommendation": "建議收錄",
+  "executionStatus": "尚未安裝與實測",
+  "sourceEvidence": "https://github.com/dmitrykurash/holospot",
+  "source": {
+    "status": "downloaded",
+    "commit": "7ca9873f7834c4952df628fb26b85c78d9639c1d",
+    "downloadedAt": "2026-12-18T03:10:18.132Z"
+  },
+  "available": true,
+  "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\dmitrykurash--holospot",
+  "tools": {
+    "inspect": {
+      "name": "get_project",
+      "arguments": {
+        "id": "holospot"
+      }
+    },
+    "files": {
+      "name": "list_source_files",
+      "arguments": {
+        "id": "holospot"
+      }
+    },
+    "search": {
+      "name": "search_library",
+      "arguments": {
+        "project": "holospot",
+        "query": "YOUR_QUERY"
+      }
+    },
+    "read": {
+      "name": "read_source",
+      "arguments": {
+        "id": "holospot",
+        "path": "RELATIVE_FILE"
+      }
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "shaders-webgpu",
+  "name": "Shaders (WebGPU)",
+  "repo": "shader-effects-inc/shaders",
+  "url": "https://github.com/shader-effects-inc/shaders",
+  "category": "three-d",
+  "subpath": "",
+  "description": "WebGPU 著色器渲染引擎與 200+ 跨框架（React / Vue / Svelte / Solid）可組合著色器元件",
+  "licenseNote": "MIT（以下載版本 LICENSE 為準；桌面視覺編輯器另計）",
+  "requirements": "支援 WebGPU 之現代瀏覽器或前端專案",
+  "tags": [
+    "shader",
+    "webgpu",
+    "react",
+    "effects",
+    "graphics"
+  ],
+  "localPath": "repos/shader-effects-inc--shaders",
+  "collection": "curated-2026-12",
+  "integrationLevel": "source-index-only",
+  "reviewedAt": "2026-12-18",
+  "recommendation": "建議收錄",
+  "executionStatus": "尚未安裝與實測",
+  "sourceEvidence": "https://github.com/shader-effects-inc/shaders",
+  "source": {
+    "status": "downloaded",
+    "commit": "cc972f687d3cdb6997459e9ec47c080416e0efa4",
+    "downloadedAt": "2026-12-18T03:10:15.595Z"
+  },
+  "available": true,
+  "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\shader-effects-inc--shaders",
+  "tools": {
+    "inspect": {
+      "name": "get_project",
+      "arguments": {
+        "id": "shaders-webgpu"
+      }
+    },
+    "files": {
+      "name": "list_source_files",
+      "arguments": {
+        "id": "shaders-webgpu"
+      }
+    },
+    "search": {
+      "name": "search_library",
+      "arguments": {
+        "project": "shaders-webgpu",
+        "query": "YOUR_QUERY"
+      }
+    },
+    "read": {
+      "name": "read_source",
+      "arguments": {
+        "id": "shaders-webgpu",
+        "path": "RELATIVE_FILE"
+      }
+    }
+  }
+}

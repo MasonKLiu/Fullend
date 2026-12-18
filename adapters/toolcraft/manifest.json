@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "toolcraft",
+  "name": "Toolcraft",
+  "repo": "pixel-point/toolcraft",
+  "url": "https://github.com/pixel-point/toolcraft",
+  "category": "canvas",
+  "subpath": "",
+  "description": "用 AI 打造自訂設計工具與創意軟體的開源起始框架（含縮放畫布、圖層、曲線編輯器、時間軸與匯出）",
+  "licenseNote": "MIT（以下載版本 LICENSE 為準）",
+  "requirements": "Node.js、React、Tailwind CSS 前端專案",
+  "tags": [
+    "design-tool",
+    "canvas",
+    "timeline",
+    "ai-harness",
+    "react"
+  ],
+  "localPath": "repos/pixel-point--toolcraft",
+  "collection": "curated-2026-12",
+  "integrationLevel": "source-index-only",
+  "reviewedAt": "2026-12-18",
+  "recommendation": "建議收錄",
+  "executionStatus": "尚未安裝與實測",
+  "sourceEvidence": "https://github.com/pixel-point/toolcraft",
+  "source": {
+    "status": "downloaded",
+    "commit": "1c9e240c3487d9d8f70765d785f85b473235fb92",
+    "downloadedAt": "2026-12-18T03:11:20.392Z"
+  },
+  "available": true,
+  "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\pixel-point--toolcraft",
+  "tools": {
+    "inspect": {
+      "name": "get_project",
+      "arguments": {
+        "id": "toolcraft"
+      }
+    },
+    "files": {
+      "name": "list_source_files",
+      "arguments": {
+        "id": "toolcraft"
+      }
+    },
+    "search": {
+      "name": "search_library",
+      "arguments": {
+        "project": "toolcraft",
+        "query": "YOUR_QUERY"
+      }
+    },
+    "read": {
+      "name": "read_source",
+      "arguments": {
+        "id": "toolcraft",
+        "path": "RELATIVE_FILE"
+      }
+    }
+  }
+}
