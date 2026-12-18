@@ -1,6 +1,6 @@
 # Fullend · Agent Design Library
 
-本機設計與影音專案庫：**68 個能力項目、65 個上游 GitHub repo**，提供正體中文管理介面、MCP stdio 工具、REST API、本地文件索引（RAG）與多供應商 AI 連接，讓 AI Coding Agent 在設計介面、製作動效與影音時能直接查閱真實原始碼與高質感設計技能。
+本機設計與影音專案庫：**72 個能力項目、69 個上游 GitHub repo**，提供正體中文管理介面、MCP stdio 工具、REST API、本地文件索引（RAG）與多供應商 AI 連接，讓 AI Coding Agent 在設計介面、製作動效與影音時能直接查閱真實原始碼與高質感設計技能。
 
 - 2026-11 影音資源收錄判斷與授權說明見 [docs/MOTION-MEDIA.md](docs/MOTION-MEDIA.md)。
 - 2026-11 設計工程 Skills、UI 元件與動效精選收錄見 [docs/CURATED-2026-11.md](docs/CURATED-2026-11.md)。
@@ -105,9 +105,9 @@ POST /api/generate          {"providerId":"ollama","model":"YOUR_MODEL","prompt"
 
 ---
 
-## 專案庫完整清單（68 項）
+## 專案庫完整清單（72 項）
 
-### 設計工程與 Agent Skills（`skills`，12 項）
+### 設計工程與 Agent Skills（`skills`，16 項）
 
 | ID | 名稱 | 上游 Repo | 說明 |
 | --- | --- | --- | --- |
@@ -123,6 +123,10 @@ POST /api/generate          {"providerId":"ollama","model":"YOUR_MODEL","prompt"
 | `impeccable` | Impeccable *(新增)* | `pbakaus/impeccable` | 前端質感審查、響應式調適（`adapt`）與介面精修技能 |
 | `vercel-agent-skills` | Vercel Agent Skills *(新增)* | `vercel-labs/agent-skills` | Vercel 官方 Agent 技能集（含 `web-design-guidelines`；無根目錄 LICENSE，先作本地參考） |
 | `mengto-skills` | MengTo Design Skills *(新增)* | `MengTo/Skills` | 設計師導向技能（含 `beautiful-shadows` 自然層次陰影） |
+| `archify` | Archify *(新增)* | `tt-a1i/archify` | 程式碼／構想編譯為互動式技術架構圖 HTML 技能 |
+| `diagram-design` | Diagram Design *(新增)* | `cathrynlavery/diagram-design` | 54 種出版級編輯風格圖表設計技能（HTML + inline SVG） |
+| `frontend-slides` | Frontend Slides *(新增)* | `zarazhangrui/frontend-slides` | 零依賴、帶動效 16:9 網頁 HTML 簡報製作技能 |
+| `hallmark` | Hallmark *(新增)* | `Nutlope/hallmark` | 反 AI-Slop 設計品味引擎與自動化 `sloplint` 審查技能 |
 
 ### UI 元件原語與樣式系統（`components` / `styling` / `specification`，17 項）
 

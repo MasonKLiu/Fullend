@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "diagram-design",
+  "name": "Diagram Design",
+  "repo": "cathrynlavery/diagram-design",
+  "url": "https://github.com/cathrynlavery/diagram-design",
+  "category": "skills",
+  "subpath": "",
+  "description": "54 種出版級編輯風格圖表設計技能（單檔 HTML + inline SVG、克制配色、支援重繪 Mermaid 與 Excalidraw）",
+  "licenseNote": "MIT（以下載版本 LICENSE 為準）",
+  "requirements": "直接讀取 Skill 規範；產出零依賴 HTML + SVG",
+  "tags": [
+    "diagram",
+    "editorial",
+    "svg",
+    "visualization",
+    "skills"
+  ],
+  "localPath": "repos/cathrynlavery--diagram-design",
+  "collection": "curated-2026-12",
+  "integrationLevel": "source-index-only",
+  "reviewedAt": "2026-12-18",
+  "recommendation": "建議收錄",
+  "executionStatus": "尚未安裝與實測",
+  "sourceEvidence": "https://github.com/cathrynlavery/diagram-design",
+  "source": {
+    "status": "downloaded",
+    "commit": "f2013f5efdaedc65706aaf4fecedce7687c1223e",
+    "downloadedAt": "2026-12-18T08:33:43.851Z"
+  },
+  "available": true,
+  "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\cathrynlavery--diagram-design",
+  "tools": {
+    "inspect": {
+      "name": "get_project",
+      "arguments": {
+        "id": "diagram-design"
+      }
+    },
+    "files": {
+      "name": "list_source_files",
+      "arguments": {
+        "id": "diagram-design"
+      }
+    },
+    "search": {
+      "name": "search_library",
+      "arguments": {
+        "project": "diagram-design",
+        "query": "YOUR_QUERY"
+      }
+    },
+    "read": {
+      "name": "read_source",
+      "arguments": {
+        "id": "diagram-design",
+        "path": "RELATIVE_FILE"
+      }
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "archify",
+  "name": "Archify",
+  "repo": "tt-a1i/archify",
+  "url": "https://github.com/tt-a1i/archify",
+  "category": "skills",
+  "subpath": "",
+  "description": "將程式碼庫或系統構想編譯為互動式技術架構圖 HTML 的 Agent 技能（支援搜尋、路徑追蹤、Diff 與匯出）",
+  "licenseNote": "Apache-2.0 / MIT（以下載版本 LICENSE 與 LICENSE-MIT 為準）",
+  "requirements": "直接讀取 Skill 規範與範本；產出單檔互動 HTML",
+  "tags": [
+    "architecture",
+    "diagram",
+    "html",
+    "visualization",
+    "skills"
+  ],
+  "localPath": "repos/tt-a1i--archify",
+  "collection": "curated-2026-12",
+  "integrationLevel": "source-index-only",
+  "reviewedAt": "2026-12-18",
+  "recommendation": "建議收錄",
+  "executionStatus": "尚未安裝與實測",
+  "sourceEvidence": "https://github.com/tt-a1i/archify",
+  "source": {
+    "status": "downloaded",
+    "commit": "37d174b93361eb1a90db1e454a6eab946ddf1bb7",
+    "downloadedAt": "2026-12-18T08:34:20.445Z"
+  },
+  "available": true,
+  "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\tt-a1i--archify",
+  "tools": {
+    "inspect": {
+      "name": "get_project",
+      "arguments": {
+        "id": "archify"
+      }
+    },
+    "files": {
+      "name": "list_source_files",
+      "arguments": {
+        "id": "archify"
+      }
+    },
+    "search": {
+      "name": "search_library",
+      "arguments": {
+        "project": "archify",
+        "query": "YOUR_QUERY"
+      }
+    },
+    "read": {
+      "name": "read_source",
+      "arguments": {
+        "id": "archify",
+        "path": "RELATIVE_FILE"
+      }
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "hallmark",
+  "name": "Hallmark",
+  "repo": "Nutlope/hallmark",
+  "url": "https://github.com/Nutlope/hallmark",
+  "category": "skills",
+  "subpath": "",
+  "description": "反 AI-Slop 設計品味引擎與自動化 sloplint 審查技能（內含多組視覺材質主題與 audit/redesign 流程）",
+  "licenseNote": "MIT（以下載版本 LICENSE 為準）",
+  "requirements": "直接讀取 Skill 與檢查規則；可搭配 Node.js 執行 sloplint",
+  "tags": [
+    "anti-slop",
+    "design",
+    "audit",
+    "redesign",
+    "skills"
+  ],
+  "localPath": "repos/Nutlope--hallmark",
+  "collection": "curated-2026-12",
+  "integrationLevel": "source-index-only",
+  "reviewedAt": "2026-12-18",
+  "recommendation": "建議收錄",
+  "executionStatus": "尚未安裝與實測",
+  "sourceEvidence": "https://github.com/Nutlope/hallmark",
+  "source": {
+    "status": "downloaded",
+    "commit": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+    "downloadedAt": "2026-12-18T08:34:07.787Z"
+  },
+  "available": true,
+  "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\Nutlope--hallmark",
+  "tools": {
+    "inspect": {
+      "name": "get_project",
+      "arguments": {
+        "id": "hallmark"
+      }
+    },
+    "files": {
+      "name": "list_source_files",
+      "arguments": {
+        "id": "hallmark"
+      }
+    },
+    "search": {
+      "name": "search_library",
+      "arguments": {
+        "project": "hallmark",
+        "query": "YOUR_QUERY"
+      }
+    },
+    "read": {
+      "name": "read_source",
+      "arguments": {
+        "id": "hallmark",
+        "path": "RELATIVE_FILE"
+      }
+    }
+  }
+}

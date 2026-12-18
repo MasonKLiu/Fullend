@@ -2219,3 +2219,90 @@
   "scripts": {}
 }
 ```
+
+## archify
+
+- 上游來源： https://github.com/tt-a1i/archify
+- 本地路徑： repos/tt-a1i--archify
+- 來源版本： 37d174b93361eb1a90db1e454a6eab946ddf1bb7
+- 授權： "See licenseFiles"
+- 授權檔： repos/tt-a1i--archify/LICENSE, repos/tt-a1i--archify/LICENSE-MIT
+- 套件管理工具： pnpm@12.21.0
+- 建置狀態： not-run
+- 使用方式： 讀取 SKILL.md；依賴依個別技能需求
+
+```json
+{
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "pnpm run test:core",
+    "test:changed": "node scripts/run-affected-tests.mjs --local",
+    "test:focus": "node scripts/run-tests.mjs --require-files",
+    "test:compat": "pnpm run test:core",
+    "test:browser": "node scripts/run-browser-tests.mjs",
+    "test:webm": "node test/webm-artifact.smoke.mjs && node --test test/site-language-integration.mjs",
+    "test:core": "node scripts/run-tests.mjs test/core-smoke.test.mjs",
+    "test:generated": "pnpm --dir archify run check:viewer && pnpm --dir archify run check:brand-marks && pnpm --dir archify run check:validators && pnpm --dir archify run check:release-identity && node test/golden.mjs",
+    "test:full": "pnpm run test:generated && pnpm --dir archify/modules/code-analysis test && node scripts/run-tests.mjs",
+    "test:affected": "node scripts/run-affected-tests.mjs"
+  }
+}
+```
+
+## diagram-design
+
+- 上游來源： https://github.com/cathrynlavery/diagram-design
+- 本地路徑： repos/cathrynlavery--diagram-design
+- 來源版本： f2013f5efdaedc65706aaf4fecedce7687c1223e
+- 授權： "See licenseFiles"
+- 授權檔： repos/cathrynlavery--diagram-design/LICENSE
+- 套件管理工具： See upstream README
+- 建置狀態： not-run
+- 使用方式： 讀取 SKILL.md；依賴依個別技能需求
+
+```json
+{
+  "engines": null,
+  "scripts": {}
+}
+```
+
+## frontend-slides
+
+- 上游來源： https://github.com/zarazhangrui/frontend-slides
+- 本地路徑： repos/zarazhangrui--frontend-slides
+- 來源版本： 9906a34d640d2111f724544cbc50f7f130569ae1
+- 授權： "See licenseFiles"
+- 授權檔： repos/zarazhangrui--frontend-slides/LICENSE
+- 套件管理工具： See upstream README
+- 建置狀態： not-run
+- 使用方式： 讀取 SKILL.md；依賴依個別技能需求
+
+```json
+{
+  "engines": null,
+  "scripts": {}
+}
+```
+
+## hallmark
+
+- 上游來源： https://github.com/Nutlope/hallmark
+- 本地路徑： repos/Nutlope--hallmark
+- 來源版本： 04977e15f3dfd6ee4b74c887dac3eb52665d6c92
+- 授權： "MIT"
+- 授權檔： repos/Nutlope--hallmark/LICENSE
+- 套件管理工具： See upstream README
+- 建置狀態： not-run
+- 使用方式： 讀取 SKILL.md；依賴依個別技能需求
+
+```json
+{
+  "engines": null,
+  "scripts": {
+    "serve": "python3 -m http.server --directory site 4173"
+  }
+}
+```

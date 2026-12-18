@@ -27,10 +27,26 @@
   "source": {
     "status": "downloaded",
     "commit": "8c4be48e0aaf132051ade4f8ce462af958b7e5a6",
-    "downloadedAt": "2026-12-18T08:13:34.541Z"
+    "downloadedAt": "2026-12-18T08:33:40.273Z"
   },
   "available": true,
   "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\flohoeller--affectui",
+  "runtime": {
+    "id": "affectui",
+    "repo": "flohoeller/affectui",
+    "localPath": "repos/flohoeller--affectui",
+    "available": true,
+    "commit": "8c4be48e0aaf132051ade4f8ce462af958b7e5a6",
+    "license": "See licenseFiles",
+    "licenseFiles": [
+      "repos/flohoeller--affectui/LICENSE"
+    ],
+    "packageManager": null,
+    "engines": null,
+    "scripts": {},
+    "execution": "請閱讀上游 README 的 Python、Docker 或其他執行需求",
+    "buildStatus": "not-run"
+  },
   "tools": {
     "inspect": {
       "name": "get_project",

@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "frontend-slides",
+  "name": "Frontend Slides",
+  "repo": "zarazhangrui/frontend-slides",
+  "url": "https://github.com/zarazhangrui/frontend-slides",
+  "category": "skills",
+  "subpath": "",
+  "description": "製作零依賴、帶動效 16:9 網頁 HTML 簡報的 Agent 設計技能（支援風格探索與 .pptx 轉換）",
+  "licenseNote": "MIT（以下載版本 LICENSE 為準）",
+  "requirements": "直接讀取 Skill 規範；產出單檔 HTML 簡報",
+  "tags": [
+    "slides",
+    "presentation",
+    "html",
+    "animation",
+    "skills"
+  ],
+  "localPath": "repos/zarazhangrui--frontend-slides",
+  "collection": "curated-2026-12",
+  "integrationLevel": "source-index-only",
+  "reviewedAt": "2026-12-18",
+  "recommendation": "建議收錄",
+  "executionStatus": "尚未安裝與實測",
+  "sourceEvidence": "https://github.com/zarazhangrui/frontend-slides",
+  "source": {
+    "status": "downloaded",
+    "commit": "9906a34d640d2111f724544cbc50f7f130569ae1",
+    "downloadedAt": "2026-12-18T08:33:41.622Z"
+  },
+  "available": true,
+  "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\zarazhangrui--frontend-slides",
+  "tools": {
+    "inspect": {
+      "name": "get_project",
+      "arguments": {
+        "id": "frontend-slides"
+      }
+    },
+    "files": {
+      "name": "list_source_files",
+      "arguments": {
+        "id": "frontend-slides"
+      }
+    },
+    "search": {
+      "name": "search_library",
+      "arguments": {
+        "project": "frontend-slides",
+        "query": "YOUR_QUERY"
+      }
+    },
+    "read": {
+      "name": "read_source",
+      "arguments": {
+        "id": "frontend-slides",
+        "path": "RELATIVE_FILE"
+      }
+    }
+  }
+}
