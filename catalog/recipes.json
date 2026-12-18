@@ -7,7 +7,7 @@
     "styleVibes": ["minimal", "dark", "precision", "linear", "vercel", "clean", "modern", "極簡", "暗黑", "科技感", "俐落", "精密"],
     "designStyles": ["linear.app", "vercel", "raycast", "supabase"],
     "layers": {
-      "skills": ["emilkowalski-skills", "taste-skill", "impeccable"],
+      "skills": ["emilkowalski-skills", "taste-skill", "impeccable", "hallmark", "build-dashboard-skill"],
       "ui": ["shadcn-ui", "radix-ui", "tailwindcss", "cmdk", "sonner", "lucide"],
       "motion": ["motion", "auto-animate"],
       "mediaOrExtras": ["evilcharts", "recharts", "axe-core"]
@@ -16,6 +16,8 @@
       "emilkowalski-skills",
       "taste-skill",
       "impeccable",
+      "hallmark",
+      "build-dashboard-skill",
       "shadcn-ui",
       "radix-ui",
       "tailwindcss",
@@ -38,7 +40,7 @@
     "designStyles": ["claude", "cursor", "warp", "opencode.ai"],
     "layers": {
       "skills": ["emilkowalski-skills", "jakubkrehel-skills", "vercel-agent-skills"],
-      "ui": ["boardui", "shadcn-ui", "radix-ui", "cmdk", "sonner", "tailwindcss", "lucide"],
+      "ui": ["boardui", "affectui", "shadcn-ui", "radix-ui", "cmdk", "sonner", "tailwindcss", "lucide"],
       "motion": ["motion", "auto-animate"],
       "mediaOrExtras": ["svg-spinners", "axe-core"]
     },
@@ -47,6 +49,7 @@
       "jakubkrehel-skills",
       "vercel-agent-skills",
       "boardui",
+      "affectui",
       "shadcn-ui",
       "radix-ui",
       "cmdk",
@@ -67,16 +70,18 @@
     "styleVibes": ["apple", "stripe", "minimal", "elegant", "editorial", "light", "clean", "高級感", "蘋果風", "極簡", "留白", "優雅"],
     "designStyles": ["apple", "stripe", "framer", "notion"],
     "layers": {
-      "skills": ["taste-skill", "emilkowalski-skills", "mengto-skills", "impeccable"],
+      "skills": ["taste-skill", "hallmark", "emilkowalski-skills", "mengto-skills", "impeccable", "stageshow"],
       "ui": ["shadcn-ui", "magic-ui", "tailwindcss", "embla-carousel", "lucide"],
-      "motion": ["motion", "gsap", "motion-design-skill"],
+      "motion": ["motion", "gsap", "gsap-skills", "motion-design-skill"],
       "mediaOrExtras": ["agent-browser", "axe-core"]
     },
     "projectIds": [
       "taste-skill",
+      "hallmark",
       "emilkowalski-skills",
       "mengto-skills",
       "impeccable",
+      "stageshow",
       "shadcn-ui",
       "magic-ui",
       "tailwindcss",
@@ -84,6 +89,7 @@
       "lucide",
       "motion",
       "gsap",
+      "gsap-skills",
       "motion-design-skill",
       "agent-browser",
       "axe-core"
@@ -97,20 +103,22 @@
     "styleVibes": ["cyber", "futuristic", "shader", "glow", "bold", "dark", "neon", "前衛", "酷炫", "未來感", "光影", "特效", "視覺張力"],
     "designStyles": ["runwayml", "x.ai", "replicate", "together.ai"],
     "layers": {
-      "skills": ["taste-skill", "frontend-design", "motion-design-skill"],
+      "skills": ["taste-skill", "frontend-design", "motion-design-skill", "scroll-world"],
       "ui": ["magic-ui", "tailwindcss", "lucide"],
-      "motion": ["motion", "gsap", "vfx-js", "hairline"],
+      "motion": ["motion", "gsap", "gsap-skills", "vfx-js", "hairline"],
       "mediaOrExtras": ["paper-shaders", "shaders-webgpu", "holospot"]
     },
     "projectIds": [
       "taste-skill",
       "frontend-design",
       "motion-design-skill",
+      "scroll-world",
       "magic-ui",
       "tailwindcss",
       "lucide",
       "motion",
       "gsap",
+      "gsap-skills",
       "vfx-js",
       "hairline",
       "paper-shaders",
@@ -126,7 +134,7 @@
     "styleVibes": ["data", "structured", "high-contrast", "crisp", "enterprise", "專業", "清晰", "數據感", "高對比", "企業級"],
     "designStyles": ["clickhouse", "posthog", "sentry", "mongodb"],
     "layers": {
-      "skills": ["ui-ux-pro-max", "jakubkrehel-skills", "impeccable"],
+      "skills": ["ui-ux-pro-max", "jakubkrehel-skills", "impeccable", "data-visualization-skill", "build-dashboard-skill"],
       "ui": ["boardui", "shadcn-ui", "radix-ui", "recharts", "evilcharts", "dnd-kit", "floating-ui", "tailwindcss", "leonardo", "lucide"],
       "motion": ["auto-animate", "motion"],
       "mediaOrExtras": ["axe-core"]
@@ -135,6 +143,8 @@
       "ui-ux-pro-max",
       "jakubkrehel-skills",
       "impeccable",
+      "data-visualization-skill",
+      "build-dashboard-skill",
       "boardui",
       "shadcn-ui",
       "radix-ui",
@@ -158,18 +168,20 @@
     "styleVibes": ["3d", "cinematic", "hardware", "industrial", "dramatic", "立體", "電影感", "工業設計", "科技", "沉浸"],
     "designStyles": ["tesla", "dji", "nvidia", "spacex"],
     "layers": {
-      "skills": ["frontend-design", "motion-design-skill", "scenario-blender-skills"],
+      "skills": ["frontend-design", "motion-design-skill", "threejs-skills", "scenario-blender-skills"],
       "ui": ["tailwindcss", "lucide"],
-      "motion": ["gsap", "motion"],
+      "motion": ["gsap", "gsap-skills", "motion"],
       "mediaOrExtras": ["three-js", "theatre-js", "react-postprocessing", "three-quarks", "anatomy", "anatomy-reveal", "holospot"]
     },
     "projectIds": [
       "frontend-design",
       "motion-design-skill",
+      "threejs-skills",
       "scenario-blender-skills",
       "tailwindcss",
       "lucide",
       "gsap",
+      "gsap-skills",
       "motion",
       "three-js",
       "theatre-js",
@@ -188,7 +200,7 @@
     "styleVibes": ["editorial", "typography", "warm", "human", "magazine", "serif", "編輯感", "雜誌風", "排版", "人文", "品牌感"],
     "designStyles": ["airbnb", "theverge", "wired", "spotify"],
     "layers": {
-      "skills": ["jakubkrehel-skills", "taste-skill", "ui-ux-pro-max", "mengto-skills"],
+      "skills": ["jakubkrehel-skills", "taste-skill", "hallmark", "ui-ux-pro-max", "mengto-skills", "logo-design-skill"],
       "ui": ["shadcn-ui", "tailwindcss", "embla-carousel", "leonardo", "lucide"],
       "motion": ["motion", "animejs"],
       "mediaOrExtras": ["axe-core"]
@@ -196,8 +208,10 @@
     "projectIds": [
       "jakubkrehel-skills",
       "taste-skill",
+      "hallmark",
       "ui-ux-pro-max",
       "mengto-skills",
+      "logo-design-skill",
       "shadcn-ui",
       "tailwindcss",
       "embla-carousel",
@@ -270,24 +284,50 @@
   {
     "id": "presentation-visual-kit",
     "name": "簡報、海報與靜態品牌視覺套件",
-    "summary": "製作高質感簡報投影片、品牌海報、主題色票與去背素材的靜態視覺創作組合。",
-    "productTypes": ["slides", "pptx", "presentation", "poster", "deck", "branding", "簡報", "投影片", "海報", "品牌視覺", "主視覺"],
+    "summary": "製作高質感 HTML 互動簡報、PPTX 投影片、品牌 Logo 與海報的視覺創作組合。",
+    "productTypes": ["slides", "pptx", "presentation", "poster", "deck", "branding", "logo", "簡報", "投影片", "海報", "品牌視覺", "主視覺", "標誌"],
     "styleVibes": ["editorial", "branded", "clean", "theme", "visual", "品牌", "視覺", "簡報風", "排版"],
     "designStyles": ["claude", "notion", "airbnb", "figma"],
     "layers": {
-      "skills": ["pptx", "canvas-design", "theme-factory", "ui-ux-pro-max"],
+      "skills": ["frontend-slides", "pptx", "canvas-design", "theme-factory", "logo-design-skill", "diagram-design", "ui-ux-pro-max"],
       "ui": ["leonardo", "lucide"],
       "motion": [],
       "mediaOrExtras": ["rembg"]
     },
     "projectIds": [
+      "frontend-slides",
       "pptx",
       "canvas-design",
       "theme-factory",
+      "logo-design-skill",
+      "diagram-design",
       "ui-ux-pro-max",
       "leonardo",
       "lucide",
       "rembg"
+    ]
+  },
+  {
+    "id": "architecture-editorial-diagrams",
+    "name": "互動技術架構圖與出版級編輯圖表",
+    "summary": "將程式碼庫或系統設計轉化為可互動搜尋的架構圖 HTML，以及克制高質感的出版級 SVG 編輯圖表。",
+    "productTypes": ["architecture", "diagram", "flowchart", "system-design", "erd", "sequence", "explainer", "架構圖", "流程圖", "系統設計", "圖解", "技術文件"],
+    "styleVibes": ["editorial", "minimal", "technical", "clean", "structured", "出版級", "極簡", "技術感", "清晰", "結構化"],
+    "designStyles": ["stripe", "linear.app", "notion", "vercel"],
+    "layers": {
+      "skills": ["archify", "diagram-design", "data-visualization-skill"],
+      "ui": ["tailwindcss", "lucide"],
+      "motion": [],
+      "mediaOrExtras": ["anatomy", "excalidraw"]
+    },
+    "projectIds": [
+      "archify",
+      "diagram-design",
+      "data-visualization-skill",
+      "tailwindcss",
+      "lucide",
+      "anatomy",
+      "excalidraw"
     ]
   }
 ]
