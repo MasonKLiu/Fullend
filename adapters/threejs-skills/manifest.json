@@ -26,10 +26,26 @@
   "source": {
     "status": "downloaded",
     "commit": "0e181866f095b5f06d005133876e926515390d95",
-    "downloadedAt": "2026-12-18T08:47:48.059Z"
+    "downloadedAt": "2026-12-21T04:07:55.297Z"
   },
   "available": true,
   "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\cloudai-x--threejs-skills",
+  "runtime": {
+    "id": "threejs-skills",
+    "repo": "cloudai-x/threejs-skills",
+    "localPath": "repos/cloudai-x--threejs-skills",
+    "available": true,
+    "commit": "0e181866f095b5f06d005133876e926515390d95",
+    "license": "See licenseFiles",
+    "licenseFiles": [
+      "repos/cloudai-x--threejs-skills/LICENSE"
+    ],
+    "packageManager": null,
+    "engines": null,
+    "scripts": {},
+    "execution": "請閱讀上游 README 的 Python、Docker 或其他執行需求",
+    "buildStatus": "not-run"
+  },
   "tools": {
     "inspect": {
       "name": "get_project",

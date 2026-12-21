@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "dream-loop",
+  "name": "Dream Loop",
+  "repo": "achimala/dream-loop",
+  "url": "https://github.com/achimala/dream-loop",
+  "category": "three-d",
+  "subpath": "",
+  "description": "結合 Three.js / Blender 與閉環 Subagent 視覺審查（Critic Loop）打造高擬真 3D 場景與視覺作品的技能",
+  "licenseNote": "MIT（以下載版本 LICENSE 為準）",
+  "requirements": "直接讀取 Skill 規範；搭配 Three.js 或 Blender 工作流",
+  "tags": [
+    "3d",
+    "threejs",
+    "blender",
+    "critic-loop",
+    "skills"
+  ],
+  "localPath": "repos/achimala--dream-loop",
+  "collection": "curated-2026-12",
+  "integrationLevel": "source-index-only",
+  "reviewedAt": "2026-12-21",
+  "recommendation": "建議收錄",
+  "executionStatus": "尚未安裝與實測",
+  "sourceEvidence": "https://github.com/achimala/dream-loop",
+  "source": {
+    "status": "downloaded",
+    "commit": "9bddb901f7d071cfefdd21e264267c757177a9df",
+    "downloadedAt": "2026-12-21T04:07:57.156Z"
+  },
+  "available": true,
+  "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\achimala--dream-loop",
+  "tools": {
+    "inspect": {
+      "name": "get_project",
+      "arguments": {
+        "id": "dream-loop"
+      }
+    },
+    "files": {
+      "name": "list_source_files",
+      "arguments": {
+        "id": "dream-loop"
+      }
+    },
+    "search": {
+      "name": "search_library",
+      "arguments": {
+        "project": "dream-loop",
+        "query": "YOUR_QUERY"
+      }
+    },
+    "read": {
+      "name": "read_source",
+      "arguments": {
+        "id": "dream-loop",
+        "path": "RELATIVE_FILE"
+      }
+    }
+  }
+}

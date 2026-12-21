@@ -2432,3 +2432,70 @@
   "scripts": {}
 }
 ```
+
+## explainer-video
+
+- 上游來源： https://github.com/doorlessai/explainer-video
+- 本地路徑： repos/doorlessai--explainer-video
+- 來源版本： 54a75ec737d3f184998b5efeff1e823d6253c048
+- 授權： "MIT"
+- 授權檔： repos/doorlessai--explainer-video/LICENSE
+- 套件管理工具： See upstream README
+- 建置狀態： not-run
+- 使用方式： 使用上游指定的套件管理工具安裝依賴，再依下列指令建置
+
+```json
+{
+  "engines": null,
+  "scripts": {
+    "render": "node core/render/render-video.mjs",
+    "readcheck": "node core/render/readcheck.mjs",
+    "serve": "node core/render/server.mjs",
+    "gallery": "node core/render/server.mjs",
+    "build:catalog": "node core/scripts/build-catalog.mjs",
+    "build:gallery": "node core/scripts/build-gallery.mjs",
+    "build:readmes": "node core/scripts/build-readmes.mjs",
+    "build:cards": "node core/scripts/build-readme-assets.mjs",
+    "mcp": "node core/mcp/server.mjs",
+    "trailer": "node core/scripts/build-launch-trailer.mjs",
+    "test:thumbnails": "node --test skills/explainer-video/scripts/thumbnail.test.mjs",
+    "test": "node core/tests/run-all-tests.mjs"
+  }
+}
+```
+
+## papercraft
+
+- 上游來源： https://github.com/xikhar/papercraft
+- 本地路徑： repos/xikhar--papercraft
+- 來源版本： d47993ebd53cb26e9ea9ad8af4a145ef8bfe033b
+- 授權： "See licenseFiles"
+- 授權檔： repos/xikhar--papercraft/LICENSE
+- 套件管理工具： See upstream README
+- 建置狀態： not-run
+- 使用方式： 請閱讀上游 README 的 Python、Docker 或其他執行需求
+
+```json
+{
+  "engines": null,
+  "scripts": {}
+}
+```
+
+## dream-loop
+
+- 上游來源： https://github.com/achimala/dream-loop
+- 本地路徑： repos/achimala--dream-loop
+- 來源版本： 9bddb901f7d071cfefdd21e264267c757177a9df
+- 授權： "See licenseFiles"
+- 授權檔： repos/achimala--dream-loop/LICENSE
+- 套件管理工具： See upstream README
+- 建置狀態： not-run
+- 使用方式： 請閱讀上游 README 的 Python、Docker 或其他執行需求
+
+```json
+{
+  "engines": null,
+  "scripts": {}
+}
+```

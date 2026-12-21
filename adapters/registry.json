@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T08:48:41.853Z",
+  "generatedAt": "2026-12-21T04:09:07.530Z",
   "projects": [
     {
       "id": "ui-ux-pro-max",
@@ -317,6 +317,18 @@
     {
       "id": "stageshow",
       "manifest": "stageshow/manifest.json"
+    },
+    {
+      "id": "explainer-video",
+      "manifest": "explainer-video/manifest.json"
+    },
+    {
+      "id": "papercraft",
+      "manifest": "papercraft/manifest.json"
+    },
+    {
+      "id": "dream-loop",
+      "manifest": "dream-loop/manifest.json"
     }
   ]
 }

@@ -26,10 +26,24 @@
   "source": {
     "status": "downloaded",
     "commit": "299140fafd08df55a9c234e610c3f64af3f45531",
-    "downloadedAt": "2026-12-18T08:47:49.657Z"
+    "downloadedAt": "2026-12-21T04:07:55.399Z"
   },
   "available": true,
   "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\benjitaylor--skills\\stageshow",
+  "runtime": {
+    "id": "stageshow",
+    "repo": "benjitaylor/skills",
+    "localPath": "repos/benjitaylor--skills/stageshow",
+    "available": true,
+    "commit": "299140fafd08df55a9c234e610c3f64af3f45531",
+    "license": "See licenseFiles",
+    "licenseFiles": [],
+    "packageManager": null,
+    "engines": null,
+    "scripts": {},
+    "execution": "讀取 SKILL.md；依賴依個別技能需求",
+    "buildStatus": "not-run"
+  },
   "tools": {
     "inspect": {
       "name": "get_project",

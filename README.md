@@ -1,6 +1,6 @@
 # Fullend · Agent Design Library
 
-本機設計與影音專案庫：**79 個能力項目、75 個上游 GitHub repo**，提供正體中文管理介面、MCP stdio 工具、REST API、本地文件索引（RAG）與多供應商 AI 連接，讓 AI Coding Agent 在設計介面、製作動效與影音時能直接查閱真實原始碼與高質感設計技能。
+本機設計與影音專案庫：**82 個能力項目、78 個上游 GitHub repo**，提供正體中文管理介面、MCP stdio 工具、REST API、本地文件索引（RAG）與多供應商 AI 連接，讓 AI Coding Agent 在設計介面、製作動效與影音時能直接查閱真實原始碼與高質感設計技能。
 
 - 可直接複製貼給 AI 使用的 16 大場景實戰提示詞手冊（含電影感動態專區）見 [docs/PROMPT-PLAYBOOK.md](docs/PROMPT-PLAYBOOK.md)。
 - 2026-11 影音資源收錄判斷與授權說明見 [docs/MOTION-MEDIA.md](docs/MOTION-MEDIA.md)。
@@ -106,7 +106,7 @@ POST /api/generate          {"providerId":"ollama","model":"YOUR_MODEL","prompt"
 
 ---
 
-## 專案庫完整清單（79 項）
+## 專案庫完整清單（82 項）
 
 ### 設計工程與 Agent Skills（`skills`，21 項）
 
@@ -171,7 +171,7 @@ POST /api/generate          {"providerId":"ollama","model":"YOUR_MODEL","prompt"
 | `hairline` | Hairline 互動線條圖形 | `lucasmarkes/hairline` | 從概念或 SVG 建立可互動的線條圖形 |
 | `vfx-js` | VFX-JS 網頁特效 | `fand/vfx-js` | 為網頁元素加入故障、發光與扭曲 GPU 特效 |
 
-### 3D 與視覺特效（`three-d`，11 項）
+### 3D 與視覺特效（`three-d`，13 項）
 
 | ID | 名稱 | 上游 Repo | 說明 |
 | --- | --- | --- | --- |
@@ -186,8 +186,10 @@ POST /api/generate          {"providerId":"ollama","model":"YOUR_MODEL","prompt"
 | `shaders-webgpu` | Shaders (WebGPU) *(新增)* | `shader-effects-inc/shaders` | WebGPU 著色器渲染引擎與 200+ 跨框架可組合著色器元件 |
 | `holospot` | HoloSpot *(新增)* | `dmitrykurash/holospot` | Three.js 物理光學全息燙金、閃卡與彩虹繞射材質 |
 | `threejs-skills` | Three.js Skills *(新增)* | `cloudai-x/threejs-skills` | Three.js 專屬 Agent 技能集（WebGL / WebGPU TSL、材質、著色器與動畫） |
+| `papercraft` | Papercraft *(新增)* | `xikhar/papercraft` | 手工立體紙藝（Pop-up Papercraft）風格網頁、互動場景與動畫技能 |
+| `dream-loop` | Dream Loop *(新增)* | `achimala/dream-loop` | 結合 Three.js / Blender 與閉環 Subagent 審查打造高擬真 3D 場景技能 |
 
-### 動畫與程式化影片（`video`，5 項）
+### 動畫與程式化影片（`video`，6 項）
 
 | ID | 名稱 | 上游 Repo | 說明 |
 | --- | --- | --- | --- |
@@ -196,6 +198,7 @@ POST /api/generate          {"providerId":"ollama","model":"YOUR_MODEL","prompt"
 | `remotion-skills` | Remotion 官方技能 | `remotion-dev/skills` | 以 React 建立影片的 Agent 技能與實作指南 |
 | `hyperframes` | HyperFrames HTML 影片 | `heygen-com/hyperframes` | 以 HTML 建立影片並提供 Agent 製作流程 |
 | `manim` | Manim 數學動畫 | `ManimCommunity/manim` | 數學方程式、圖表與教學解說動畫 |
+| `explainer-video` | Explainer Video *(新增)* | `doorlessai/explainer-video` | 以 Three.js / WebGL / Canvas 生成 3D/2D 解說與產品發表影片（132 套模板） |
 
 ### 聲音、圖像與渲染交付（`audio` / `media` / `rendering`，5 項）
 

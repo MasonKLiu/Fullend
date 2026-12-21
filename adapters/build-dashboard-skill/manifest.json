@@ -26,10 +26,26 @@
   "source": {
     "status": "downloaded",
     "commit": "8c4d3998a134409430a7596fff7167de6260ed16",
-    "downloadedAt": "2026-12-18T08:47:50.006Z"
+    "downloadedAt": "2026-12-21T04:07:55.342Z"
   },
   "available": true,
   "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\anthropics--knowledge-work-plugins\\data\\skills\\build-dashboard",
+  "runtime": {
+    "id": "build-dashboard-skill",
+    "repo": "anthropics/knowledge-work-plugins",
+    "localPath": "repos/anthropics--knowledge-work-plugins/data/skills/build-dashboard",
+    "available": true,
+    "commit": "8c4d3998a134409430a7596fff7167de6260ed16",
+    "license": "See licenseFiles",
+    "licenseFiles": [
+      "repos/anthropics--knowledge-work-plugins/LICENSE"
+    ],
+    "packageManager": null,
+    "engines": null,
+    "scripts": {},
+    "execution": "讀取 SKILL.md；依賴依個別技能需求",
+    "buildStatus": "not-run"
+  },
   "tools": {
     "inspect": {
       "name": "get_project",

@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "papercraft",
+  "name": "Papercraft",
+  "repo": "xikhar/papercraft",
+  "url": "https://github.com/xikhar/papercraft",
+  "category": "three-d",
+  "subpath": "",
+  "description": "打造手工立體紙藝（Pop-up Papercraft）風格網頁、互動場景、遊戲與動畫的 Agent 設計技能",
+  "licenseNote": "MIT（以下載版本 LICENSE 為準）",
+  "requirements": "直接讀取 Skill 規範與範本；瀏覽器前端專案",
+  "tags": [
+    "papercraft",
+    "3d",
+    "tactile",
+    "interactive",
+    "skills"
+  ],
+  "localPath": "repos/xikhar--papercraft",
+  "collection": "curated-2026-12",
+  "integrationLevel": "source-index-only",
+  "reviewedAt": "2026-12-21",
+  "recommendation": "建議收錄",
+  "executionStatus": "尚未安裝與實測",
+  "sourceEvidence": "https://github.com/xikhar/papercraft",
+  "source": {
+    "status": "downloaded",
+    "commit": "d47993ebd53cb26e9ea9ad8af4a145ef8bfe033b",
+    "downloadedAt": "2026-12-21T04:08:02.961Z"
+  },
+  "available": true,
+  "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\xikhar--papercraft",
+  "tools": {
+    "inspect": {
+      "name": "get_project",
+      "arguments": {
+        "id": "papercraft"
+      }
+    },
+    "files": {
+      "name": "list_source_files",
+      "arguments": {
+        "id": "papercraft"
+      }
+    },
+    "search": {
+      "name": "search_library",
+      "arguments": {
+        "project": "papercraft",
+        "query": "YOUR_QUERY"
+      }
+    },
+    "read": {
+      "name": "read_source",
+      "arguments": {
+        "id": "papercraft",
+        "path": "RELATIVE_FILE"
+      }
+    }
+  }
+}

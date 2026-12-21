@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "explainer-video",
+  "name": "Explainer Video",
+  "repo": "doorlessai/explainer-video",
+  "url": "https://github.com/doorlessai/explainer-video",
+  "category": "video",
+  "subpath": "",
+  "description": "以純 Three.js、WebGL 與 Canvas 生成帶旁白的 3D/2D 解說與產品發表影片技能（內建 132 套確定性模板）",
+  "licenseNote": "MIT（以下載版本 LICENSE 為準）",
+  "requirements": "直接讀取 Skill 與模板；瀏覽器／Three.js／Canvas 環境",
+  "tags": [
+    "video",
+    "explainer",
+    "threejs",
+    "webgl",
+    "templates",
+    "skills"
+  ],
+  "localPath": "repos/doorlessai--explainer-video",
+  "collection": "curated-2026-12",
+  "integrationLevel": "source-index-only",
+  "reviewedAt": "2026-12-21",
+  "recommendation": "建議收錄",
+  "executionStatus": "尚未安裝與實測",
+  "sourceEvidence": "https://github.com/doorlessai/explainer-video",
+  "source": {
+    "status": "downloaded",
+    "commit": "54a75ec737d3f184998b5efeff1e823d6253c048",
+    "downloadedAt": "2026-12-21T04:08:21.540Z"
+  },
+  "available": true,
+  "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\doorlessai--explainer-video",
+  "tools": {
+    "inspect": {
+      "name": "get_project",
+      "arguments": {
+        "id": "explainer-video"
+      }
+    },
+    "files": {
+      "name": "list_source_files",
+      "arguments": {
+        "id": "explainer-video"
+      }
+    },
+    "search": {
+      "name": "search_library",
+      "arguments": {
+        "project": "explainer-video",
+        "query": "YOUR_QUERY"
+      }
+    },
+    "read": {
+      "name": "read_source",
+      "arguments": {
+        "id": "explainer-video",
+        "path": "RELATIVE_FILE"
+      }
+    }
+  }
+}

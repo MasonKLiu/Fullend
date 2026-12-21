@@ -26,10 +26,26 @@
   "source": {
     "status": "downloaded",
     "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
-    "downloadedAt": "2026-12-18T08:47:47.300Z"
+    "downloadedAt": "2026-12-21T04:07:55.269Z"
   },
   "available": true,
   "absoluteSourcePath": "D:\\MasonAI\\Fullend\\repos\\greensock--gsap-skills",
+  "runtime": {
+    "id": "gsap-skills",
+    "repo": "greensock/gsap-skills",
+    "localPath": "repos/greensock--gsap-skills",
+    "available": true,
+    "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+    "license": "See licenseFiles",
+    "licenseFiles": [
+      "repos/greensock--gsap-skills/LICENSE"
+    ],
+    "packageManager": null,
+    "engines": null,
+    "scripts": {},
+    "execution": "請閱讀上游 README 的 Python、Docker 或其他執行需求",
+    "buildStatus": "not-run"
+  },
   "tools": {
     "inspect": {
       "name": "get_project",
