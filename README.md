@@ -2,7 +2,7 @@
 
 本機設計與影音專案庫：**82 個能力項目、78 個上游 GitHub repo**，提供正體中文管理介面、MCP stdio 工具、REST API、本地文件索引（RAG）與多供應商 AI 連接，讓 AI Coding Agent 在設計介面、製作動效與影音時能直接查閱真實原始碼與高質感設計技能。
 
-- 可直接複製貼給 AI 使用的 16 大場景實戰提示詞手冊（含電影感動態專區）見 [docs/PROMPT-PLAYBOOK.md](docs/PROMPT-PLAYBOOK.md)。
+- 可直接複製貼給 AI 使用的 19 大場景實戰提示詞手冊（含電影感動態與 3D 動畫片廠專區）見 [docs/PROMPT-PLAYBOOK.md](docs/PROMPT-PLAYBOOK.md)。
 - 2026-11 影音資源收錄判斷與授權說明見 [docs/MOTION-MEDIA.md](docs/MOTION-MEDIA.md)。
 - 2026-11 設計工程 Skills、UI 元件與動效精選收錄見 [docs/CURATED-2026-11.md](docs/CURATED-2026-11.md)。
 - AI Agent 全域 MCP 設定（Antigravity / `agy` CLI / Claude Code / Claude Desktop）與自動調用規則見 [docs/AGENT-SETUP.md](docs/AGENT-SETUP.md)。

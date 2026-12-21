@@ -168,7 +168,7 @@
     "styleVibes": ["3d", "cinematic", "hardware", "industrial", "dramatic", "立體", "電影感", "工業設計", "科技", "沉浸"],
     "designStyles": ["tesla", "dji", "nvidia", "spacex"],
     "layers": {
-      "skills": ["frontend-design", "motion-design-skill", "threejs-skills", "scenario-blender-skills"],
+      "skills": ["frontend-design", "motion-design-skill", "threejs-skills", "scenario-blender-skills", "dream-loop", "papercraft"],
       "ui": ["tailwindcss", "lucide"],
       "motion": ["gsap", "gsap-skills", "motion"],
       "mediaOrExtras": ["three-js", "theatre-js", "react-postprocessing", "three-quarks", "anatomy", "anatomy-reveal", "holospot"]
@@ -178,6 +178,8 @@
       "motion-design-skill",
       "threejs-skills",
       "scenario-blender-skills",
+      "dream-loop",
+      "papercraft",
       "tailwindcss",
       "lucide",
       "gsap",
@@ -263,7 +265,7 @@
       "skills": ["motion-design-skill", "remotion-skills"],
       "ui": ["lucide", "tailwindcss"],
       "motion": ["animejs", "lottie-web"],
-      "mediaOrExtras": ["motion-canvas", "remotion", "hyperframes", "manim", "whisperx", "librosa", "ffmpeg"]
+      "mediaOrExtras": ["explainer-video", "motion-canvas", "remotion", "hyperframes", "manim", "whisperx", "librosa", "ffmpeg"]
     },
     "projectIds": [
       "motion-design-skill",
@@ -272,6 +274,7 @@
       "tailwindcss",
       "animejs",
       "lottie-web",
+      "explainer-video",
       "motion-canvas",
       "remotion",
       "hyperframes",

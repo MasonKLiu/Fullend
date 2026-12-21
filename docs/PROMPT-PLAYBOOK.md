@@ -1,6 +1,6 @@
 # Fullend 實戰提示詞手冊（Prompt Playbook）
 
-> 直接複製下方任一範本，替換 `[中括號]` 內的產品資訊後貼給 AI（Antigravity / Claude Code / Cursor / Codex），即可自動呼叫你的 **Fullend MCP（79 項能力、13 組配方、50+ 品牌 `DESIGN.md`）** 產出高質感介面與作品。
+> 直接複製下方任一範本，替換 `[中括號]` 內的產品資訊後貼給 AI（Antigravity / Claude Code / Cursor / Codex），即可自動呼叫你的 **Fullend MCP（82 項能力、13 組配方、50+ 品牌 `DESIGN.md`）** 產出高質感介面與作品。
 
 ---
 
@@ -327,6 +327,54 @@
 
 ---
 
+## 七、3D 動畫片廠與立體視覺專區
+
+### 17. YouTube 風格 3D/2D 解說與產品發表影片（`explainer-video`）
+> 適用：零 API 影片費、用純 Three.js / WebGL / Canvas 產出 1080p MP4（132 套風格：Kurzgesagt、Vox、3Blue1Brown、SaaS 3D Launch、CLI Demo）
+
+```text
+請透過 Fullend MCP 讀取 explainer-video 的 README 與 styles/ 規範，
+幫我以 [kurzgesagt-cosmos / vox-halftone / llm-transformer-3d / SaaS 3D Launch 擇一] 風格，
+製作一支 [30 秒] 介紹 [你的主題或產品] 的 3D/2D 解說動畫。
+
+要求：
+1. 先規劃分鏡腳本、鏡頭節奏與旁白字幕（確保文字與數據清晰無重疊）。
+2. 優先採用純 Three.js / WebGL / Canvas 程式碼實作，並提供本機輸出 1080p MP4（含旁白與音效）的完整渲染步驟。
+3. 若需字幕對齊或後製轉檔，可搭配 Fullend 內的 whisperx 與 ffmpeg。
+```
+
+---
+
+### 18. 手工立體紙藝風格場景、官網與短影音（`papercraft`）
+> 適用：立體故事書 Landing Page、從地面沿折線展開的 3D 微縮世界、9:16 Reel / 16:9 動畫
+
+```text
+請透過 Fullend MCP 讀取 papercraft（skills/papercraft/SKILL.md 與 references/），
+幫我以手工立體紙藝（Pop-up Papercraft）風格製作一個 [場景或產品，例如：獨立烘焙坊的立體故事書官網／從地面折疊升起的海港小鎮 Three.js 場景]。
+
+要求：
+1. 套用紙藝材質與物理細節：霧面紙卡、切邊高光、沿折線展開的鉸鏈升起動畫、環境染色柔影與移軸微距景深。
+2. 全部以程式碼與本機素材完成（不依賴付費模型帳號）。
+3. 若需輸出成影片，請依 papercraft 內的 capture.py 規範支援 [16:9 / --size reel 9:16 / 4k 擇一] 匯出。
+```
+
+---
+
+### 19. 閉環視覺自我進化 3D 互動場景（`dream-loop`）
+> 適用：追求極致光影與畫面完成度的 60fps Three.js 互動場景、等軸測世界或網頁遊戲 Demo
+
+```text
+請透過 Fullend MCP 讀取 dream-loop 的完整流程規範，搭配 threejs-skills 與 three-js，
+用「生圖夢想目標 → 寫出 Three.js 互動場景 → 瀏覽器截圖與獨立 Critic 比對修正」的閉環迴圈，
+幫我打造一個 60fps 的 3D 互動網頁場景：[描述你的場景，例如：等軸測視角、雨後反光石板地的奇幻古老圖書館，支援滑鼠拖曳旋轉與滾輪縮放]。
+
+要求：
+1. 先產出高水準目標概念圖作為視覺標竿，再動手寫 Three.js 程式碼（不依賴外部下載大型素材）。
+2. 每輪實作完成後實際開啟瀏覽器截圖，對照目標圖逐項挑出光影、材質、構圖或比例落差並持續迭代修正，直到畫面達標。
+```
+
+---
+
 ## 附錄：快速選型對照表
 
 | 我現在想做… | 推薦配方（`recipes.json`） | 推薦 `DESIGN.md` 風格 | 必點核心工具 ID |
@@ -339,8 +387,8 @@
 | SaaS 儀表板／後台 | `saas-dashboard-linear` | `linear.app`、`vercel`、`raycast` | `shadcn-ui`、`evilcharts`、`cmdk`、`build-dashboard-skill` |
 | AI Agent 對話／控制台 | `ai-agent-workspace` | `claude`、`cursor`、`warp` | `boardui`、`affectui`、`svg-spinners`、`sonner` |
 | 企業數據分析看板 | `data-analytics-console` | `clickhouse`、`posthog`、`sentry` | `data-visualization-skill`、`evilcharts`、`recharts`、`leonardo` |
-| 3D 互動產品拆解頁 | `interactive-3d-showcase` | `nvidia`、`tesla`、`dji` | `three-js`、`threejs-skills`、`holospot`、`anatomy-reveal` |
+| 3D 互動產品拆解頁 | `interactive-3d-showcase` | `nvidia`、`tesla`、`dji` | `three-js`、`threejs-skills`、`holospot`、`anatomy-reveal`、`papercraft`、`dream-loop` |
 | 畫布／白板／創意工具 | `canvas-whiteboard-tool` | `figma`、`miro`、`webflow` | `toolcraft`、`tldraw`、`excalidraw`、`dnd-kit` |
 | 互動 HTML 簡報／品牌 | `presentation-visual-kit` | `claude`、`notion`、`airbnb` | `frontend-slides`、`logo-design-skill`、`canvas-design` |
 | 系統架構圖／編輯圖表 | `architecture-editorial-diagrams` | `stripe`、`linear.app`、`notion` | `archify`、`diagram-design`、`data-visualization-skill` |
-| 產品宣傳／教學影片 | `programmatic-product-video` | `vercel`、`linear.app`、`apple` | `remotion`、`motion-canvas`、`hyperframes`、`ffmpeg` |
+| 產品宣傳／教學影片 | `programmatic-product-video` | `vercel`、`linear.app`、`apple` | `explainer-video`、`remotion`、`motion-canvas`、`hyperframes`、`ffmpeg` |
